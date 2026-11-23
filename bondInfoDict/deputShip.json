@@ -1,5 +1,5 @@
 {
-  "activeCondition": "BOARD",
+  "activeCondition": "BOARD_AND_DECK",
   "activeConditionTemplate": "count_threshold_upward",
   "activeCount": 2,
   "activeParamList": [
@@ -63,7 +63,13 @@
     "chess_char_6_20_v079_2_a",
     "chess_char_6_20_v079_2_b"
   ],
-  "desc": "所有干员<@ba.vup>防御力</>提升<@autochess.gray>（受层数影响）</>，<@ba.vup>再部署时间</>减少\n休整期结束时，使当前所有已激活盟约层数<@ba.vup>+2</>\n<在场<@autochess.dgreen>3</>名不同【助力】干员>改为层数<@ba.vup>+4</>",
+  "desc": "所有干员<@ba.vup>防御力</>提升<@autochess.gray>（受层数影响）</>，<@ba.vup>再部署时间-30%</>\n休整期结束时，使当前所有已激活的盟约层数<@ba.vup>+2</>\n<战场与整备区合计有<@autochess.dgreen>3</>名不同【助力】干员>改为层数<@ba.vup>+6</>\n<达到<@autochess.dgreen>50</>层>所有干员攻击力<@ba.vup>+40%</>\n<达到<@autochess.dgreen>100</>层>所有干员攻击速度<@ba.vup>+40</>\n<每叠加<@autochess.dgreen>20</>层>获得一次<@ba.vup>2</>资金\n<@autochess.gray>（整备区的干员也计入助力）</>",
+  "descParamBaseList": [
+    "base_def"
+  ],
+  "descParamPerStackList": [
+    "def_per_stack"
+  ],
   "effectId": "bondeffect_deput",
   "iconId": "icon_deputShip",
   "isActiveInDeck": false,

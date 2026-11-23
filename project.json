@@ -5441,10 +5441,7 @@
         "phaseType": "PEOPLE_COUNT"
       },
       "bondeffect_deput": {
-        "bondPhaseCountList": [
-          2,
-          3
-        ],
+        "bondPhaseCountList": [],
         "descParamInfos": [
           {
             "descParamBase": "base_def",
@@ -5452,7 +5449,7 @@
             "descParamPerStack": "def_per_stack"
           }
         ],
-        "phaseType": "PEOPLE_COUNT"
+        "phaseType": "STACK_COUNT"
       },
       "bondeffect_doc": {
         "bondPhaseCountList": [
