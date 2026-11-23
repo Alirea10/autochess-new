@@ -1,9 +1,9 @@
 {
   "chessId": "chess_char_3_01_a",
-  "desc": "<获得时>使下个休整期额外获得<@ba.vup>1</>资金",
+  "desc": "<战斗中>每次开启技能时使自身已激活的盟约层数<@ba.vup>+1</>（每场战斗至多叠加6层）",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_26_a"
+    "garrison_10220_a"
   ],
   "isGolden": false,
   "showTag": null,
