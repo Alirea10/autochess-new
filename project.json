@@ -5353,7 +5353,7 @@
       "permShopLogoId": "logo_season_shop",
       "shopRefreshPrice": 1,
       "shopTagWarmUpId": "warmup_4",
-      "storeCntMax": 6,
+      "storeCntMax": 7,
       "systemCustomChar": [
         "char_609_acguad",
         "char_612_accast",
@@ -7113,6 +7113,23 @@
           "enemy_9011_acrefr"
         ]
       },
+      "economy": {
+        "freeRefreshByDifficulty": {
+          "ABYSS": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1
+          ]
+        }
+      },
       "shop": {
         "charRates": [
           [
@@ -7433,28 +7450,28 @@
     "shopLevelDataDict": {
       "mode_multi_abyss": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -7477,28 +7494,28 @@
       },
       "mode_multi_funny": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 10,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -7521,28 +7538,28 @@
       },
       "mode_multi_hard": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -7565,28 +7582,28 @@
       },
       "mode_multi_normal": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -7609,28 +7626,28 @@
       },
       "mode_single_1": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -7653,28 +7670,28 @@
       },
       "mode_single_2": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -7697,28 +7714,28 @@
       },
       "mode_single_3": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -7741,28 +7758,28 @@
       },
       "mode_single_4": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -7785,28 +7802,28 @@
       },
       "mode_single_5": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -7829,28 +7846,28 @@
       },
       "mode_single_6": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -7873,28 +7890,28 @@
       },
       "mode_single_7": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -7917,28 +7934,28 @@
       },
       "mode_single_8": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -7961,28 +7978,28 @@
       },
       "mode_single_9": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -8005,28 +8022,28 @@
       },
       "mode_single_10": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -8049,28 +8066,28 @@
       },
       "mode_single_11": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -8093,28 +8110,28 @@
       },
       "mode_single_12": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -8137,28 +8154,28 @@
       },
       "mode_single_13": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -8181,28 +8198,28 @@
       },
       "mode_single_14": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -8225,28 +8242,28 @@
       },
       "mode_single_15": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -8269,28 +8286,28 @@
       },
       "mode_single_16": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -8313,28 +8330,28 @@
       },
       "mode_single_17": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -8357,28 +8374,28 @@
       },
       "mode_single_18": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -8401,28 +8418,28 @@
       },
       "mode_single_19": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
@@ -8445,28 +8462,28 @@
       },
       "mode_single_20": {
         "1": {
-          "charChessCount": 3,
+          "charChessCount": 4,
           "initialUpgradePrice": 5,
           "itemCount": 1,
           "levelTagBgColor": "#434343",
           "shopLevel": 1
         },
         "2": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 8,
           "itemCount": 1,
           "levelTagBgColor": "#626654",
           "shopLevel": 2
         },
         "3": {
-          "charChessCount": 4,
+          "charChessCount": 5,
           "initialUpgradePrice": 11,
           "itemCount": 1,
           "levelTagBgColor": "#445760",
           "shopLevel": 3
         },
         "4": {
-          "charChessCount": 5,
+          "charChessCount": 6,
           "initialUpgradePrice": 12,
           "itemCount": 1,
           "levelTagBgColor": "#615B74",
