@@ -1,5 +1,5 @@
 {
-  "garrisonDesc": "<战斗中>每击倒一名敌人使已激活的【突袭】【不屈】层数<@ba.vup>+4</>（每回合至多叠加16层）",
+  "garrisonDesc": "<战斗中>部署时使已激活的【突袭】【不屈】层数<@ba.vup>+4</>（每回合至多叠加16层）",
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "持续叠加",
   "eventTypeIcon": "icon_bond",
@@ -12,12 +12,12 @@
     {
       "key": "key",
       "value": 0,
-      "valueStr": "act1autochess_gar_event_selfkillenemy"
+      "valueStr": "act2autochess_gar_event_onstart"
     },
     {
       "key": "garrison_event_key",
       "value": 0,
-      "valueStr": "gar_event_selfkillenemy"
+      "valueStr": "gar_event_onstart"
     },
     {
       "key": "garrison_type",
@@ -25,23 +25,18 @@
       "valueStr": "garrison_add_bond"
     },
     {
-      "key": "check_cnt",
-      "value": 1.0,
-      "valueStr": null
-    },
-    {
       "key": "bond_type",
-      "value": 0,
+      "value": 0.0,
       "valueStr": "bond_by_id"
     },
     {
       "key": "bond_id",
-      "value": 0,
+      "value": 0.0,
       "valueStr": "raidShip,indomShip"
     },
     {
       "key": "bond_add_type",
-      "value": 0,
+      "value": 0.0,
       "valueStr": "by_count"
     },
     {
@@ -56,9 +51,9 @@
     },
     {
       "key": "garrison_key",
-      "value": 0,
+      "value": 0.0,
       "valueStr": "garrison_10117_a"
     }
   ],
-  "description": "<战斗中>每击倒一名敌人使已激活的【突袭】【不屈】层数<@ba.vup>+4</>（每回合至多叠加16层）"
+  "description": "<战斗中>部署时使已激活的【突袭】【不屈】层数<@ba.vup>+4</>（每回合至多叠加16层）"
 }

@@ -1,9 +1,9 @@
 {
   "chessId": "chess_char_4_17_v079_a",
-  "desc": "<战斗中>【迅捷】每叠加3层，本干员攻击力<@ba.vup>+1%</>",
+  "desc": "<休整期结束时>使已激活的【迅捷】层数<@ba.vup>+12</>",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_231_a"
+    "garrison_245_a"
   ],
   "isGolden": false,
   "showTag": null,

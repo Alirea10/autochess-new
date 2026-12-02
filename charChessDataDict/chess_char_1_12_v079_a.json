@@ -1,6 +1,6 @@
 {
   "chessId": "chess_char_1_12_v079_a",
-  "desc": "<战斗中>每次开启技能时使已激活的【萨尔贡】层数<@ba.vup>+1</>（每回合至多叠加2层）",
+  "desc": "<战斗中>每次开启技能时使已激活的【萨尔贡】层数<@ba.vup>+3</>（每回合至多叠加3层）",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_10042_a"

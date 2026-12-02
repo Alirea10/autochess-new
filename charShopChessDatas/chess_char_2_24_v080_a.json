@@ -1,0 +1,17 @@
+{
+  "chessId": "chess_char_2_24_v080_a",
+  "goldenChessId": "chess_char_2_24_v080_b",
+  "chessLevel": 2,
+  "shopLevelSortId": 24,
+  "chessType": "PRESET",
+  "charId": "char_4078_bdhkgt",
+  "tmplId": null,
+  "defaultSkillIndex": 0,
+  "defaultUniEquipId": "uniequip_002_bdhkgt",
+  "backupCharId": "char_4078_bdhkgt",
+  "backupTmplId": null,
+  "backupCharSkillIndex": 0,
+  "backupCharUniEquipId": "uniequip_002_bdhkgt",
+  "backupCharPotRank": 0,
+  "isHidden": false
+}

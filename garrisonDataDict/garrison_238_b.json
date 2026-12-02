@@ -1,0 +1,19 @@
+{
+  "garrisonDesc": "<获得时>自身所属盟约层数<@ba.vup>+16</>（无需激活盟约）\\n<战斗中>部署时使自身已激活的盟约层数<@ba.vup>+16</>（每场战斗至多叠加48层）",
+  "eventType": "SERVER_GAIN",
+  "eventTypeDesc": "单次叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "eventEffect": null,
+  "effectType": "SERVER_ADD_BOND_CHESS_ALL",
+  "charLevel": 0,
+  "battleRuneKey": null,
+  "blackboard": [
+    {
+      "key": "count",
+      "value": 16.0,
+      "valueStr": null
+    }
+  ],
+  "description": "<获得时>自身所属盟约层数<@ba.vup>+16</>（无需激活盟约）\\n<战斗中>部署时使自身已激活的盟约层数<@ba.vup>+16</>（每场战斗至多叠加48层）"
+}

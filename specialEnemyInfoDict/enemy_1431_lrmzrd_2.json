@@ -1,7 +1,7 @@
 {
   "type": "CRITIC",
   "specialEnemyKey": "enemy_1431_lrmzrd_2",
-  "randomWeight": 10,
+  "randomWeight": 0,
   "isInFirstHalf": false,
   "attachedNormalEnemyKeys": [
     "enemy_1428_lrsoul"

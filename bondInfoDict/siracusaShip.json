@@ -55,13 +55,14 @@
     "chess_char_2_16_v079_a",
     "chess_char_2_16_v079_b"
   ],
-  "desc": "【叙拉古】干员部署后<@ba.vup>攻击速度</>提升，持续一定时间<@autochess.gray>（受层数影响）</>\n<在场<@autochess.dgreen>6</>名不同【叙拉古】干员>每次攻击时有一定概率为敌人随机附加一个异常状态，持续一定时间<@autochess.gray>（受层数影响）</>；当敌人存在<@ba.vup>2</>种或以上异常状态时，每秒对自身及周围造成一次真实伤害<@autochess.gray>（受层数影响）</>",
-  "effectId": "bondeffect_siracusa_2",
+  "desc": "【叙拉古】干员部署后<@ba.vup>攻击速度</>提升，持续一定时间<@autochess.gray>（受层数影响）</>\n<在场<@autochess.dgreen>6</>名不同【叙拉古】干员>【叙拉古】干员部署后进入等时长的隐匿状态，【叙拉古】干员隐匿状态下和脱离隐匿<@ba.vup>10</>秒内对敌人攻击时有<@ba.vup>3%</>的概率造成一定真实伤害<@autochess.gray>（受层数影响）</>并<@ba.vup>恐惧</>3秒",
+  "effectId": "bondeffect_siracusa",
   "iconId": "icon_siracusaShip",
   "isActiveInDeck": false,
   "maxInactiveBondCount": -1,
   "name": "叙拉古",
   "noSelect": false,
   "noStack": false,
-  "weight": 10
+  "weight": 10,
+  "identifier": 6
 }

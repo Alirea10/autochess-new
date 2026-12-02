@@ -1,0 +1,19 @@
+{
+  "chessId": "chess_char_2_24_v080_a",
+  "isGolden": false,
+  "status": {
+    "evolvePhase": "PHASE_1",
+    "charLevel": 60,
+    "skillLevel": 4,
+    "favorPoint": 0,
+    "equipLevel": 0
+  },
+  "upgradeChessId": "chess_char_2_24_v080_b",
+  "upgradeNum": 3,
+  "equipSlotNum": 2,
+  "showTag": null,
+  "garrisonIds": [
+    "garrison_20035_a"
+  ],
+  "desc": "<获得时>获得等同于当前调度中心等级的【炎】层数"
+}

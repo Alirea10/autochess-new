@@ -1,12 +1,14 @@
 {
   "chessId": "chess_kazdel_2_28_a",
-  "desc": "",
+  "desc": "<休整期结束时>使已激活的附加盟约层数<@ba.vup>+1</>",
   "equipSlotNum": 2,
-  "garrisonIds": null,
+  "garrisonIds": [
+    "garrison_252_a"
+  ],
   "isGolden": false,
   "showTag": null,
   "status": {
-    "charLevel": 60,
+    "charLevel": 55,
     "equipLevel": 0,
     "evolvePhase": "PHASE_1",
     "favorPoint": 0,

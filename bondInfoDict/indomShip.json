@@ -38,12 +38,8 @@
     "chess_char_4_18_b",
     "chess_rhodes_3_31_a",
     "chess_rhodes_3_31_b",
-    "chess_char_3_04_v079_a",
-    "chess_char_3_04_v079_b",
     "chess_char_4_08_v079_2_a",
     "chess_char_4_08_v079_2_b",
-    "chess_char_5_13_v079_a",
-    "chess_char_5_13_v079_b",
     "chess_char_2_12_v079_a",
     "chess_char_2_12_v079_b",
     "chess_char_4_16_v079_a",
@@ -57,7 +53,9 @@
     "chess_char_1_18_v079_a",
     "chess_char_1_18_v079_b",
     "chess_char_2_11_v079_2_a",
-    "chess_char_2_11_v079_2_b"
+    "chess_char_2_11_v079_2_b",
+    "chess_char_2_07_v079_a",
+    "chess_char_2_07_v079_b"
   ],
   "desc": "<@ba.vup>地面干员</>被击倒时，有概率立即<@ba.vup>重新部署</><@autochess.gray>（受层数影响）</>\n<在场<@autochess.dgreen>3</>名不同【不屈】干员><@ba.vup>地面干员</>被击倒时使场上所有干员<@ba.vup>技力+5</>",
   "effectId": "bondeffect_indom",

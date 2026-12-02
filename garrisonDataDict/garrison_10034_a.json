@@ -1,5 +1,5 @@
 {
-  "garrisonDesc": "<获得时>【炎】层数<@ba.vup>+2</>",
+  "garrisonDesc": "<获得时>【炎】【坚守】层数<@ba.vup>+2</>",
   "eventType": "SERVER_GAIN",
   "eventTypeDesc": "单次叠加",
   "eventTypeIcon": "icon_bond",
@@ -12,7 +12,7 @@
     {
       "key": "bond",
       "value": 0,
-      "valueStr": "yanShip"
+      "valueStr": "yanShip,steadShip"
     },
     {
       "key": "count",
@@ -20,5 +20,5 @@
       "valueStr": null
     }
   ],
-  "description": "<获得时>【炎】层数<@ba.vup>+2</>"
+  "description": "<获得时>【炎】【坚守】层数<@ba.vup>+2</>"
 }

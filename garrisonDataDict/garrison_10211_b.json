@@ -1,5 +1,5 @@
 {
-  "garrisonDesc": "<获得时>【叙拉古】层数<@ba.vup>+4</>",
+  "garrisonDesc": "<获得时>【叙拉古】层数<@ba.vup>+6</>",
   "eventType": "SERVER_GAIN",
   "eventTypeDesc": "单次叠加",
   "eventTypeIcon": "icon_bond",
@@ -16,9 +16,9 @@
     },
     {
       "key": "count",
-      "value": 4.0,
+      "value": 6.0,
       "valueStr": null
     }
   ],
-  "description": "<获得时>【叙拉古】层数<@ba.vup>+4</>"
+  "description": "<获得时>【叙拉古】层数<@ba.vup>+6</>"
 }

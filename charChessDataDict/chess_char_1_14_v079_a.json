@@ -1,6 +1,6 @@
 {
   "chessId": "chess_char_1_14_v079_a",
-  "desc": "<获得时>【炎】层数<@ba.vup>+2</>",
+  "desc": "<获得时>【炎】【坚守】层数<@ba.vup>+2</>",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_10034_a"

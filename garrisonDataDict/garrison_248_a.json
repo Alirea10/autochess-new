@@ -1,0 +1,19 @@
+{
+  "garrisonDesc": "<获得时>自身所属盟约层数<@ba.vup>+4</>（无需激活盟约）",
+  "eventType": "SERVER_GAIN",
+  "eventTypeDesc": "单次叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "eventEffect": null,
+  "effectType": "SERVER_ADD_BOND_CHESS_ALL",
+  "charLevel": 0,
+  "battleRuneKey": null,
+  "blackboard": [
+    {
+      "key": "count",
+      "value": 4.0,
+      "valueStr": null
+    }
+  ],
+  "description": "<获得时>自身所属盟约层数<@ba.vup>+4</>（无需激活盟约）"
+}

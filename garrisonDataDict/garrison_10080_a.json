@@ -1,5 +1,5 @@
 {
-  "garrisonDesc": "<休整期结束时>使已激活的【维多利亚】层数<@ba.vup>+1</>",
+  "garrisonDesc": "<休整期结束时>使已激活的【维多利亚】层数<@ba.vup>+3</>",
   "eventType": "SERVER_PREP_FIN",
   "eventTypeDesc": "持续叠加",
   "eventTypeIcon": "icon_bond",
@@ -16,7 +16,7 @@
     },
     {
       "key": "count",
-      "value": 1.0,
+      "value": 3.0,
       "valueStr": null
     },
     {
@@ -25,5 +25,5 @@
       "valueStr": "character_target_inboard"
     }
   ],
-  "description": "<休整期结束时>使已激活的【维多利亚】层数<@ba.vup>+1</>"
+  "description": "<休整期结束时>使已激活的【维多利亚】层数<@ba.vup>+3</>"
 }

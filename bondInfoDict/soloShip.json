@@ -30,7 +30,11 @@
     "chess_char_3_15_v079_a",
     "chess_char_3_15_v079_b",
     "chess_char_1_11_v079_2_a",
-    "chess_char_1_11_v079_2_b"
+    "chess_char_1_11_v079_2_b",
+    "chess_char_2_16_v079_a",
+    "chess_char_2_16_v079_b",
+    "chess_hero_6_28_v079_a",
+    "chess_hero_6_28_v079_b"
   ],
   "desc": "<在场1名【独行】干员>【独行】干员攻击力和生命值<@ba.vup>+60%</>，初始技力<@ba.vup>+15</><@autochess.gray>（在场2名及以上【独行】干员时失效）</>",
   "effectId": "bondeffect_solo",

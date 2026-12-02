@@ -1,5 +1,5 @@
 {
-  "garrisonDesc": "<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力<@ba.vup>+2%</>",
+  "garrisonDesc": "<获得时>自身所属盟约层数<@ba.vup>+8</>（无需激活盟约）；<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力<@ba.vup>+2%</>",
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "作战能力",
   "eventTypeIcon": "icon_battle",
@@ -35,5 +35,5 @@
       "valueStr": "garrison_10089_b"
     }
   ],
-  "description": "<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力<@ba.vup>+2%</>"
+  "description": "<获得时>自身所属盟约层数<@ba.vup>+8</>（无需激活盟约）；<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力<@ba.vup>+2%</>"
 }

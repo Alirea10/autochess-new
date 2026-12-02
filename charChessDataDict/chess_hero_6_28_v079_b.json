@@ -1,10 +1,9 @@
 {
   "chessId": "chess_hero_6_28_v079_b",
-  "desc": "<战斗中>周围12格每有一名敌人被击倒自身回复<@ba.vup>6</>点技力",
+  "desc": "<战斗中>【伊比利亚】每叠加1层，本干员攻击力<@ba.vup>+1%</>",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_10167_b",
-    "garrison_10169_b"
+    "garrison_10167_b"
   ],
   "isGolden": true,
   "showTag": null,

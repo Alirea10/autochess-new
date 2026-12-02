@@ -1,6 +1,6 @@
 {
   "chessId": "chess_char_1_17_v079_a",
-  "desc": "<休整期结束时>使已激活的【伊比利亚】层数+2",
+  "desc": "<休整期结束时>使已激活的【伊比利亚】层数+3",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_10107_a"

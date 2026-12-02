@@ -1,0 +1,24 @@
+{
+  "garrisonDesc": "<休整期结束时>使自身已激活的盟约层数<@ba.vup>+12</>",
+  "eventType": "SERVER_PREP_FIN",
+  "eventTypeDesc": "持续叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "eventEffect": null,
+  "effectType": "SERVER_ADD_BOND_CHESS_ALL",
+  "charLevel": 0,
+  "battleRuneKey": null,
+  "blackboard": [
+    {
+      "key": "count",
+      "value": 12.0,
+      "valueStr": null
+    },
+    {
+      "key": "conditionkey",
+      "value": 0.0,
+      "valueStr": "character_target_inboard"
+    }
+  ],
+  "description": "<休整期结束时>使自身已激活的盟约层数<@ba.vup>+12</>"
+}

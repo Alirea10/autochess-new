@@ -15,12 +15,12 @@
       {
         "key": "type",
         "value": 0,
-        "valueStr": "equip"
+        "valueStr": "char"
       },
       {
         "key": "chess",
         "value": 0,
-        "valueStr": "chess_item_4_10_e_a"
+        "valueStr": "chess_char_4_03_v079_a"
       }
     ]
   },
@@ -40,12 +40,12 @@
       {
         "key": "type",
         "value": 0,
-        "valueStr": "equip"
+        "valueStr": "char"
       },
       {
         "key": "chess",
         "value": 0,
-        "valueStr": "chess_item_4_10_e_a"
+        "valueStr": "chess_char_4_03_v079_a"
       }
     ]
   },
@@ -65,12 +65,12 @@
       {
         "key": "type",
         "value": 0,
-        "valueStr": "equip"
+        "valueStr": "char"
       },
       {
         "key": "chess",
         "value": 0,
-        "valueStr": "chess_item_4_10_e_a"
+        "valueStr": "chess_char_4_03_v079_a"
       }
     ]
   },
@@ -90,12 +90,12 @@
       {
         "key": "type",
         "value": 0,
-        "valueStr": "equip"
+        "valueStr": "char"
       },
       {
         "key": "chess",
         "value": 0,
-        "valueStr": "chess_item_4_10_e_a"
+        "valueStr": "chess_char_4_03_v079_a"
       }
     ]
   },
@@ -103,9 +103,9 @@
     "key": "auto_chess_effect_replace",
     "blackboard": [
       {
-        "key": "bondeffect_kjerag_2",
-        "value": 0,
-        "valueStr": "bondeffect_kjerag"
+        "key": "bondeffect_kjerag",
+        "value": 0.0,
+        "valueStr": "bondeffect_kjerag_2"
       }
     ]
   }

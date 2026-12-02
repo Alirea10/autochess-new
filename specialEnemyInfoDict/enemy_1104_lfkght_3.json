@@ -1,7 +1,7 @@
 {
   "type": "REBORN",
   "specialEnemyKey": "enemy_1104_lfkght_3",
-  "randomWeight": 10,
+  "randomWeight": 0,
   "isInFirstHalf": false,
   "attachedNormalEnemyKeys": [
     "enemy_1104_lfkght"

@@ -1,9 +1,10 @@
 {
   "chessId": "chess_char_6_19_v079_b",
-  "desc": "<战斗中>【卡西米尔】【谢拉格】【莱塔尼亚】每叠加3层，本干员技力自然回复速度<@ba.vup>+0.01</>/秒，生命上限<@ba.vup>+1%</>",
+  "desc": "<获得时>自身所属盟约层数<@ba.vup>+16</>（无需激活盟约）\\n<战斗中>部署时使自身已激活的盟约层数<@ba.vup>+16</>（每场战斗至多叠加48层）",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_232_b"
+    "garrison_238_b",
+    "garrison_240_b"
   ],
   "isGolden": true,
   "showTag": null,

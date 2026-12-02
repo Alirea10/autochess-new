@@ -19,7 +19,7 @@
       },
       {
         "key": "ex_atk_scale_base",
-        "value": 0.05999999865889549,
+        "value": 0.2,
         "valueStr": null
       },
       {
@@ -54,17 +54,17 @@
       },
       {
         "key": "ep_break_recover_speed_base",
-        "value": 0.4000000059604645,
+        "value": 0.8,
         "valueStr": null
       },
       {
         "key": "ep_break_recover_speed_per_stack",
-        "value": 0.003000000026077032,
+        "value": 0.015,
         "valueStr": null
       },
       {
         "key": "ep_break_recover_speed_max",
-        "value": 10.0,
+        "value": 30.0,
         "valueStr": null
       }
     ]

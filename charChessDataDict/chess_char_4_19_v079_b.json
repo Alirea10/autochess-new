@@ -1,9 +1,10 @@
 {
   "chessId": "chess_char_4_19_v079_b",
-  "desc": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】【迅捷】层数<@ba.vup>+2</>",
+  "desc": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】层数<@ba.vup>+4</>，【迅捷】层数<@ba.vup>+2</>",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_10100_b"
+    "garrison_10100_b",
+    "garrison_242_b"
   ],
   "isGolden": true,
   "showTag": null,

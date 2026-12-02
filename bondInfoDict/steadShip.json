@@ -40,8 +40,6 @@
     "chess_leithanien_4_33_v079_b",
     "chess_char_4_05_v079_a",
     "chess_char_4_05_v079_b",
-    "chess_char_6_03_v079_a",
-    "chess_char_6_03_v079_b",
     "chess_char_2_08_v079_a",
     "chess_char_2_08_v079_b",
     "chess_char_1_04_v079_a",
@@ -65,7 +63,9 @@
     "chess_ursus_1_91_a",
     "chess_ursus_1_91_b",
     "chess_kazdel_2_28_a",
-    "chess_kazdel_2_28_b"
+    "chess_kazdel_2_28_b",
+    "chess_char_1_14_v079_a",
+    "chess_char_1_14_v079_b"
   ],
   "desc": "所有干员<@ba.vup>生命值</>提升<@autochess.gray>（受层数影响）</>\n<在场<@autochess.dgreen>3</>名不同【坚守】干员>场上非【坚守】干员受到伤害时，所受伤害的<@ba.vup>40%</>由所有【坚守】干员<@ba.vup>平均承担</>。【坚守】干员受到伤害时，伤害来源将受到一定法术伤害<@autochess.gray>（受层数影响，每0.2秒至多触发1次）</>和持续<@ba.vup>5</>秒的<@ba.vup>40%</>脆弱效果",
   "effectId": "bondeffect_stead",

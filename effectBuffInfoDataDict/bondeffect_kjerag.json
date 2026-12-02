@@ -43,5 +43,25 @@
         "valueStr": null
       }
     ]
+  },
+  {
+    "key": "bond_layer_added_reward_equip",
+    "blackboard": [
+      {
+        "key": "layer",
+        "value": 100.0,
+        "valueStr": null
+      },
+      {
+        "key": "count",
+        "value": 1.0,
+        "valueStr": null
+      },
+      {
+        "key": "pool",
+        "value": 0.0,
+        "valueStr": "pool_equip_kjeragbond2"
+      }
+    ]
   }
 ]

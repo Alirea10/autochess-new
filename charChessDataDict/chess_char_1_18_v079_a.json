@@ -1,9 +1,9 @@
 {
   "chessId": "chess_char_1_18_v079_a",
-  "desc": "<获得时>【不屈】层数<@ba.vup>+4</>",
+  "desc": "<休整期结束时>自身售出价格<@ba.vup>+1</>（自身售出价格至多为3）",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_10123_a"
+    "garrison_251_a"
   ],
   "isGolden": false,
   "showTag": null,

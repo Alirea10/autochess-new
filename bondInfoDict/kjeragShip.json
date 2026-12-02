@@ -55,13 +55,14 @@
     "chess_char_6_19_v079_a",
     "chess_char_6_19_v079_b"
   ],
-  "desc": "【谢拉格】干员造成的<@ba.vup>伤害提升</>，对<@ba.vup>寒冷、冻结</>敌人获得额外提升<@autochess.gray>（受层数影响）</>\n<每叠加<@autochess.dgreen>100</>层>获得1件<@ba.vup>谢拉格不融冰</>\n<在场<@autochess.dgreen>6</>名不同【谢拉格】干员>战斗开始时召唤可自主行动的<@ba.vup>雪山巨人</><@autochess.gray>（攻击力和生命值受层数影响）</>；<@ba.vup>雪山巨人</>将在巨人和雪山形态间转换\n雪山形态：可以阻挡敌人并造成溅射伤害，攻击被冻结的敌人时造成高额法术伤害并解除目标的冻结状态\n巨人形态：可以移动并对敌人造成远程溅射伤害",
-  "effectId": "bondeffect_kjerag_2",
+  "desc": "【谢拉格】干员造成的<@ba.vup>伤害提升</>，对<@ba.vup>寒冷、冻结</>敌人获得额外提升<@autochess.gray>（受层数影响）</>\n<每叠加<@autochess.dgreen>100</>层>获得1件<@ba.vup>谢拉格不融冰</>\n<在场<@autochess.dgreen>6</>名不同【谢拉格】干员>战场上每25秒吹过一阵寒风使场上的敌人寒冷一定时间<@autochess.gray>（受层数影响）</>",
+  "effectId": "bondeffect_kjerag",
   "iconId": "icon_kjeragShip",
   "isActiveInDeck": false,
   "maxInactiveBondCount": -1,
   "name": "谢拉格",
   "noSelect": false,
   "noStack": false,
-  "weight": 10
+  "weight": 10,
+  "identifier": 4
 }

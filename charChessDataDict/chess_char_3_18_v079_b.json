@@ -1,12 +1,12 @@
 {
   "chessId": "chess_char_3_18_v079_b",
-  "desc": "<获得时> 获得<@ba.vup>1</>次免费刷新（触发2次后升级，至多获得3次免费刷新）",
+  "desc": "<获得时>自身所属盟约层数<@ba.vup>+12</>（无需激活盟约）",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_10074_b"
+    "garrison_239_b"
   ],
   "isGolden": true,
-  "showTag": "single",
+  "showTag": null,
   "status": {
     "charLevel": 60,
     "equipLevel": 1,

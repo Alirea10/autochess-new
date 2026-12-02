@@ -1,6 +1,6 @@
 {
   "chessId": "chess_char_5_13_v079_2_b",
-  "desc": "<战斗中>【叙拉古】【突袭】每叠加3层，本干员攻击力<@ba.vup>+2%</>",
+  "desc": "<战斗中>【叙拉古】【突袭】每叠加2层，本干员攻击力<@ba.vup>+2%</>",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_10078_b"

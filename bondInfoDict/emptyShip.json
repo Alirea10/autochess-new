@@ -39,7 +39,9 @@
     "chess_char_6_16_v079_2_a",
     "chess_char_6_16_v079_2_b",
     "chess_char_6_11_v079_a",
-    "chess_char_6_11_v079_b"
+    "chess_char_6_11_v079_b",
+    "chess_kazdel_2_28_a",
+    "chess_kazdel_2_28_b"
   ],
   "desc": "所有干员受到的物理和法术伤害<@ba.vup>-20%</>，【协防干员】伤害提升至<@ba.vup>120%</>，精锐【协防干员】造成伤害提升至<@ba.vup>140%</>",
   "effectId": "bondeffect_empty",

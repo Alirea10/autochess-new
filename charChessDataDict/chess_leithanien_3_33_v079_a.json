@@ -1,6 +1,6 @@
 {
   "chessId": "chess_leithanien_3_33_v079_a",
-  "desc": "<休整期结束时>使已激活的【莱塔尼亚】层数<@ba.vup>+4</>",
+  "desc": "<休整期结束时>使已激活的【莱塔尼亚】【精准】层数<@ba.vup>+3</>",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_10205_a"

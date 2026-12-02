@@ -34,17 +34,17 @@
       },
       {
         "key": "prob",
-        "value": 0.30000001192092896,
+        "value": 0.65,
         "valueStr": null
       },
       {
         "key": "ab_buff_duration_per_stack",
-        "value": 0.0017999999690800905,
+        "value": 0.003,
         "valueStr": null
       },
       {
         "key": "ab_buff_duration_base",
-        "value": 1.0,
+        "value": 1.5,
         "valueStr": null
       },
       {
@@ -59,12 +59,12 @@
       },
       {
         "key": "damage_value_per_stack",
-        "value": 10.0,
+        "value": 12.0,
         "valueStr": null
       },
       {
         "key": "damage_value_base",
-        "value": 800.0,
+        "value": 1400.0,
         "valueStr": null
       }
     ]

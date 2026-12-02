@@ -1,9 +1,9 @@
 {
   "chessId": "chess_char_2_22_a",
-  "desc": "<休整期结束时>使已激活的【突袭】层数<@ba.vup>+3</>",
+  "desc": "售出价格为<@ba.vup>2</>",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_10209_a"
+    "garrison_250_a"
   ],
   "isGolden": false,
   "showTag": null,

@@ -1,5 +1,5 @@
 {
-  "garrisonDesc": "<战斗中>造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）",
+  "garrisonDesc": "<战斗中>攻击力和生命上限+<@ba.vup>50%</>，造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）",
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "作战能力",
   "eventTypeIcon": "icon_battle",
@@ -20,5 +20,5 @@
       "valueStr": "garrison_10131_b"
     }
   ],
-  "description": "<战斗中>造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）"
+  "description": "<战斗中>攻击力和生命上限+<@ba.vup>50%</>，造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）"
 }

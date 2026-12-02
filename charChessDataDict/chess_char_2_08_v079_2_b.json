@@ -1,12 +1,12 @@
 {
   "chessId": "chess_char_2_08_v079_2_b",
-  "desc": "<获得时>获得两次免费刷新",
+  "desc": "<获得时>获得<@ba.vup>1</>次免费刷新（触发2次后升级，至多获得3次免费刷新）",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_10073_b"
+    "garrison_10074_b"
   ],
   "isGolden": true,
-  "showTag": null,
+  "showTag": "single",
   "status": {
     "charLevel": 55,
     "equipLevel": 1,

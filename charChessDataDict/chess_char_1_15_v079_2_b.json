@@ -1,9 +1,9 @@
 {
   "chessId": "chess_char_1_15_v079_2_b",
-  "desc": "<获得时>【聚合】层数<@ba.vup>+4</>",
+  "desc": "<售出时>下回合额外获得<@ba.vup>2</>资金",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_10115_b"
+    "garrison_244_b"
   ],
   "isGolden": true,
   "showTag": null,

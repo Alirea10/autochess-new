@@ -1,5 +1,5 @@
 {
-  "garrisonDesc": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】【迅捷】层数<@ba.vup>+1</>",
+  "garrisonDesc": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】层数<@ba.vup>+2</>，【迅捷】层数<@ba.vup>+1</>",
   "eventType": "SERVER_PREP_FIN",
   "eventTypeDesc": "持续叠加",
   "eventTypeIcon": "icon_bond",
@@ -17,11 +17,11 @@
     {
       "key": "bond",
       "value": 0,
-      "valueStr": "swiftShip,kazimierzShip"
+      "valueStr": "kazimierzShip"
     },
     {
       "key": "multi",
-      "value": 1.0,
+      "value": 2.0,
       "valueStr": null
     },
     {
@@ -30,5 +30,5 @@
       "valueStr": "character_target_inboard"
     }
   ],
-  "description": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】【迅捷】层数<@ba.vup>+1</>"
+  "description": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】层数<@ba.vup>+2</>，【迅捷】层数<@ba.vup>+1</>"
 }

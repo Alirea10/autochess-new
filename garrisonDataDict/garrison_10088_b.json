@@ -1,5 +1,5 @@
 {
-  "garrisonDesc": "<战斗中>对每名敌人首次造成伤害时使目标陷入<@ba.vup>4秒</>寒冷",
+  "garrisonDesc": "<战斗中>对每名敌人首次造成伤害时使目标陷入<@ba.vup>8秒</>寒冷",
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "作战能力",
   "eventTypeIcon": "icon_battle",
@@ -16,7 +16,7 @@
     },
     {
       "key": "cold",
-      "value": 4.0,
+      "value": 8.0,
       "valueStr": null
     },
     {
@@ -25,5 +25,5 @@
       "valueStr": "garrison_10088_b"
     }
   ],
-  "description": "<战斗中>对每名敌人首次造成伤害时使目标陷入<@ba.vup>4秒</>寒冷"
+  "description": "<战斗中>对每名敌人首次造成伤害时使目标陷入<@ba.vup>8秒</>寒冷"
 }

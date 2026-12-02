@@ -1,6 +1,6 @@
 {
   "chessId": "chess_char_2_14_v079_b",
-  "desc": "<获得时>获得两件精准狙击镜",
+  "desc": "<获得时>获得一件灵巧涡轮手套、精准狙击镜或随身身份牌，重复一次",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_10119_b"

@@ -1,9 +1,9 @@
 {
   "chessId": "chess_char_5_06_v079_b",
-  "desc": "<战斗中>【灵巧】【不屈】每叠加3层，本干员攻击力<@ba.vup>+2%</>",
+  "desc": "<休整期结束时>使自身已激活的盟约层数<@ba.vup>+24</>",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_10105_b"
+    "garrison_243_b"
   ],
   "isGolden": true,
   "showTag": null,

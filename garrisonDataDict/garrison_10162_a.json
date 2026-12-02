@@ -1,5 +1,5 @@
 {
-  "garrisonDesc": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+4（每回合至多叠加12层）",
+  "garrisonDesc": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+6（每回合至多叠加12层）",
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "持续叠加",
   "eventTypeIcon": "icon_bond",
@@ -41,7 +41,7 @@
     },
     {
       "key": "bond_add_count",
-      "value": 4.0,
+      "value": 6.0,
       "valueStr": null
     },
     {
@@ -55,5 +55,5 @@
       "valueStr": "garrison_10162_a"
     }
   ],
-  "description": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+4（每回合至多叠加12层）"
+  "description": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+6（每回合至多叠加12层）"
 }

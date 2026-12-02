@@ -1,39 +1,19 @@
 {
-  "garrisonDesc": "<战斗中>【炎】【投资人】每叠加3层，本干员攻击力<@ba.vup>+2%</>",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "作战能力",
-  "eventTypeIcon": "icon_battle",
-  "eventTypeSmallIcon": "s_icon_battle",
-  "eventEffect": "map_v079_buff03",
-  "effectType": "GAIN_BUFF",
+  "garrisonDesc": "<休整期结束时>使下个休整期额外获得<@ba.vup>2</>资金（此特质在整备区也生效）",
+  "eventType": "SERVER_PREP_FIN",
+  "eventTypeDesc": "整备能力",
+  "eventTypeIcon": "icon_gold",
+  "eventTypeSmallIcon": "s_icon_gold",
+  "eventEffect": "map_v079_buff04",
+  "effectType": "SERVER_ONCE_GOLD",
   "charLevel": 0,
-  "battleRuneKey": "env_gbuff_new_with_verify",
+  "battleRuneKey": null,
   "blackboard": [
     {
-      "key": "key",
-      "value": 0,
-      "valueStr": "act1autochess_gar_eff_attrByBond"
-    },
-    {
-      "key": "divide_num",
-      "value": 3.0,
+      "key": "count",
+      "value": 2.0,
       "valueStr": null
-    },
-    {
-      "key": "bond_id",
-      "value": 0,
-      "valueStr": "yanShip,investShip"
-    },
-    {
-      "key": "atk",
-      "value": 0.019999999552965164,
-      "valueStr": null
-    },
-    {
-      "key": "garrison_key",
-      "value": 0,
-      "valueStr": "garrison_10040_b"
     }
   ],
-  "description": "<战斗中>【炎】【投资人】每叠加3层，本干员攻击力<@ba.vup>+2%</>"
+  "description": "<休整期结束时>使下个休整期额外获得<@ba.vup>2</>资金（此特质在整备区也生效）"
 }

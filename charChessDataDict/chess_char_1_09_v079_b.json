@@ -1,6 +1,6 @@
 {
   "chessId": "chess_char_1_09_v079_b",
-  "desc": "<休整期结束时>使已激活的【奥术】层数<@ba.vup>+2</>",
+  "desc": "<休整期结束时>使已激活的【奥术】【灵巧】层数<@ba.vup>+2</>",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_10108_b"

@@ -1,5 +1,5 @@
 {
-  "garrisonDesc": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】【精准】层数<@ba.vup>+1</>（每回合至多叠加8层）",
+  "garrisonDesc": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数<@ba.vup>+1</>（每回合至多叠加14层）",
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "持续叠加",
   "eventTypeIcon": "icon_bond",
@@ -27,7 +27,7 @@
     {
       "key": "bond_id",
       "value": 0,
-      "valueStr": "leithanienShip,preciShip"
+      "valueStr": "leithanienShip"
     },
     {
       "key": "bond_add_count",
@@ -41,7 +41,7 @@
     },
     {
       "key": "max_add_count_per_battle",
-      "value": 8.0,
+      "value": 14.0,
       "valueStr": null
     },
     {
@@ -65,5 +65,5 @@
       "valueStr": "gar_event_enemykilled_inrange"
     }
   ],
-  "description": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】【精准】层数<@ba.vup>+1</>（每回合至多叠加8层）"
+  "description": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数<@ba.vup>+1</>（每回合至多叠加14层）"
 }

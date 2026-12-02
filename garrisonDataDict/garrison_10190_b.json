@@ -1,5 +1,5 @@
 {
-  "garrisonDesc": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】【迅捷】层数<@ba.vup>+2</>（每场战斗至多叠加32层）",
+  "garrisonDesc": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】层数<@ba.vup>+2</>（每场战斗至多叠加32层），【迅捷】层数<@ba.vup>+2</>（每场战斗至多叠加16层）",
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "持续叠加",
   "eventTypeIcon": "icon_bond",
@@ -37,7 +37,7 @@
     {
       "key": "bond_id",
       "value": 0,
-      "valueStr": "ursusShip,swiftShip"
+      "valueStr": "ursusShip"
     },
     {
       "key": "bond_add_type",
@@ -56,7 +56,7 @@
     },
     {
       "key": "kill_count",
-      "value": 1.0,
+      "value": 2.0,
       "valueStr": null
     },
     {
@@ -65,5 +65,5 @@
       "valueStr": null
     }
   ],
-  "description": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】【迅捷】层数<@ba.vup>+2</>（每场战斗至多叠加32层）"
+  "description": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】层数<@ba.vup>+2</>（每场战斗至多叠加32层），【迅捷】层数<@ba.vup>+2</>（每场战斗至多叠加16层）"
 }

@@ -1,12 +1,12 @@
 {
   "chessId": "chess_hero_6_29_v079_b",
-  "desc": "<获得时> 【谢拉格】层数<@ba.vup>+1</>（每次触发后升级，至多叠加12层）",
+  "desc": "<战斗中>对每名敌人首次造成伤害时使目标陷入<@ba.vup>8秒</>寒冷",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_10050_b"
+    "garrison_10088_b"
   ],
   "isGolden": true,
-  "showTag": "single",
+  "showTag": null,
   "status": {
     "charLevel": 60,
     "equipLevel": 1,

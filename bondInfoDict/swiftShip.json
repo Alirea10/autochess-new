@@ -61,8 +61,6 @@
     "chess_char_5_15_v079_b",
     "chess_char_5_03_v079_a",
     "chess_char_5_03_v079_b",
-    "chess_char_4_13_v079_a",
-    "chess_char_4_13_v079_b",
     "chess_char_3_18_v079_a",
     "chess_char_3_18_v079_b",
     "chess_char_6_10_v079_a",
@@ -78,7 +76,13 @@
     "chess_char_5_25_a",
     "chess_char_5_25_b",
     "chess_char_3_27_a",
-    "chess_char_3_27_b"
+    "chess_char_3_27_b",
+    "chess_char_3_14_v079_a",
+    "chess_char_3_14_v079_b",
+    "chess_char_6_16_v079_a",
+    "chess_char_6_16_v079_b",
+    "chess_char_6_01_v079_a",
+    "chess_char_6_01_v079_b"
   ],
   "desc": "【迅捷】干员技能结束时有概率<@autochess.gray>（受层数影响）</>立刻回复<@ba.vup>12点</>技力\n<达到<@autochess.dgreen>40</>层>所有干员技能结束时有等概率额外回复<@ba.vup>15点</>技力",
   "effectId": "bondeffect_swift",

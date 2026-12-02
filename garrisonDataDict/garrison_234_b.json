@@ -1,5 +1,5 @@
 {
-  "garrisonDesc": "<战斗中>【精准】每叠加2层，本干员技力自然回复速度<@ba.vup>+0.01</>/秒",
+  "garrisonDesc": "<战斗中>【精准】【迅捷】每叠加5层，本干员攻击力<@ba.vup>+2%</>",
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "作战能力",
   "eventTypeIcon": "icon_battle",
@@ -21,19 +21,19 @@
     },
     {
       "key": "divide_num",
-      "value": 2.0,
+      "value": 5.0,
       "valueStr": null
     },
     {
       "key": "bond_id",
       "value": 0,
-      "valueStr": "preciShip"
+      "valueStr": "preciShip,swiftShip"
     },
     {
-      "key": "sp_recovery_per_sec",
-      "value": 0.009999999776482582,
+      "key": "atk",
+      "value": 0.02,
       "valueStr": null
     }
   ],
-  "description": "<战斗中>【精准】每叠加2层，本干员技力自然回复速度<@ba.vup>+0.01</>/秒"
+  "description": "<战斗中>【精准】【迅捷】每叠加5层，本干员攻击力<@ba.vup>+2%</>"
 }

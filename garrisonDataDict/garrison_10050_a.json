@@ -1,5 +1,5 @@
 {
-  "garrisonDesc": "<获得时>【谢拉格】层数<@ba.vup>+{showtag_value_1}</>（每次触发后升级，至多叠加12层）",
+  "garrisonDesc": "<获得时>【谢拉格】层数<@ba.vup>+{showtag_value_1}</>（每次触发后升级，至多叠加8层）",
   "eventType": "SERVER_GAIN",
   "eventTypeDesc": "单次叠加",
   "eventTypeIcon": "icon_bond",
@@ -26,9 +26,9 @@
     },
     {
       "key": "max_count",
-      "value": 11.0,
+      "value": 7.0,
       "valueStr": null
     }
   ],
-  "description": "<获得时>【谢拉格】层数<@ba.vup>+{showtag_value_1}</>（每次触发后升级，至多叠加12层）"
+  "description": "<获得时>【谢拉格】层数<@ba.vup>+{showtag_value_1}</>（每次触发后升级，至多叠加8层）"
 }

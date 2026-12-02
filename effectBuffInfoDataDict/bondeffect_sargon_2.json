@@ -104,12 +104,12 @@
       },
       {
         "key": "act3autochess_bond_eff_sargon_power[tile_buff][mag_damage_2].magic_damage_base",
-        "value": 800.0,
+        "value": 1200.0,
         "valueStr": null
       },
       {
         "key": "act3autochess_bond_eff_sargon_power[tile_buff][mag_damage_2].magic_damage_per_stack",
-        "value": 4.0,
+        "value": 8.0,
         "valueStr": null
       },
       {

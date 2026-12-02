@@ -1,5 +1,5 @@
 {
-  "garrisonDesc": "<战斗中>【叙拉古】【突袭】每叠加3层，本干员攻击力<@ba.vup>+1%</>",
+  "garrisonDesc": "<战斗中>【叙拉古】【突袭】每叠加2层，本干员攻击力<@ba.vup>+1%</>",
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "作战能力",
   "eventTypeIcon": "icon_battle",
@@ -16,7 +16,7 @@
     },
     {
       "key": "divide_num",
-      "value": 3.0,
+      "value": 2.0,
       "valueStr": null
     },
     {
@@ -35,5 +35,5 @@
       "valueStr": "garrison_10078_a"
     }
   ],
-  "description": "<战斗中>【叙拉古】【突袭】每叠加3层，本干员攻击力<@ba.vup>+1%</>"
+  "description": "<战斗中>【叙拉古】【突袭】每叠加2层，本干员攻击力<@ba.vup>+1%</>"
 }

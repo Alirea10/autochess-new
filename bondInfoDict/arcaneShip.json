@@ -50,8 +50,6 @@
     "chess_char_4_39_b",
     "chess_char_6_20_v079_a",
     "chess_char_6_20_v079_b",
-    "chess_ursus_5_25_v079_a",
-    "chess_ursus_5_25_v079_b",
     "chess_char_5_04_v079_2_a",
     "chess_char_5_04_v079_2_b",
     "chess_char_6_02_v079_a",
@@ -77,7 +75,11 @@
     "chess_char_5_12_v079_a",
     "chess_char_5_12_v079_b",
     "chess_char_6_07_v079_2_a",
-    "chess_char_6_07_v079_2_b"
+    "chess_char_6_07_v079_2_b",
+    "chess_ursus_3_24_v079_a",
+    "chess_ursus_3_24_v079_b",
+    "chess_char_6_18_v079_a",
+    "chess_char_6_18_v079_b"
   ],
   "desc": "【奥术】干员造成伤害时，额外附加一次一定攻击力的<@ba.vup>法术伤害</><@autochess.gray>（受层数影响）</>\n<在场<@autochess.dgreen>3</>名不同【奥术】干员>场上所有敌人每次受到伤害时<@ba.vup>法术抗性降低</><@autochess.gray>（上限受层数影响）</>；【奥术】干员攻击范围内敌人的隐匿效果<@ba.vup>失效</>",
   "effectId": "bondeffect_arcane",

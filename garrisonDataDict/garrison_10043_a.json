@@ -1,5 +1,5 @@
 {
-  "garrisonDesc": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数<@ba.vup>+2</>（每回合至多叠加4层）",
+  "garrisonDesc": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数<@ba.vup>+5</>（每回合至多叠加5层）",
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "持续叠加",
   "eventTypeIcon": "icon_bond",
@@ -41,12 +41,12 @@
     },
     {
       "key": "bond_add_count",
-      "value": 2.0,
+      "value": 5.0,
       "valueStr": null
     },
     {
       "key": "max_add_count_per_battle",
-      "value": 4.0,
+      "value": 5.0,
       "valueStr": null
     },
     {
@@ -55,5 +55,5 @@
       "valueStr": "garrison_10043_a"
     }
   ],
-  "description": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数<@ba.vup>+2</>（每回合至多叠加4层）"
+  "description": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数<@ba.vup>+5</>（每回合至多叠加5层）"
 }
