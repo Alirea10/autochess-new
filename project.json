@@ -86,7 +86,7 @@
               "rimBShip",
               "iberiaShip"
             ],
-            "drawCount": 10,
+            "drawCount": 9,
             "name": "核心盟约"
           },
           "custom1": {
@@ -112,13 +112,13 @@
               "rtisanShip",
               "docShip"
             ],
-            "drawCount": 2,
+            "drawCount": 5,
             "name": "小盟约"
           }
         },
         "version": 1
       },
-      "coreBondBanCount": 10,
+      "coreBondBanCount": 9,
       "coreBondIds": [
         "yanShip",
         "sargonShip",
@@ -139,7 +139,7 @@
         "rimBShip",
         "iberiaShip"
       ],
-      "minorBondBanCount": 2,
+      "minorBondBanCount": 5,
       "minorBondIds": [
         "arcaneShip",
         "deputShip",
@@ -163,7 +163,21 @@
         "investShip",
         "soloShip",
         "testBond"
-      ]
+      ],
+      "policy": {
+        "defaults": {
+          "draw": "pools",
+          "judgment": "core-all",
+          "sharedMinor": 2,
+          "total": 8
+        },
+        "modes": {
+          "SINGLE": {
+            "draw": "choice"
+          }
+        },
+        "version": 1
+      }
     },
     "baseRewardDataList": [],
     "battleDataDict": {
