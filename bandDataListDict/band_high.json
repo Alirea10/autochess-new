@@ -4,6 +4,7 @@
   "bandType": "GENERAL",
   "inactiveModeIdList": [],
   "bandDesc": "【专享情报】\\n<@autochess.dgreen>点击使用（消耗3）</>：进行一次<@ba.vup>特殊刷新</>：此次刷新出现的干员优先为已部署在场上的干员<@ba.vdown>（每场模拟限1次）</>",
+  "bandIconId": "icon_mitm",
   "totalHp": 30,
   "effectId": "aceffect_band_106",
   "victorCount": 3,

@@ -4,6 +4,7 @@
   "bandType": "GENERAL",
   "inactiveModeIdList": [],
   "bandDesc": "【内部货源】\\n<@autochess.dgreen>点击使用（消耗0）</>：下一件购买的装备价格<@ba.vup>-1</>（最多减至0）",
+  "bandIconId": "icon_skybx",
   "totalHp": 28,
   "effectId": "aceffect_band_73",
   "victorCount": 3,

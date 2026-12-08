@@ -4,6 +4,7 @@
   "bandType": "GENERAL",
   "inactiveModeIdList": [],
   "bandDesc": "【不稳定要素】\\n<@autochess.dgreen>第4回合解锁</>\\n<@autochess.dgreen>拖拽使用（消耗0）</>：选择一名我方干员，立即使其变为更高一阶的随机干员（最高不超过6阶）",
+  "bandIconId": "icon_quintus",
   "totalHp": 24,
   "effectId": "aceffect_band_111",
   "victorCount": 3,

@@ -4,6 +4,7 @@
   "bandType": "GENERAL",
   "inactiveModeIdList": [],
   "bandDesc": "【好多委托！】\\n<@autochess.dgreen>被动效果</>：每次进入休整期时，从2个随机指令中选择1个并替换当前指令",
+  "bandIconId": "icon_ayaji",
   "totalHp": 21,
   "effectId": "aceffect_band_72",
   "victorCount": 3,

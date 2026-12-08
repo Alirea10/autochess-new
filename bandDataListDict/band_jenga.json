@@ -4,6 +4,7 @@
   "bandType": "GENERAL",
   "inactiveModeIdList": [],
   "bandDesc": "【条文修正】\\n<@autochess.dgreen>第4回合解锁</>\\n<@autochess.dgreen>拖拽使用（消耗0）</>：选择一名我方干员，使该干员已激活的所有盟约层数<@ba.vup>+9</><@ba.acrem>（冷却3回合）</>",
+  "bandIconId": "icon_provs",
   "totalHp": 26,
   "effectId": "aceffect_band_88",
   "victorCount": 3,
