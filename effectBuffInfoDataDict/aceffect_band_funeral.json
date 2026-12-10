@@ -1,0 +1,13 @@
+[
+  {
+    "blackboard": [
+      {
+        "key": "bond_stack_percent",
+        "value": 50,
+        "valueStr": null
+      }
+    ],
+    "countType": "NONE",
+    "key": "band_teammate_eliminated_inherit"
+  }
+]

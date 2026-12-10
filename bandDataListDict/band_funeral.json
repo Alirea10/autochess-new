@@ -1,0 +1,41 @@
+{
+  "bandDesc": "【送葬】<@autochess.dgreen>被动效果</>：队友淘汰时，继承其整备区和场上的所有角色，以及其各个已激活盟约的<@ba.vup>50%</>永久层数（向下取整）。每局限一次。\n<@ba.acrem>须开启「立即死亡」。仅继承角色本体。多人携带时，由队伍中首位符合条件的玩家继承。</>",
+  "bandIconId": "native-avatar:char_1032_excu2",
+  "bandId": "band_funeral",
+  "bandRewardModulus": 1,
+  "effectId": "aceffect_band_funeral",
+  "modeTypeList": [
+    "MULTI"
+  ],
+  "sortId": 46,
+  "totalHp": 35,
+  "updateTime": 1796918400,
+  "victorCount": 3,
+  "bandType": "NEW",
+  "inactiveModeIdList": [
+    "mode_single_1",
+    "mode_single_2",
+    "mode_single_3",
+    "mode_single_4",
+    "mode_single_5",
+    "mode_single_6",
+    "mode_single_7",
+    "mode_single_8",
+    "mode_single_9",
+    "mode_single_10",
+    "mode_single_11",
+    "mode_single_12",
+    "mode_single_13",
+    "mode_single_14",
+    "mode_single_15",
+    "mode_single_16",
+    "mode_single_17",
+    "mode_single_18",
+    "mode_single_19",
+    "mode_single_20",
+    "mode_training_2"
+  ],
+  "masterVictorCount": 3,
+  "offseasonPriority": 0,
+  "relateBondList": null
+}

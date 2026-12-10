@@ -1,0 +1,12 @@
+{
+  "continuedRound": -1,
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
+  "effectDecoIconId": null,
+  "effectDesc": "【送葬】<@autochess.dgreen>被动效果</>：队友淘汰时，继承其整备区和场上的所有角色，以及其各个已激活盟约的<@ba.vup>50%</>永久层数（向下取整）。每局限一次。\n<@ba.acrem>须开启「立即死亡」。仅继承角色本体。多人携带时，由队伍中首位符合条件的玩家继承。</>",
+  "effectId": "aceffect_band_funeral",
+  "effectName": "送葬",
+  "effectType": "BAND_SKILL",
+  "enemyPrice": 0,
+  "showTag": null
+}

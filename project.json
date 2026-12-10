@@ -10034,6 +10034,23 @@
         ],
         "unlockType": "band_skill_load_by_round"
       },
+      "aceffect_band_funeral": {
+        "bandId": "band_funeral",
+        "effectId": "aceffect_band_funeral",
+        "isUnusableAtSpecialRecruit": false,
+        "minorUnlock": false,
+        "skillAvailCount": 0,
+        "skillAvailType": "DEFAULT",
+        "skillCost": 0,
+        "skillDesc": "【送葬】<@autochess.dgreen>被动效果</>：队友淘汰时，继承其整备区和场上的所有角色，以及其各个已激活盟约的<@ba.vup>50%</>永久层数（向下取整）。每局限一次。\n<@ba.acrem>须开启「立即死亡」。仅继承角色本体。多人携带时，由队伍中首位符合条件的玩家继承。</>",
+        "skillType": "PASSIVE",
+        "targetFilterType": null,
+        "targetTip": null,
+        "targetType": null,
+        "unlockEffectId": null,
+        "unlockParam": [],
+        "unlockType": "band_skill_load"
+      },
       "aceffect_band_no_rivals": {
         "bandId": "band_no_rivals",
         "effectId": "aceffect_band_no_rivals",
