@@ -1,0 +1,102 @@
+{
+  "templateKey": "dream.iris.watch",
+  "effectKey": "",
+  "onEventPriority": "DEFAULT",
+  "eventToActions": {
+    "ON_BUFF_START": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
+        "_conditionNode": {
+          "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalCombo, Assembly-CSharp",
+          "_abnormalCombo": "SLEEPING",
+          "_targetType": "BUFF_OWNER",
+          "_isUnset": false
+        },
+        "_succeedNodes": [
+          {
+            "$type": "Torappu.Battle.Action.Nodes+AssignValueToBB, Assembly-CSharp",
+            "_assignString": false,
+            "_blackboardKey": "dream_was_sleeping",
+            "_copyFromKey": null,
+            "_value": 1,
+            "_blackboardSource": "CURRENT",
+            "_keySource": "CONSTANT",
+            "_keyTargetType": "TARGET"
+          }
+        ],
+        "_failNodes": [
+          {
+            "$type": "Torappu.Battle.Action.Nodes+AssignValueToBB, Assembly-CSharp",
+            "_assignString": false,
+            "_blackboardKey": "dream_was_sleeping",
+            "_copyFromKey": null,
+            "_value": 0,
+            "_blackboardSource": "CURRENT",
+            "_keySource": "CONSTANT",
+            "_keyTargetType": "TARGET"
+          }
+        ]
+      }
+    ],
+    "ON_ABNORMAL_FLAG_DIRTY": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
+        "_conditionNode": {
+          "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalCombo, Assembly-CSharp",
+          "_abnormalCombo": "SLEEPING",
+          "_targetType": "BUFF_OWNER",
+          "_isUnset": false
+        },
+        "_succeedNodes": [
+          {
+            "$type": "Torappu.Battle.Action.Nodes+IsBlackboardZero, Assembly-CSharp",
+            "_var": "dream_was_sleeping",
+            "_noVarShowWarning": true
+          },
+          {
+            "$type": "Torappu.Battle.Action.Nodes+AssignValueToBB, Assembly-CSharp",
+            "_assignString": false,
+            "_blackboardKey": "dream_was_sleeping",
+            "_copyFromKey": null,
+            "_value": 1,
+            "_blackboardSource": "CURRENT",
+            "_keySource": "CONSTANT",
+            "_keyTargetType": "TARGET"
+          },
+          {
+            "$type": "Torappu.Battle.Action.Nodes+CheckUnitAlive, Assembly-CSharp",
+            "_ownerType": "BUFF_SOURCE"
+          },
+          {
+            "$type": "Torappu.Battle.Action.Nodes+CheckTargetInRange, Assembly-CSharp",
+            "_targetType": "BUFF_OWNER",
+            "_soureceType": "BUFF_SOURCE",
+            "_rangeId": "",
+            "_autoRange": true,
+            "_checkRadius": false,
+            "_rangeRadius": 0,
+            "_customDirection": false,
+            "_direction": 0,
+            "_directionKey": "direction"
+          },
+          {
+            "$type": "Torappu.Battle.Action.Nodes+AutoChessTriggerGarrisonAbility, Assembly-CSharp",
+            "_target": "BUFF_SOURCE"
+          }
+        ],
+        "_failNodes": [
+          {
+            "$type": "Torappu.Battle.Action.Nodes+AssignValueToBB, Assembly-CSharp",
+            "_assignString": false,
+            "_blackboardKey": "dream_was_sleeping",
+            "_copyFromKey": null,
+            "_value": 0,
+            "_blackboardSource": "CURRENT",
+            "_keySource": "CONSTANT",
+            "_keyTargetType": "TARGET"
+          }
+        ]
+      }
+    ]
+  }
+}

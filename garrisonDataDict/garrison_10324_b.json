@@ -1,0 +1,54 @@
+{
+  "battleRuneKey": "env_gbuff_new_with_verify",
+  "blackboard": [
+    {
+      "key": "key",
+      "value": 0,
+      "valueStr": "dream.iris.inrange"
+    },
+    {
+      "key": "garrison_key",
+      "value": 0,
+      "valueStr": "garrison_10324_b"
+    },
+    {
+      "key": "garrison_type",
+      "value": 0,
+      "valueStr": "garrison_add_bond"
+    },
+    {
+      "key": "bond_type",
+      "value": 0,
+      "valueStr": "bond_by_id"
+    },
+    {
+      "key": "bond_id",
+      "value": 0,
+      "valueStr": "dreamShip"
+    },
+    {
+      "key": "bond_add_type",
+      "value": 0,
+      "valueStr": "by_count"
+    },
+    {
+      "key": "bond_add_count",
+      "value": 4,
+      "valueStr": null
+    },
+    {
+      "key": "max_add_count_per_battle",
+      "value": 40,
+      "valueStr": null
+    }
+  ],
+  "charLevel": 0,
+  "description": "<战斗中>攻击范围内每有一个单位进入<@ba.vup>沉睡</>，使已激活的【梦城堡】层数<@ba.vup>+4</>（每场战斗至多<@ba.vup>40</>层）",
+  "effectType": "ADD_BOND",
+  "eventEffect": null,
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "持续叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "garrisonDesc": "<战斗中>攻击范围内每有一个单位进入<@ba.vup>沉睡</>，使已激活的【梦城堡】层数<@ba.vup>+4</>（每场战斗至多<@ba.vup>40</>层）"
+}

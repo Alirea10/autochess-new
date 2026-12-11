@@ -23,7 +23,9 @@
     "chess_dream_2_41_a",
     "chess_dream_2_41_b",
     "chess_dream_3_41_a",
-    "chess_dream_3_41_b"
+    "chess_dream_3_41_b",
+    "chess_dream_4_41_a",
+    "chess_dream_4_41_b"
   ],
   "desc": "【梦境链接】部署【梦城堡】干员时，将该干员脚下地块标记为<@autochess.dgreen>明晰梦域</>。位于梦域的干员可发起<@ba.vup>“梦境通讯”</>，技力自然回复速度<@ba.vup>+1</>/秒，造成伤害时使敌人<@ba.vup>沉睡1秒</>。陷入沉睡的敌人受到的伤害提高<@ba.vup>{0:0%}</><@autochess.gray>（受层数影响）</>。",
   "descParamBaseList": [

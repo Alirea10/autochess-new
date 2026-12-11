@@ -1,0 +1,19 @@
+{
+  "chessId": "chess_dream_4_41_a",
+  "desc": "<战斗中>攻击范围内每有一个单位进入<@ba.vup>沉睡</>，使已激活的【梦城堡】层数<@ba.vup>+2</>（每场战斗至多<@ba.vup>20</>层）",
+  "equipSlotNum": 2,
+  "garrisonIds": [
+    "garrison_10324_a"
+  ],
+  "isGolden": false,
+  "showTag": null,
+  "status": {
+    "charLevel": 1,
+    "equipLevel": 0,
+    "evolvePhase": "PHASE_2",
+    "favorPoint": 0,
+    "skillLevel": 4
+  },
+  "upgradeChessId": "chess_dream_4_41_b",
+  "upgradeNum": 3
+}
