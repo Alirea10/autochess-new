@@ -1,0 +1,19 @@
+{
+  "chessId": "chess_dream_6_41_b",
+  "desc": "<战斗开始时>使场上的【梦城堡】干员获得特质“【梦城堡】每叠加<@autochess.dgreen>3</>层，本干员对<@ba.vup>沉睡</>敌人造成的伤害提高<@ba.vup>4%</>”",
+  "equipSlotNum": 2,
+  "garrisonIds": [
+    "garrison_10325_b"
+  ],
+  "isGolden": true,
+  "showTag": null,
+  "status": {
+    "charLevel": 60,
+    "equipLevel": 3,
+    "evolvePhase": "PHASE_2",
+    "favorPoint": 0,
+    "skillLevel": 7
+  },
+  "upgradeChessId": null,
+  "upgradeNum": 0
+}

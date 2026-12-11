@@ -1,0 +1,24 @@
+{
+  "battleRuneKey": "give_garrison_to_all",
+  "blackboard": [
+    {
+      "key": "check_bond_id",
+      "value": 0,
+      "valueStr": "dreamShip"
+    },
+    {
+      "key": "give_garrison_id",
+      "value": 0,
+      "valueStr": "garrison_10325_d"
+    }
+  ],
+  "charLevel": 0,
+  "description": "<战斗开始时>使场上的【梦城堡】干员获得特质“【梦城堡】每叠加<@autochess.dgreen>3</>层，本干员对<@ba.vup>沉睡</>敌人造成的伤害提高<@ba.vup>4%</>”",
+  "effectType": "GAIN_BUFF",
+  "eventEffect": null,
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "作战能力",
+  "eventTypeIcon": "icon_battle",
+  "eventTypeSmallIcon": "s_icon_battle",
+  "garrisonDesc": "<战斗开始时>使场上的【梦城堡】干员获得特质“【梦城堡】每叠加<@autochess.dgreen>3</>层，本干员对<@ba.vup>沉睡</>敌人造成的伤害提高<@ba.vup>4%</>”"
+}
