@@ -8,10 +8,8 @@
   "activeType": "BATTLE",
   "bondId": "preciShip",
   "chessIdList": [
-    "chess_char_2_01_a",
     "chess_char_4_06_a",
     "chess_char_4_14_a",
-    "chess_char_2_01_b",
     "chess_char_4_06_b",
     "chess_char_4_14_b",
     "chess_rainbow_6_21_b",
