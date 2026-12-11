@@ -1,9 +1,9 @@
 {
   "chessId": "chess_rainbow_3_23_b",
-  "desc": "<战斗开始时>使<@ba.vup>所有</>【彩虹小队】干员获得特质“击倒敌人时，使已激活的【彩虹小队】层数<@ba.vup>+1</>”",
+  "desc": "<战斗中>攻击范围内每有一名敌人被击倒，使已激活的【彩虹小队】层数<@ba.vup>+2</>（每场战斗至多叠加<@ba.vup>40</>层）",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_162_b"
+    "garrison_10306_b"
   ],
   "isGolden": true,
   "showTag": null,
