@@ -1,0 +1,19 @@
+{
+  "chessId": "chess_dream_1_41_a",
+  "desc": "<获得时>【梦城堡】层数<@ba.vup>+2</>（无需激活盟约）",
+  "equipSlotNum": 2,
+  "garrisonIds": [
+    "garrison_10321_a"
+  ],
+  "isGolden": false,
+  "showTag": null,
+  "status": {
+    "charLevel": 55,
+    "equipLevel": 0,
+    "evolvePhase": "PHASE_1",
+    "favorPoint": 0,
+    "skillLevel": 4
+  },
+  "upgradeChessId": "chess_dream_1_41_b",
+  "upgradeNum": 3
+}
