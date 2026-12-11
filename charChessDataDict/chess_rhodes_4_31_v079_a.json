@@ -1,10 +1,9 @@
 {
   "chessId": "chess_rhodes_4_31_v079_a",
-  "desc": "<战斗中>周围八格干员每场战斗的叠层上限<@ba.vup>+30%</>",
+  "desc": "<获得时>获得<@ba.vup>1</>个“M3茧甲”",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_10153_a",
-    "garrison_10157_a"
+    "garrison_10308_a"
   ],
   "isGolden": false,
   "showTag": null,

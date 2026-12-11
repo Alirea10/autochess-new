@@ -27,7 +27,9 @@
     "chess_char_5_09_v079_a",
     "chess_char_5_09_v079_b",
     "chess_mujica_4_28_a",
-    "chess_mujica_4_28_b"
+    "chess_mujica_4_28_b",
+    "chess_rhodes_4_31_v079_a",
+    "chess_rhodes_4_31_v079_b"
   ],
   "desc": "【聚合】干员攻击范围内的我方单位每秒回复相当于该干员一定比例攻击力的<@ba.vup>生命值</>和一定比例攻击力的<@ba.vup>元素损伤</><@autochess.gray>（受层数影响）</>\n<在场<@autochess.dgreen>3</>名【聚合】干员>【聚合】干员攻击范围内的所有干员获得一定比例的<@ba.vup>庇护</><@autochess.gray>（受层数影响）</>",
   "effectId": "bondeffect_doc",

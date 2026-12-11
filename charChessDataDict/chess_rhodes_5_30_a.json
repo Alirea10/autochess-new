@@ -1,10 +1,10 @@
 {
   "chessId": "chess_rhodes_5_30_a",
-  "desc": "<战斗中>攻击力和生命值+<@ba.vup>30%</>,前<@autochess.dgreen>3</>次击倒敌人时，使已激活的【罗德岛】层数<@ba.vup>+5</>",
+  "desc": "<战斗中>周围八格干员每场战斗的叠层上限<@ba.vup>+30%</>",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_189_a",
-    "garrison_02_a"
+    "garrison_10153_a",
+    "garrison_10157_a"
   ],
   "isGolden": false,
   "showTag": null,
