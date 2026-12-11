@@ -1,5 +1,5 @@
 {
-  "garrisonDesc": "<获得时>自身所属盟约层数<@ba.vup>+16</>（无需激活盟约）\\n<战斗中>部署时使自身已激活的盟约层数<@ba.vup>+16</>（每场战斗至多叠加48层）",
+  "garrisonDesc": "<获得时>自身所属盟约层数<@ba.vup>+16</>（无需激活盟约）",
   "eventType": "SERVER_GAIN",
   "eventTypeDesc": "单次叠加",
   "eventTypeIcon": "icon_bond",
@@ -15,5 +15,5 @@
       "valueStr": null
     }
   ],
-  "description": "<获得时>自身所属盟约层数<@ba.vup>+16</>（无需激活盟约）\\n<战斗中>部署时使自身已激活的盟约层数<@ba.vup>+16</>（每场战斗至多叠加48层）"
+  "description": "<获得时>自身所属盟约层数<@ba.vup>+16</>（无需激活盟约）"
 }
