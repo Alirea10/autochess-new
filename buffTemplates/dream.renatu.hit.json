@@ -1,0 +1,120 @@
+{
+  "templateKey": "dream.renatu.hit",
+  "effectKey": "",
+  "onEventPriority": "DEFAULT",
+  "eventToActions": {
+    "ON_AFTER_OUTPUT_DAMAGE": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+FilterDamageModifer, Assembly-CSharp",
+        "_applyWay": "NONE",
+        "_attackTypeFilter": "NORMAL",
+        "_checkHasScource": false,
+        "_damageMask": "NONE",
+        "_filterApplyWay": false,
+        "_filterAttackType": true,
+        "_filterBySourceId": false,
+        "_filterDamageType": false,
+        "_filterModifierCancelled": true,
+        "_filterModifierSource": true,
+        "_filterSharedMask": false,
+        "_isNoSource": false,
+        "_sharedFlag": "IS_CONTINUOUS",
+        "_source": "BUFF_OWNER",
+        "_sourceId": null
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+IfTargetSide, Assembly-CSharp",
+        "_targetType": "MODIFIER_TARGET",
+        "_sideMask": "ENEMY"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AssignModifierValueIntoBlackboard, Assembly-CSharp",
+        "_blackboardKey": "dream_attack_damage",
+        "_filterModifierCancelled": true
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+FilterByBlackboardValue, Assembly-CSharp",
+        "_targetType": "BUFF_OWNER",
+        "_anotherBuff": false,
+        "_buffKey": null,
+        "_blackboardKey": "dream_attack_damage",
+        "_valueToCompare": 0,
+        "_anotherKeyToCompare": null,
+        "_condType": "GT",
+        "_blackboardKeyFromBb": null
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+CheckUnitAlive, Assembly-CSharp",
+        "_ownerType": "MODIFIER_TARGET"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalComboImmune, Assembly-CSharp",
+        "_abnormalCombo": "SLEEPING",
+        "_targetType": "MODIFIER_TARGET",
+        "_isUnset": true
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+Dice, Assembly-CSharp",
+        "_probKey": "sleep_probability"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+CreateBuff, Assembly-CSharp",
+        "_buff": {
+          "attributes": {
+            "abnormalAntis": [],
+            "abnormalComboImmunes": [],
+            "abnormalCombos": [
+              "SLEEPING"
+            ],
+            "abnormalFlags": [],
+            "abnormalImmunes": [],
+            "attributeModifiers": []
+          },
+          "audioSignal": null,
+          "blackboard": [],
+          "buffKey": "dream.sleep.renatu",
+          "clearAllStackCntWhenTimeUp": false,
+          "disableOverride": false,
+          "durationKey": null,
+          "enableInitDirectionFromSource": false,
+          "firstTriggerInterval": -1,
+          "independentCharacterSource": false,
+          "isDamageMissable": false,
+          "isDurableBuff": false,
+          "isFreezable": false,
+          "isLevitatable": false,
+          "isSilenceable": false,
+          "isStunnable": false,
+          "lifeTime": 1,
+          "lifeTimeType": "LIMITED",
+          "loadFromDB": false,
+          "maxStackCnt": 1,
+          "maxValidStackCnt": -1,
+          "onEventPriority": "DEFAULT",
+          "overrideEffectKey": null,
+          "overrideKey": null,
+          "overrideOnEventPriority": false,
+          "overrideType": "UNIQUE",
+          "priority": -1,
+          "priorityBBKeys": [],
+          "refreshRemainingTimeWhenStackMax": true,
+          "statusResistable": "AUTOMATIC",
+          "stripBlackboardParamsWithBuffKey": false,
+          "takeSnapshotWhenExtend": false,
+          "templateKey": "empty",
+          "triggerCnt": 0,
+          "triggerInterval": -1,
+          "triggerLifeType": "IMMEDIATELY",
+          "waitFirstTriggerInterval": true
+        },
+        "_buffOwner": "MODIFIER_TARGET",
+        "_finishDerivedBuffIfParentFinish": false,
+        "_hookEffectKeyFromSourceProjectile": false,
+        "_inherateSourceProjectileFromParentBuff": false,
+        "_isDerivedBuff": false,
+        "_specialBuffSource": "BUFF_OWNER",
+        "_useSpecialBuffSource": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "battleRuneKey": "env_gbuff_new_with_verify",
+  "blackboard": [
+    {
+      "key": "key",
+      "value": 0,
+      "valueStr": "dream.renatu.hit"
+    },
+    {
+      "key": "garrison_key",
+      "value": 0,
+      "valueStr": "garrison_10322_a"
+    },
+    {
+      "key": "sleep_probability",
+      "value": 0.05,
+      "valueStr": null
+    }
+  ],
+  "charLevel": 0,
+  "description": "<战斗中>攻击命中敌人时有<@autochess.dgreen>5%</>的概率使其<@ba.vup>沉睡</><@autochess.dgreen>1</>秒",
+  "effectType": "GAIN_BUFF",
+  "eventEffect": null,
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "作战能力",
+  "eventTypeIcon": "icon_battle",
+  "eventTypeSmallIcon": "s_icon_battle",
+  "garrisonDesc": "<战斗中>攻击命中敌人时有<@autochess.dgreen>5%</>的概率使其<@ba.vup>沉睡</><@autochess.dgreen>1</>秒"
+}

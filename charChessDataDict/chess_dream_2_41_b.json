@@ -1,0 +1,19 @@
+{
+  "chessId": "chess_dream_2_41_b",
+  "desc": "<战斗中>攻击命中敌人时有<@autochess.dgreen>15%</>的概率使其<@ba.vup>沉睡</><@autochess.dgreen>1</>秒",
+  "equipSlotNum": 2,
+  "garrisonIds": [
+    "garrison_10322_b"
+  ],
+  "isGolden": true,
+  "showTag": null,
+  "status": {
+    "charLevel": 55,
+    "equipLevel": 1,
+    "evolvePhase": "PHASE_2",
+    "favorPoint": 0,
+    "skillLevel": 7
+  },
+  "upgradeChessId": null,
+  "upgradeNum": 0
+}
