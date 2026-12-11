@@ -1,24 +1,29 @@
 {
-  "battleRuneKey": "give_garrison_to_all",
+  "battleRuneKey": "env_gbuff_new_with_verify",
   "blackboard": [
     {
-      "key": "check_bond_id",
+      "key": "key",
       "value": 0,
-      "valueStr": "dreamShip"
+      "valueStr": "dream.morphs.sleep_damage"
     },
     {
-      "key": "give_garrison_id",
+      "key": "garrison_key",
       "value": 0,
-      "valueStr": "garrison_10325_c"
+      "valueStr": "garrison_10325_a"
+    },
+    {
+      "key": "mark_count",
+      "value": 1,
+      "valueStr": null
     }
   ],
   "charLevel": 0,
-  "description": "<战斗开始时>使场上的【梦城堡】干员获得特质“【梦城堡】每叠加<@autochess.dgreen>3</>层，本干员对处于<@ba.vup>沉睡</>或受梦境链接施加的<@ba.vup>噩梦</>影响的敌人造成的伤害提高<@ba.vup>2%</>”",
+  "description": "<开启技能时>给攻击范围内至多<@autochess.dgreen>1</>名敌人施加<@ba.vup>梦痕</>，持续<@autochess.dgreen>3</>秒",
   "effectType": "GAIN_BUFF",
   "eventEffect": null,
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "作战能力",
   "eventTypeIcon": "icon_battle",
   "eventTypeSmallIcon": "s_icon_battle",
-  "garrisonDesc": "<战斗开始时>使场上的【梦城堡】干员获得特质“【梦城堡】每叠加<@autochess.dgreen>3</>层，本干员对处于<@ba.vup>沉睡</>或受梦境链接施加的<@ba.vup>噩梦</>影响的敌人造成的伤害提高<@ba.vup>2%</>”"
+  "garrisonDesc": "<开启技能时>给攻击范围内至多<@autochess.dgreen>1</>名敌人施加<@ba.vup>梦痕</>，持续<@autochess.dgreen>3</>秒"
 }

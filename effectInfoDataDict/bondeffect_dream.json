@@ -3,7 +3,7 @@
   "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
-  "effectDesc": "【梦境链接】部署【梦城堡】干员时，将该干员脚下地块标记为<@autochess.dgreen>明晰梦域</>。位于梦域的干员可发起<@ba.vup>“梦境通讯”</>，技力自然回复速度<@ba.vup>+1</>/秒，造成伤害时追加相当于此次伤害<@ba.vup>{1:0%}</><@autochess.gray>（受层数影响）</>的真实伤害，并使敌人<@ba.vup>沉睡0.3秒</>。正在沉睡或处于噩梦中的敌人受到的伤害提高<@ba.vup>{0:0%}</><@autochess.gray>（受层数影响）</>。\n<在场<@autochess.dgreen>6</>名不同【梦城堡】干员>梦境链接施加的沉睡改为<@ba.vup>噩梦0.3秒</>，陷入该噩梦的敌人仍可被正常攻击。",
+  "effectDesc": "【梦境链接】部署【梦城堡】干员时，将其脚下地块标记为<@autochess.dgreen>明晰梦域</>。位于梦域的干员可发起<@ba.vup>“梦境通讯”</>，技力自然回复速度<@ba.vup>+1</>/秒。对敌人造成伤害后施加<@ba.vup>梦痕</>，持续<@autochess.dgreen>3</>秒；梦域干员对带有梦痕的敌人造成的伤害提高<@ba.vup>{0:0.0%}</><@autochess.gray>（受层数影响，上限45%）</>。\\n梦域干员开启技能后，<@autochess.dgreen>3</>秒内首次对可受控制的敌人造成伤害时，使其<@ba.vup>沉睡0.3秒</>。每名敌人每<@autochess.dgreen>3</>秒至多受到一次梦境链接的控制。\\n<在场<@autochess.dgreen>6</>名不同【梦城堡】干员>上述沉睡改为<@ba.vup>噩梦0.6秒</>，陷入该噩梦的敌人仍可被正常攻击，梦域干员对带有梦痕的敌人造成的伤害额外提高<@ba.vup>10个百分点</>。",
   "effectId": "bondeffect_dream",
   "effectName": "梦城堡",
   "effectType": "BOND",
