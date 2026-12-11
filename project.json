@@ -52,7 +52,6 @@
           "steadShip": "normal",
           "suntShip": "ignore",
           "swiftShip": "normal",
-          "testBond": "ignore",
           "ursusShip": "all",
           "visiShip": "normal",
           "judgementShip": "normal"
@@ -122,8 +121,7 @@
         "emptyShip",
         "maniShip",
         "investShip",
-        "soloShip",
-        "testBond"
+        "soloShip"
       ],
       "minorBondBanCount": 5,
       "minorBondIds": [
