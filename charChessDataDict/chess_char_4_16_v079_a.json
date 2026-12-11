@@ -1,0 +1,19 @@
+{
+  "chessId": "chess_char_4_16_v079_a",
+  "desc": "<战斗中>周围八格每有一名敌人被击倒，使自身所属盟约层数<@ba.vup>+2</>（每场战斗至多叠加<@ba.vup>10</>层）",
+  "equipSlotNum": 2,
+  "garrisonIds": [
+    "garrison_10315_a"
+  ],
+  "isGolden": false,
+  "showTag": null,
+  "status": {
+    "charLevel": 1,
+    "equipLevel": 0,
+    "evolvePhase": "PHASE_2",
+    "favorPoint": 0,
+    "skillLevel": 4
+  },
+  "upgradeChessId": "chess_char_4_16_v079_b",
+  "upgradeNum": 3
+}
