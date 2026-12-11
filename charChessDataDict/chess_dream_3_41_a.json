@@ -1,0 +1,19 @@
+{
+  "chessId": "chess_dream_3_41_a",
+  "desc": "<战斗中>本体与替身切换时，使已激活的【梦城堡】【灵巧】层数各<@ba.vup>+2</>（每场战斗各至多<@ba.vup>6</>层）",
+  "equipSlotNum": 2,
+  "garrisonIds": [
+    "garrison_10323_a"
+  ],
+  "isGolden": false,
+  "showTag": null,
+  "status": {
+    "charLevel": 1,
+    "equipLevel": 0,
+    "evolvePhase": "PHASE_2",
+    "favorPoint": 0,
+    "skillLevel": 4
+  },
+  "upgradeChessId": "chess_dream_3_41_b",
+  "upgradeNum": 3
+}

@@ -1,0 +1,49 @@
+{
+  "templateKey": "dream.bena.mode_changed.a",
+  "effectKey": "",
+  "onEventPriority": "DEFAULT",
+  "eventToActions": {
+    "ON_BUFF_START": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AssignCurrentModeToBlackboard, Assembly-CSharp",
+        "_blackbaordKey": "dream_previous_mode",
+        "_targetType": "BUFF_OWNER"
+      }
+    ],
+    "ON_UNIT_SWITCH_MODE": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AssignCurrentModeToBlackboard, Assembly-CSharp",
+        "_blackbaordKey": "dream_current_mode",
+        "_targetType": "BUFF_OWNER"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+FilterByBlackboardValue, Assembly-CSharp",
+        "_targetType": "BUFF_OWNER",
+        "_anotherBuff": false,
+        "_buffKey": null,
+        "_blackboardKey": "dream_current_mode",
+        "_valueToCompare": 0,
+        "_anotherKeyToCompare": "dream_previous_mode",
+        "_condType": "EQUALS",
+        "_blackboardKeyFromBb": null
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+IfNot, Assembly-CSharp"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AssignValueToBB, Assembly-CSharp",
+        "_assignString": false,
+        "_blackboardKey": "dream_previous_mode",
+        "_copyFromKey": "dream_current_mode",
+        "_value": 0,
+        "_blackboardSource": "CURRENT",
+        "_keySource": "CONSTANT",
+        "_keyTargetType": "TARGET"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AutoChessTriggerGarrisonAbility, Assembly-CSharp",
+        "_target": "BUFF_OWNER"
+      }
+    ]
+  }
+}
