@@ -1,0 +1,16 @@
+{
+  "templateKey": "arkchess_bond_lethania_queen[silent]",
+  "effectKey": "",
+  "onEventPriority": "DEFAULT",
+  "eventToActions": {
+    "ON_BUFF_START": [
+      {
+        "_attributeType": "HP_RECOVERY_PER_SEC_BY_MAX_HP_RATIO",
+        "_formulaType": "ADDITION",
+        "_targetType": "BUFF_OWNER",
+        "_valueKey": "hp_regen_ratio",
+        "$type": "Torappu.Battle.Action.Nodes+AttributeModifierWithBB, Assembly-CSharp"
+      }
+    ]
+  }
+}

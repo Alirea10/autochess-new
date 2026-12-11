@@ -128,5 +128,20 @@
       }
     ],
     "key": "env_gbuff_new"
+  },
+  {
+    "key": "env_gbuff_new",
+    "blackboard": [
+      {
+        "key": "key",
+        "value": 0,
+        "valueStr": "arkchess_bond_lethania_queen"
+      },
+      {
+        "key": "power_bond_char_cnt",
+        "value": 6,
+        "valueStr": null
+      }
+    ]
   }
 ]

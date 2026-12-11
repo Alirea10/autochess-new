@@ -1,0 +1,108 @@
+{
+  "templateKey": "arkchess_bond_lethania_queen",
+  "effectKey": "",
+  "onEventPriority": "DEFAULT",
+  "eventToActions": {
+    "ON_AUTO_CHESS_MODE_CHANGED": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+IfConditions, Assembly-CSharp",
+        "_conditionsNode": [
+          {
+            "$type": "Torappu.Battle.Action.Nodes+AutoChessFilterCharacterBondIds, Assembly-CSharp",
+            "_target": "BUFF_OWNER",
+            "_bondIds": [
+              "leithanienShip"
+            ],
+            "_bondIdsKey": null,
+            "_checkTargetInRangeId": null,
+            "_considerManiShip": true
+          },
+          {
+            "$type": "Torappu.Battle.Action.Nodes+AutoChessAssignBondCharCntToBB, Assembly-CSharp",
+            "_target": "BUFF_OWNER",
+            "_getPlayerIndexFormBB": false,
+            "_playerIndexBBKey": "autochess_player_index",
+            "_bondId": "leithanienShip",
+            "_keyToStoreCnt": "bond_char_cnt",
+            "_filterCount": true,
+            "_keyToCompare": "power_bond_char_cnt",
+            "_condType": "GE",
+            "_useMaxBondCharCntInCurArea": false
+          }
+        ],
+        "_succeedNodes": [
+          {
+            "_buff": {
+              "attributes": {
+                "abnormalAntis": [],
+                "abnormalComboImmunes": [],
+                "abnormalCombos": [],
+                "abnormalFlags": [],
+                "abnormalImmunes": [],
+                "attributeModifiers": []
+              },
+              "audioSignal": null,
+              "blackboard": [],
+              "buffKey": "arkchess_bond_lethania_queen[timeline]",
+              "clearAllStackCntWhenTimeUp": false,
+              "disableOverride": true,
+              "durationKey": null,
+              "enableInitDirectionFromSource": false,
+              "firstTriggerInterval": -1,
+              "independentCharacterSource": false,
+              "isDamageMissable": false,
+              "isDurableBuff": false,
+              "isFreezable": false,
+              "isLevitatable": false,
+              "isSilenceable": false,
+              "isStunnable": false,
+              "lifeTime": 0,
+              "lifeTimeType": "INFINITY",
+              "loadFromDB": false,
+              "maxStackCnt": 1,
+              "maxValidStackCnt": -1,
+              "onEventPriority": "DEFAULT",
+              "overrideEffectKey": null,
+              "overrideKey": null,
+              "overrideOnEventPriority": false,
+              "overrideType": "UNIQUE",
+              "priority": -1,
+              "priorityBBKeys": [],
+              "refreshRemainingTimeWhenStackMax": false,
+              "statusResistable": "AUTOMATIC",
+              "stripBlackboardParamsWithBuffKey": false,
+              "takeSnapshotWhenExtend": false,
+              "templateKey": "arkchess_bond_lethania_queen[timeline]",
+              "triggerCnt": 0,
+              "triggerInterval": 5,
+              "triggerLifeType": "INFINITY",
+              "waitFirstTriggerInterval": true
+            },
+            "_buffOwner": "BUFF_OWNER",
+            "_finishDerivedBuffIfParentFinish": true,
+            "_isDerivedBuff": true,
+            "$type": "Torappu.Battle.Action.Nodes+CreateBuff, Assembly-CSharp"
+          }
+        ],
+        "_failNodes": null,
+        "_isAnd": true
+      }
+    ],
+    "ON_OWNER_FINISH": [
+      {
+        "_alsoClearNullSource": false,
+        "_buffKey": "arkchess_bond_lethania_queen[timeline]",
+        "_checkBuffSource": false,
+        "_decCnt": 1,
+        "_decCntIfStack": false,
+        "_decCntKey": null,
+        "_finishHostBuff": false,
+        "_loadFromBlackboard": false,
+        "_sourceType": "BUFF_SOURCE",
+        "_targetType": "BUFF_OWNER",
+        "_updateOverrideMap": true,
+        "$type": "Torappu.Battle.Action.Nodes+FinishBuffsById, Assembly-CSharp"
+      }
+    ]
+  }
+}

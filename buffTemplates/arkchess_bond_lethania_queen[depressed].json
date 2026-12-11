@@ -1,0 +1,73 @@
+{
+  "templateKey": "arkchess_bond_lethania_queen[depressed]",
+  "effectKey": "",
+  "onEventPriority": "DEFAULT",
+  "eventToActions": {
+    "ON_BUFF_START": [
+      {
+        "_assignAllPlayerIndex": false,
+        "_assignCurrentMaxBond": false,
+        "_bondBlackboardKey": "none",
+        "_bondId": "leithanienShip",
+        "_byPosition": false,
+        "_checkDiffWithOldStoreCnt": false,
+        "_keyToStoreCnt": "bond_stack_cnt",
+        "_target": "BUFF_OWNER",
+        "$type": "Torappu.Battle.Action.Nodes+AutoChessAssignBondStackCntToBB, Assembly-CSharp",
+        "_playerIndexBBKey": "autochess_player_index"
+      },
+      {
+        "_abilityName": "",
+        "_addParamKey": "base_damage_scale",
+        "_dividedParamKey": null,
+        "_finalAbs": false,
+        "_finalCeil": false,
+        "_finalFloor": false,
+        "_finalRound": false,
+        "_inputKey": "bond_stack_cnt",
+        "_maxValueKey": null,
+        "_minusParamKey": null,
+        "_minValueKey": null,
+        "_multiplyParamKey": "damage_scale_per_stack",
+        "_outputKey": "real_damage_scale",
+        "_useAbilityBlackboard": false,
+        "_useRemainder": false,
+        "$type": "Torappu.Battle.Action.Nodes+CalculateBlackboardValueViaParams, Assembly-CSharp"
+      }
+    ],
+    "ON_OUTPUT_DAMAGE": [
+      {
+        "_applyWay": "NONE",
+        "_attackTypeFilter": "NONE",
+        "_checkHasScource": false,
+        "_damageMask": "MAGICAL",
+        "_filterApplyWay": false,
+        "_filterAttackType": false,
+        "_filterBySourceId": false,
+        "_filterDamageType": true,
+        "_filterModifierCancelled": false,
+        "_filterModifierSource": false,
+        "_filterSharedMask": false,
+        "_isNoSource": false,
+        "_sharedFlag": "IS_CONTINUOUS",
+        "_source": "BUFF_OWNER",
+        "_sourceId": null,
+        "$type": "Torappu.Battle.Action.Nodes+FilterDamageModifer, Assembly-CSharp"
+      },
+      {
+        "_applyWayFilter": "NONE",
+        "_cachedDeltaValueToBBKey": "",
+        "_customKey": "real_damage_scale",
+        "_damageMask": "NONE",
+        "_filterApplyWay": false,
+        "_filterDamageType": false,
+        "_filterModifierKey": false,
+        "_isOneMinus": false,
+        "_isStackable": false,
+        "_isValidStackCnt": false,
+        "_modifierKey": "",
+        "$type": "Torappu.Battle.Action.Nodes+DamageScale, Assembly-CSharp"
+      }
+    ]
+  }
+}
