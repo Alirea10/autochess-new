@@ -1,0 +1,19 @@
+{
+  "chessId": "chess_judgement_5_41_a",
+  "desc": "<休整期结束时>整备区每有一名干员，使已激活的【精准】【审判】层数<@ba.vup>+2</>",
+  "equipSlotNum": 2,
+  "garrisonIds": [
+    "garrison_10318_a"
+  ],
+  "isGolden": false,
+  "showTag": null,
+  "status": {
+    "charLevel": 1,
+    "equipLevel": 0,
+    "evolvePhase": "PHASE_2",
+    "favorPoint": 0,
+    "skillLevel": 4
+  },
+  "upgradeChessId": "chess_judgement_5_41_b",
+  "upgradeNum": 3
+}

@@ -43,7 +43,9 @@
     "chess_char_6_01_v079_a",
     "chess_char_6_01_v079_b",
     "chess_leithanien_3_33_v079_a",
-    "chess_leithanien_3_33_v079_b"
+    "chess_leithanien_3_33_v079_b",
+    "chess_judgement_5_41_a",
+    "chess_judgement_5_41_b"
   ],
   "desc": "【精准】干员<@ba.vup>攻击力</>提升<@autochess.gray>（受层数影响）</>\n<在场<@autochess.dgreen>3</>名不同【精准】干员>生效范围变为【精准】干员和所有远程干员，且<@ba.vup>攻击无视</>一定的防御力和法术抗性",
   "effectId": "bondeffect_preci",
