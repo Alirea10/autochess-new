@@ -77,5 +77,52 @@
   "groupList": [
     "GROUP_MULTI",
     "GROUP_ROOM"
-  ]
+  ],
+  "difficultyScaling": {
+    "overrideDifficulty": true,
+    "enemyEffectsByRound": [
+      [
+        "acdifficulty_enemy_4",
+        "effect_dreamkeeper_map"
+      ],
+      [
+        "acdifficulty_enemy_7"
+      ],
+      [],
+      [
+        "acdifficulty_enemy_7"
+      ],
+      [
+        "acdifficulty_enemy_2"
+      ],
+      [
+        "acdifficulty_enemy_2"
+      ],
+      [
+        "acdifficulty_enemy_12"
+      ],
+      [
+        "acdifficulty_enemy_14"
+      ],
+      [
+        "acdifficulty_enemy_13"
+      ],
+      [
+        "acdifficulty_enemy_2"
+      ],
+      [
+        "acdifficulty_enemy_13"
+      ],
+      [
+        "acdifficulty_enemy_13"
+      ],
+      [
+        "acdifficulty_enemy_20"
+      ],
+      [],
+      [
+        "acdifficulty_enemy_2"
+      ]
+    ]
+  }
 }

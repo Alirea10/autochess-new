@@ -80,5 +80,33 @@
   "unlockDiffierentModeId": null,
   "groupList": [
     "GROUP_SINGLE"
-  ]
+  ],
+  "difficultyScaling": {
+    "overrideDifficulty": true,
+    "enemyEffectsByRound": [
+      [
+        "acdifficulty_enemy_4",
+        "effect_dreamkeeper_map"
+      ],
+      [
+        "acdifficulty_enemy_2"
+      ],
+      [],
+      [],
+      [],
+      [
+        "acdifficulty_enemy_2"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "acdifficulty_enemy_3"
+      ],
+      [],
+      []
+    ]
+  }
 }

@@ -59,5 +59,52 @@
   "unlockDiffierentModeId": "mode_multi_normal",
   "groupList": [
     "GROUP_SINGLE"
-  ]
+  ],
+  "difficultyScaling": {
+    "overrideDifficulty": true,
+    "enemyEffectsByRound": [
+      [
+        "acdifficulty_enemy_7",
+        "effect_dreamkeeper_map"
+      ],
+      [
+        "acdifficulty_enemy_7"
+      ],
+      [],
+      [
+        "acdifficulty_enemy_7"
+      ],
+      [
+        "acdifficulty_enemy_2_2"
+      ],
+      [
+        "acdifficulty_enemy_7"
+      ],
+      [
+        "acdifficulty_enemy_7"
+      ],
+      [],
+      [
+        "acdifficulty_enemy_2_2"
+      ],
+      [
+        "acdifficulty_enemy_2_2"
+      ],
+      [
+        "acdifficulty_enemy_7"
+      ],
+      [
+        "acdifficulty_enemy_2_3"
+      ],
+      [
+        "acdifficulty_enemy_21"
+      ],
+      [
+        "acdifficulty_enemy_21"
+      ],
+      [
+        "acdifficulty_enemy_2"
+      ]
+    ]
+  }
 }

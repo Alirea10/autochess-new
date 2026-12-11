@@ -1,0 +1,12 @@
+{
+  "continuedRound": -1,
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
+  "effectDecoIconId": null,
+  "effectDesc": "为本场战斗加载原生梦境通讯管理器。位于明晰梦域的干员可以发起通讯。",
+  "effectId": "effect_dreamkeeper_map",
+  "effectName": "梦境通讯管理器",
+  "effectType": "BUFF_GAIN",
+  "enemyPrice": 0,
+  "showTag": null
+}
