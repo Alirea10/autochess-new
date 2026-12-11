@@ -1,9 +1,9 @@
 {
   "chessId": "chess_char_4_02_b",
-  "desc": "<战斗中>自身<@ba.vup>周围4格</>的干员每消耗<@ba.vup>6</>发弹药，使已激活的【拉特兰】【奥术】层数<@ba.vup>+2</>",
+  "desc": "<战斗中>攻击范围内每有一名敌人被击倒，使已激活的【拉特兰】【奥术】层数<@ba.vup>+2</>（每场战斗至多叠加<@ba.vup>20</>层）",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_22_b"
+    "garrison_10303_b"
   ],
   "isGolden": true,
   "showTag": null,
