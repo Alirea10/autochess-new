@@ -8,7 +8,7 @@
   "chessId": "chess_char_5_20_a",
   "chessLevel": 5,
   "chessType": "NORMAL",
-  "defaultSkillIndex": 2,
+  "defaultSkillIndex": 1,
   "defaultUniEquipId": "uniequip_001_aglna2",
   "goldenChessId": "chess_char_5_20_b",
   "isHidden": false,
