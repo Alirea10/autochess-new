@@ -55,7 +55,7 @@
                   {
                     "attributeType": "ATK",
                     "formulaItem": "MULTIPLIER",
-                    "value": 0.04,
+                    "value": 0.01,
                     "loadFromBlackboard": false,
                     "fetchBaseValueFromSourceEntity": false
                   }
@@ -79,7 +79,7 @@
               "lifeTime": 0,
               "lifeTimeType": "INFINITY",
               "loadFromDB": false,
-              "maxStackCnt": 100,
+              "maxStackCnt": 200,
               "maxValidStackCnt": -1,
               "onEventPriority": "DEFAULT",
               "overrideEffectKey": "",
