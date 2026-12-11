@@ -39,7 +39,8 @@
     "rhineShip",
     "rimBShip",
     "rtisanShip",
-    "testBond"
+    "testBond",
+    "judgementShip"
   ],
   "inactiveBondIdList": [
     "skillfulShip",

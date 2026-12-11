@@ -54,7 +54,8 @@
           "swiftShip": "normal",
           "testBond": "ignore",
           "ursusShip": "all",
-          "visiShip": "normal"
+          "visiShip": "normal",
+          "judgementShip": "normal"
         },
         "classes": {
           "core": {
@@ -94,7 +95,8 @@
               "swiftShip",
               "visiShip",
               "rtisanShip",
-              "docShip"
+              "docShip",
+              "judgementShip"
             ],
             "drawCount": 5,
             "name": "小盟约"
@@ -137,7 +139,8 @@
         "swiftShip",
         "visiShip",
         "rtisanShip",
-        "docShip"
+        "docShip",
+        "judgementShip"
       ],
       "mode": "banCore",
       "policy": {
