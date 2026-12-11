@@ -1,0 +1,37 @@
+{
+  "activeCondition": "BOARD",
+  "activeConditionTemplate": "count_threshold_upward",
+  "activeCount": 3,
+  "activeParamList": [
+    "3"
+  ],
+  "activeType": "BATTLE",
+  "bondId": "dreamShip",
+  "chessIdList": [
+    "chess_mujica_3_25_b",
+    "chess_mujica_3_25_a",
+    "chess_mujica_6_27_b",
+    "chess_mujica_6_27_a",
+    "chess_mujica_2_23_b",
+    "chess_mujica_2_23_a",
+    "chess_mujica_4_28_b",
+    "chess_mujica_4_28_a",
+    "chess_mujica_1_23_b",
+    "chess_mujica_1_23_a"
+  ],
+  "desc": "【梦境链接】部署【梦城堡】干员时，将该干员脚下地块标记为<@autochess.dgreen>明晰梦域</>。位于梦域的干员可发起<@ba.vup>“梦境通讯”</>，技力自然回复速度<@ba.vup>+1</>/秒，造成伤害时使敌人<@ba.vup>沉睡1秒</>。陷入沉睡的敌人受到的伤害提高<@ba.vup>{0:0%}</><@autochess.gray>（受层数影响）</>。",
+  "descParamBaseList": [
+    "dream_base_bonus"
+  ],
+  "descParamPerStackList": [
+    "dream_per_stack"
+  ],
+  "effectId": "bondeffect_dream",
+  "iconId": "",
+  "isActiveInDeck": false,
+  "maxInactiveBondCount": 0,
+  "name": "梦城堡",
+  "noSelect": false,
+  "noStack": false,
+  "weight": 100
+}

@@ -1,0 +1,231 @@
+{
+  "templateKey": "dream.castle.domain_watcher",
+  "effectKey": "",
+  "onEventPriority": "DEFAULT",
+  "eventToActions": {
+    "ON_BUFF_START": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
+        "_conditionNode": {
+          "$type": "Torappu.Battle.Action.Nodes+CheckTileBlackboardHasKey, Assembly-CSharp",
+          "_useTargetRoottile": true,
+          "_targetType": "BUFF_OWNER",
+          "_blackboardKey": "arkchess.dreamcastle.domain",
+          "_isNumeric": true
+        },
+        "_succeedNodes": [
+          {
+            "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
+            "_conditionNode": {
+              "$type": "Torappu.Battle.Action.Nodes+CheckContainsBuff, Assembly-CSharp",
+              "_buffKeys": [
+                "dream.castle.sp"
+              ],
+              "_buffSourceType": "BUFF_SOURCE",
+              "_checkBuffSource": false,
+              "_checkSourceHost": false,
+              "_loadFromBlackboard": false,
+              "_targetType": "BUFF_OWNER",
+              "isAND": true
+            },
+            "_succeedNodes": [],
+            "_failNodes": [
+              {
+                "$type": "Torappu.Battle.Action.Nodes+CreateBuff, Assembly-CSharp",
+                "_buff": {
+                  "attributes": {
+                    "abnormalAntis": [],
+                    "abnormalComboImmunes": [],
+                    "abnormalCombos": [],
+                    "abnormalFlags": [],
+                    "abnormalImmunes": [],
+                    "attributeModifiers": [
+                      {
+                        "attributeType": "SP_RECOVERY_PER_SEC",
+                        "formulaItem": "ADDITION",
+                        "value": 1,
+                        "loadFromBlackboard": false,
+                        "fetchBaseValueFromSourceEntity": false
+                      }
+                    ]
+                  },
+                  "audioSignal": null,
+                  "blackboard": [],
+                  "buffKey": "dream.castle.sp",
+                  "clearAllStackCntWhenTimeUp": false,
+                  "disableOverride": false,
+                  "durationKey": null,
+                  "enableInitDirectionFromSource": false,
+                  "firstTriggerInterval": -1,
+                  "independentCharacterSource": false,
+                  "isDamageMissable": false,
+                  "isDurableBuff": false,
+                  "isFreezable": false,
+                  "isLevitatable": false,
+                  "isSilenceable": false,
+                  "isStunnable": false,
+                  "lifeTime": 0,
+                  "lifeTimeType": "INFINITY",
+                  "loadFromDB": false,
+                  "maxStackCnt": 1,
+                  "maxValidStackCnt": -1,
+                  "onEventPriority": "DEFAULT",
+                  "overrideEffectKey": null,
+                  "overrideKey": null,
+                  "overrideOnEventPriority": false,
+                  "overrideType": "UNIQUE",
+                  "priority": -1,
+                  "priorityBBKeys": [],
+                  "refreshRemainingTimeWhenStackMax": false,
+                  "statusResistable": "AUTOMATIC",
+                  "stripBlackboardParamsWithBuffKey": false,
+                  "takeSnapshotWhenExtend": false,
+                  "templateKey": "dream.castle.sp",
+                  "triggerCnt": 0,
+                  "triggerInterval": -1,
+                  "triggerLifeType": "IMMEDIATELY",
+                  "waitFirstTriggerInterval": true
+                },
+                "_buffOwner": "BUFF_OWNER",
+                "_finishDerivedBuffIfParentFinish": true,
+                "_hookEffectKeyFromSourceProjectile": false,
+                "_inherateSourceProjectileFromParentBuff": false,
+                "_isDerivedBuff": true,
+                "_specialBuffSource": "BUFF_OWNER",
+                "_useSpecialBuffSource": true
+              }
+            ]
+          }
+        ],
+        "_failNodes": [
+          {
+            "_alsoClearNullSource": false,
+            "_buffKey": "dream.castle.sp",
+            "_checkBuffSource": false,
+            "_decCnt": 1,
+            "_decCntIfStack": false,
+            "_decCntKey": null,
+            "_finishHostBuff": false,
+            "_loadFromBlackboard": false,
+            "_sourceType": "BUFF_SOURCE",
+            "_targetType": "BUFF_OWNER",
+            "_updateOverrideMap": true,
+            "$type": "Torappu.Battle.Action.Nodes+FinishBuffsById, Assembly-CSharp"
+          }
+        ]
+      }
+    ],
+    "ON_BUFF_TRIGGER": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
+        "_conditionNode": {
+          "$type": "Torappu.Battle.Action.Nodes+CheckTileBlackboardHasKey, Assembly-CSharp",
+          "_useTargetRoottile": true,
+          "_targetType": "BUFF_OWNER",
+          "_blackboardKey": "arkchess.dreamcastle.domain",
+          "_isNumeric": true
+        },
+        "_succeedNodes": [
+          {
+            "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
+            "_conditionNode": {
+              "$type": "Torappu.Battle.Action.Nodes+CheckContainsBuff, Assembly-CSharp",
+              "_buffKeys": [
+                "dream.castle.sp"
+              ],
+              "_buffSourceType": "BUFF_SOURCE",
+              "_checkBuffSource": false,
+              "_checkSourceHost": false,
+              "_loadFromBlackboard": false,
+              "_targetType": "BUFF_OWNER",
+              "isAND": true
+            },
+            "_succeedNodes": [],
+            "_failNodes": [
+              {
+                "$type": "Torappu.Battle.Action.Nodes+CreateBuff, Assembly-CSharp",
+                "_buff": {
+                  "attributes": {
+                    "abnormalAntis": [],
+                    "abnormalComboImmunes": [],
+                    "abnormalCombos": [],
+                    "abnormalFlags": [],
+                    "abnormalImmunes": [],
+                    "attributeModifiers": [
+                      {
+                        "attributeType": "SP_RECOVERY_PER_SEC",
+                        "formulaItem": "ADDITION",
+                        "value": 1,
+                        "loadFromBlackboard": false,
+                        "fetchBaseValueFromSourceEntity": false
+                      }
+                    ]
+                  },
+                  "audioSignal": null,
+                  "blackboard": [],
+                  "buffKey": "dream.castle.sp",
+                  "clearAllStackCntWhenTimeUp": false,
+                  "disableOverride": false,
+                  "durationKey": null,
+                  "enableInitDirectionFromSource": false,
+                  "firstTriggerInterval": -1,
+                  "independentCharacterSource": false,
+                  "isDamageMissable": false,
+                  "isDurableBuff": false,
+                  "isFreezable": false,
+                  "isLevitatable": false,
+                  "isSilenceable": false,
+                  "isStunnable": false,
+                  "lifeTime": 0,
+                  "lifeTimeType": "INFINITY",
+                  "loadFromDB": false,
+                  "maxStackCnt": 1,
+                  "maxValidStackCnt": -1,
+                  "onEventPriority": "DEFAULT",
+                  "overrideEffectKey": null,
+                  "overrideKey": null,
+                  "overrideOnEventPriority": false,
+                  "overrideType": "UNIQUE",
+                  "priority": -1,
+                  "priorityBBKeys": [],
+                  "refreshRemainingTimeWhenStackMax": false,
+                  "statusResistable": "AUTOMATIC",
+                  "stripBlackboardParamsWithBuffKey": false,
+                  "takeSnapshotWhenExtend": false,
+                  "templateKey": "dream.castle.sp",
+                  "triggerCnt": 0,
+                  "triggerInterval": -1,
+                  "triggerLifeType": "IMMEDIATELY",
+                  "waitFirstTriggerInterval": true
+                },
+                "_buffOwner": "BUFF_OWNER",
+                "_finishDerivedBuffIfParentFinish": true,
+                "_hookEffectKeyFromSourceProjectile": false,
+                "_inherateSourceProjectileFromParentBuff": false,
+                "_isDerivedBuff": true,
+                "_specialBuffSource": "BUFF_OWNER",
+                "_useSpecialBuffSource": true
+              }
+            ]
+          }
+        ],
+        "_failNodes": [
+          {
+            "_alsoClearNullSource": false,
+            "_buffKey": "dream.castle.sp",
+            "_checkBuffSource": false,
+            "_decCnt": 1,
+            "_decCntIfStack": false,
+            "_decCntKey": null,
+            "_finishHostBuff": false,
+            "_loadFromBlackboard": false,
+            "_sourceType": "BUFF_SOURCE",
+            "_targetType": "BUFF_OWNER",
+            "_updateOverrideMap": true,
+            "$type": "Torappu.Battle.Action.Nodes+FinishBuffsById, Assembly-CSharp"
+          }
+        ]
+      }
+    ]
+  }
+}

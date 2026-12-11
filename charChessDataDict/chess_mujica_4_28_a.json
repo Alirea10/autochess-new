@@ -1,6 +1,6 @@
 {
   "chessId": "chess_mujica_4_28_a",
-  "desc": "进入Fever状态时，使已激活的【Mujica】层数+<@ba.vup>3</>（每回合最高叠加<@ba.vup>9</>层）",
+  "desc": "进入Fever状态时，使已激活的【梦城堡】层数+<@ba.vup>3</>（每回合最高叠加<@ba.vup>9</>层）",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_174_a"

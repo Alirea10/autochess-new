@@ -36,7 +36,7 @@
           "leithanienShip": "all",
           "maniShip": "ignore",
           "miraShip": "normal",
-          "mujicaShip": "all",
+          "dreamShip": "all",
           "preciShip": "normal",
           "raidShip": "normal",
           "rainbowShip": "all",
@@ -62,7 +62,7 @@
             "bondIds": [
               "lateranoShip",
               "rainbowShip",
-              "mujicaShip",
+              "dreamShip",
               "kazdelShip",
               "ursusShip",
               "samiShip",
@@ -108,7 +108,7 @@
       "coreBondIds": [
         "lateranoShip",
         "rainbowShip",
-        "mujicaShip",
+        "dreamShip",
         "kazdelShip",
         "ursusShip",
         "samiShip",
@@ -5045,6 +5045,17 @@
         ],
         "phaseType": "PEOPLE_COUNT"
       },
+      "bondeffect_dream": {
+        "bondPhaseCountList": [],
+        "descParamInfos": [
+          {
+            "descParamBase": "dream_base_bonus",
+            "descParamMax": 0,
+            "descParamPerStack": "dream_per_stack"
+          }
+        ],
+        "phaseType": "STACK_COUNT"
+      },
       "bondeffect_egir": {
         "bondPhaseCountList": [
           3,
@@ -5281,37 +5292,6 @@
             "descParamBase": "baseprob",
             "descParamMax": 1,
             "descParamPerStack": "prob"
-          }
-        ],
-        "phaseType": "STACK_COUNT"
-      },
-      "bondeffect_mujica": {
-        "bondPhaseCountList": [],
-        "descParamInfos": [
-          {
-            "descParamBase": "base_def_penetrate_fixed",
-            "descParamMax": 0,
-            "descParamPerStack": "def_penetrate_fixed_per_stack"
-          },
-          {
-            "descParamBase": "base_magic_resist_penetrate",
-            "descParamMax": 0,
-            "descParamPerStack": "magic_resist_penetrate_per_stack"
-          },
-          {
-            "descParamBase": "base_cnt",
-            "descParamMax": 0,
-            "descParamPerStack": "cnt_per_stack"
-          },
-          {
-            "descParamBase": "base_damage_scale",
-            "descParamMax": 0,
-            "descParamPerStack": "damage_scale_per_stack"
-          },
-          {
-            "descParamBase": "base_prob",
-            "descParamMax": 0,
-            "descParamPerStack": "prob_per_stack"
           }
         ],
         "phaseType": "STACK_COUNT"
@@ -6558,6 +6538,9 @@
           "enemy_10232_aglina": {
             "isFlyEnemy": true,
             "level": 0
+          },
+          "enemy_10252_dctmcn": {
+            "level": 0
           }
         },
         "modeAliases": {},
@@ -6690,7 +6673,8 @@
           "enemy_9008_acbunn",
           "enemy_9009_acfort",
           "enemy_9010_acpupp",
-          "enemy_9011_acrefr"
+          "enemy_9011_acrefr",
+          "enemy_10252_dctmcn"
         ]
       },
       "economy": {

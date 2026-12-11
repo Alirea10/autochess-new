@@ -1,6 +1,6 @@
 {
   "chessId": "chess_mujica_3_25_b",
-  "desc": "前<@autochess.dgreen>3</>次击倒敌人时，使已激活的【Mujica】层数<@ba.vup>+4</>",
+  "desc": "前<@autochess.dgreen>3</>次击倒敌人时，使已激活的【梦城堡】层数<@ba.vup>+4</>",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_175_b"

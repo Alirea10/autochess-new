@@ -1,0 +1,54 @@
+[
+  {
+    "key": "env_system_new",
+    "countType": "NONE",
+    "blackboard": [
+      {
+        "key": "key",
+        "value": 0,
+        "valueStr": "env_056_act56side_dreamkeeper_manager_iter2"
+      },
+      {
+        "key": "disable_sp_burst",
+        "value": 1,
+        "valueStr": null
+      },
+      {
+        "key": "sp_depletion_per_sec",
+        "value": 0,
+        "valueStr": null
+      },
+      {
+        "key": "disable_sp_depletion",
+        "value": 1,
+        "valueStr": null
+      }
+    ]
+  },
+  {
+    "blackboard": [
+      {
+        "key": "key",
+        "value": 0,
+        "valueStr": "dream.castle"
+      },
+      {
+        "key": "dream_base_bonus",
+        "value": 5,
+        "valueStr": null
+      },
+      {
+        "key": "dream_per_stack",
+        "value": 0.01,
+        "valueStr": null
+      },
+      {
+        "key": "dream_neutral_scale",
+        "value": 1,
+        "valueStr": null
+      }
+    ],
+    "countType": "NONE",
+    "key": "env_gbuff_new"
+  }
+]

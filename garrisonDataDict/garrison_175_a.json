@@ -19,7 +19,7 @@
     {
       "key": "bond_id",
       "value": 0,
-      "valueStr": "mujicaShip"
+      "valueStr": "dreamShip"
     },
     {
       "key": "bond_add_type",
@@ -43,12 +43,12 @@
     }
   ],
   "charLevel": 0,
-  "description": "前<@autochess.dgreen>3</>次击倒敌人时，使已激活的【Mujica】层数<@ba.vup>+2</>",
+  "description": "前<@autochess.dgreen>3</>次击倒敌人时，使已激活的【梦城堡】层数<@ba.vup>+2</>",
   "effectType": "ADD_BOND",
   "eventEffect": null,
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "持续叠加",
   "eventTypeIcon": "icon_bond",
   "eventTypeSmallIcon": "s_icon_bond",
-  "garrisonDesc": "前<@autochess.dgreen>3</>次击倒敌人时，使已激活的【Mujica】层数<@ba.vup>+2</>"
+  "garrisonDesc": "前<@autochess.dgreen>3</>次击倒敌人时，使已激活的【梦城堡】层数<@ba.vup>+2</>"
 }
