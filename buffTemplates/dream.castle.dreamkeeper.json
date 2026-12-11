@@ -1,0 +1,21 @@
+{
+  "templateKey": "dream.castle.dreamkeeper",
+  "effectKey": "",
+  "onEventPriority": "DEFAULT",
+  "eventToActions": {
+    "ON_BUFF_START": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+Act56SideIter2SetDreamkeeperState, Assembly-CSharp",
+        "_characterType": "BUFF_OWNER",
+        "_isDreamkeeper": true
+      }
+    ],
+    "ON_BUFF_FINISH": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+Act56SideIter2SetDreamkeeperState, Assembly-CSharp",
+        "_characterType": "BUFF_OWNER",
+        "_isDreamkeeper": false
+      }
+    ]
+  }
+}

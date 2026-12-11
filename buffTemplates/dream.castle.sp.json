@@ -5,16 +5,78 @@
   "eventToActions": {
     "ON_BUFF_START": [
       {
-        "$type": "Torappu.Battle.Action.Nodes+Act56SideIter2SetDreamkeeperState, Assembly-CSharp",
-        "_characterType": "BUFF_OWNER",
-        "_isDreamkeeper": true
-      }
-    ],
-    "ON_BUFF_FINISH": [
-      {
-        "$type": "Torappu.Battle.Action.Nodes+Act56SideIter2SetDreamkeeperState, Assembly-CSharp",
-        "_characterType": "BUFF_OWNER",
-        "_isDreamkeeper": false
+        "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
+        "_conditionNode": {
+          "$type": "Torappu.Battle.Action.Nodes+CheckContainsBuff, Assembly-CSharp",
+          "_buffKeys": [
+            "dreamkeeper_mark"
+          ],
+          "_buffSourceType": "BUFF_SOURCE",
+          "_checkBuffSource": false,
+          "_checkSourceHost": false,
+          "_loadFromBlackboard": false,
+          "_targetType": "BUFF_OWNER",
+          "isAND": true
+        },
+        "_succeedNodes": [],
+        "_failNodes": [
+          {
+            "$type": "Torappu.Battle.Action.Nodes+CreateBuff, Assembly-CSharp",
+            "_buff": {
+              "attributes": {
+                "abnormalAntis": [],
+                "abnormalComboImmunes": [],
+                "abnormalCombos": [],
+                "abnormalFlags": [],
+                "abnormalImmunes": [],
+                "attributeModifiers": []
+              },
+              "audioSignal": null,
+              "blackboard": [],
+              "buffKey": "dreamkeeper_mark",
+              "clearAllStackCntWhenTimeUp": false,
+              "disableOverride": false,
+              "durationKey": null,
+              "enableInitDirectionFromSource": false,
+              "firstTriggerInterval": -1,
+              "independentCharacterSource": false,
+              "isDamageMissable": false,
+              "isDurableBuff": false,
+              "isFreezable": false,
+              "isLevitatable": false,
+              "isSilenceable": false,
+              "isStunnable": false,
+              "lifeTime": 0,
+              "lifeTimeType": "INFINITY",
+              "loadFromDB": false,
+              "maxStackCnt": 1,
+              "maxValidStackCnt": -1,
+              "onEventPriority": "DEFAULT",
+              "overrideEffectKey": null,
+              "overrideKey": null,
+              "overrideOnEventPriority": false,
+              "overrideType": "UNIQUE",
+              "priority": -1,
+              "priorityBBKeys": [],
+              "refreshRemainingTimeWhenStackMax": false,
+              "statusResistable": "AUTOMATIC",
+              "stripBlackboardParamsWithBuffKey": false,
+              "takeSnapshotWhenExtend": false,
+              "templateKey": "dream.castle.dreamkeeper",
+              "triggerCnt": 0,
+              "triggerInterval": -1,
+              "triggerLifeType": "IMMEDIATELY",
+              "waitFirstTriggerInterval": true
+            },
+            "_buffOwner": "BUFF_OWNER",
+            "_finishDerivedBuffIfParentFinish": true,
+            "_hookEffectKeyFromSourceProjectile": false,
+            "_inherateSourceProjectileFromParentBuff": false,
+            "_isDerivedBuff": true,
+            "_specialBuffSource": "BUFF_OWNER",
+            "_useSpecialBuffSource": true
+          }
+        ]
       }
     ]
   }
