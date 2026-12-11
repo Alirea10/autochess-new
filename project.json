@@ -5060,6 +5060,11 @@
             "descParamBase": "dream_base_bonus",
             "descParamMax": 0,
             "descParamPerStack": "dream_per_stack"
+          },
+          {
+            "descParamBase": "dream_true_damage_base",
+            "descParamMax": 0,
+            "descParamPerStack": "dream_true_damage_per_stack"
           }
         ],
         "phaseType": "STACK_COUNT"

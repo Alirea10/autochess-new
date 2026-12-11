@@ -25,6 +25,16 @@
         "key": "dream_nightmare_member_count",
         "value": 6,
         "valueStr": null
+      },
+      {
+        "key": "dream_true_damage_base",
+        "value": 0.3,
+        "valueStr": null
+      },
+      {
+        "key": "dream_true_damage_per_stack",
+        "value": 0.01,
+        "valueStr": null
       }
     ],
     "countType": "NONE",

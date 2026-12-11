@@ -169,18 +169,6 @@
         "_succeedNodes": [],
         "_failNodes": [
           {
-            "$type": "Torappu.Battle.Action.Nodes+CheckContainsBuff, Assembly-CSharp",
-            "_buffKeys": [
-              "dream.castle.nightmare"
-            ],
-            "_buffSourceType": "BUFF_SOURCE",
-            "_checkBuffSource": false,
-            "_checkSourceHost": false,
-            "_loadFromBlackboard": false,
-            "_targetType": "MODIFIER_TARGET",
-            "isAND": true
-          },
-          {
             "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalCombo, Assembly-CSharp",
             "_abnormalCombo": "NIGHTMARE",
             "_targetType": "MODIFIER_TARGET",
@@ -295,10 +283,88 @@
         "_ownerType": "MODIFIER_TARGET"
       },
       {
-        "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalComboImmune, Assembly-CSharp",
-        "_abnormalCombo": "SLEEPING",
+        "$type": "Torappu.Battle.Action.Nodes+AutoChessAssignBondStackCntToBB, Assembly-CSharp",
+        "_target": "BUFF_OWNER",
+        "_bondBlackboardKey": "bond_id",
+        "_bondId": "dreamShip",
+        "_keyToStoreCnt": "dream_current_layers",
+        "_checkDiffWithOldStoreCnt": false,
+        "_byPosition": false,
+        "_assignCurrentMaxBond": false,
+        "_assignAllPlayerIndex": false,
+        "_getPlayerIndexFormBB": false,
+        "_playerIndexBBKey": "autochess_player_index",
+        "_useMaxBondStackCntInCurArea": false
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+CalculateBlackboardValueViaParams, Assembly-CSharp",
+        "_inputKey": "dream_current_layers",
+        "_outputKey": "dream_true_damage_ratio",
+        "_multiplyParamKey": "dream_true_damage_per_stack",
+        "_dividedParamKey": null,
+        "_useRemainder": false,
+        "_addParamKey": "dream_true_damage_base",
+        "_minusParamKey": null,
+        "_minValueKey": null,
+        "_maxValueKey": null,
+        "_finalAbs": false,
+        "_finalCeil": false,
+        "_finalFloor": false,
+        "_finalRound": false,
+        "_useAbilityBlackboard": false,
+        "_abilityName": ""
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AssignModifierRealDeltaToBB, Assembly-CSharp",
+        "_modifierTargetType": "HP",
+        "_blackboardKey": "dream_hit_hp_delta"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+CalculateBlackboardValueViaParams, Assembly-CSharp",
+        "_inputKey": "dream_hit_hp_delta",
+        "_outputKey": "dream_true_damage",
+        "_multiplyParamKey": "dream_true_damage_ratio",
+        "_dividedParamKey": null,
+        "_useRemainder": false,
+        "_addParamKey": null,
+        "_minusParamKey": null,
+        "_minValueKey": null,
+        "_maxValueKey": null,
+        "_finalAbs": true,
+        "_finalCeil": false,
+        "_finalFloor": false,
+        "_finalRound": false,
+        "_useAbilityBlackboard": false,
+        "_abilityName": ""
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+FixedValueDamage, Assembly-CSharp",
+        "_damageType": "PURE",
+        "_damageKey": "dream_true_damage",
+        "_atkScaleKey": "dream_neutral_scale",
+        "_ignoreForSp": false,
+        "_attackType": "ADDITION",
+        "_skipModifierEvent": true,
+        "_considerUnhurtable": false,
+        "_noSourceDamage": false,
         "_targetType": "MODIFIER_TARGET",
-        "_isUnset": true
+        "_assignRealDamageToBB": false,
+        "_assignFinalDamageToBB": false,
+        "_multiplierByKey": false,
+        "_multiplierKey": "cnt",
+        "_damageSourceType": "BUFF_OWNER",
+        "_damageTargetType": "MODIFIER_TARGET",
+        "_triggerOnCalculateDamage": false,
+        "_isEnvDamage": false,
+        "_ignoreCancelReasonMask": "NONE",
+        "_forceDisplayDamageNum": true,
+        "_undeadable": false,
+        "_modifierKey": "",
+        "_devideDamageFromAbilityCnt": false
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+CheckUnitAlive, Assembly-CSharp",
+        "_ownerType": "MODIFIER_TARGET"
       },
       {
         "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
@@ -365,7 +431,7 @@
                   "isLevitatable": false,
                   "isSilenceable": false,
                   "isStunnable": false,
-                  "lifeTime": 1,
+                  "lifeTime": 0.3,
                   "lifeTimeType": "LIMITED",
                   "loadFromDB": false,
                   "maxStackCnt": 1,
@@ -400,6 +466,12 @@
         ],
         "_failNodes": [
           {
+            "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalComboImmune, Assembly-CSharp",
+            "_abnormalCombo": "SLEEPING",
+            "_targetType": "MODIFIER_TARGET",
+            "_isUnset": true
+          },
+          {
             "$type": "Torappu.Battle.Action.Nodes+CreateBuff, Assembly-CSharp",
             "_buff": {
               "attributes": {
@@ -427,7 +499,7 @@
               "isLevitatable": false,
               "isSilenceable": false,
               "isStunnable": false,
-              "lifeTime": 1,
+              "lifeTime": 0.3,
               "lifeTimeType": "LIMITED",
               "loadFromDB": false,
               "maxStackCnt": 1,

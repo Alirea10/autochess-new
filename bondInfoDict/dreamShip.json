@@ -29,12 +29,14 @@
     "chess_dream_6_41_a",
     "chess_dream_6_41_b"
   ],
-  "desc": "【梦境链接】部署【梦城堡】干员时，将该干员脚下地块标记为<@autochess.dgreen>明晰梦域</>。位于梦域的干员可发起<@ba.vup>“梦境通讯”</>，技力自然回复速度<@ba.vup>+1</>/秒，造成伤害时使敌人<@ba.vup>沉睡1秒</>。正在沉睡或处于梦境链接噩梦中的敌人受到的伤害提高<@ba.vup>{0:0%}</><@autochess.gray>（受层数影响）</>。\n<在场<@autochess.dgreen>6</>名不同【梦城堡】干员>梦境链接施加的沉睡改为<@ba.vup>噩梦1秒</>，陷入该噩梦的敌人仍可被正常攻击。",
+  "desc": "【梦境链接】部署【梦城堡】干员时，将该干员脚下地块标记为<@autochess.dgreen>明晰梦域</>。位于梦域的干员可发起<@ba.vup>“梦境通讯”</>，技力自然回复速度<@ba.vup>+1</>/秒，造成伤害时追加相当于此次伤害<@ba.vup>{1:0%}</><@autochess.gray>（受层数影响）</>的真实伤害，并使敌人<@ba.vup>沉睡0.3秒</>。正在沉睡或处于噩梦中的敌人受到的伤害提高<@ba.vup>{0:0%}</><@autochess.gray>（受层数影响）</>。\n<在场<@autochess.dgreen>6</>名不同【梦城堡】干员>梦境链接施加的沉睡改为<@ba.vup>噩梦0.3秒</>，陷入该噩梦的敌人仍可被正常攻击。",
   "descParamBaseList": [
-    "dream_base_bonus"
+    "dream_base_bonus",
+    "dream_true_damage_base"
   ],
   "descParamPerStackList": [
-    "dream_per_stack"
+    "dream_per_stack",
+    "dream_true_damage_per_stack"
   ],
   "effectId": "bondeffect_dream",
   "iconId": "",
