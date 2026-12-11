@@ -1,0 +1,19 @@
+{
+  "chessId": "chess_leithanien_4_34_b",
+  "desc": "<部署时>使自身已激活的盟约层数<@ba.vup>+4</>（每场战斗至多叠加<@ba.vup>12</>层）",
+  "equipSlotNum": 2,
+  "garrisonIds": [
+    "garrison_10316_b"
+  ],
+  "isGolden": true,
+  "showTag": null,
+  "status": {
+    "charLevel": 60,
+    "equipLevel": 1,
+    "evolvePhase": "PHASE_2",
+    "favorPoint": 0,
+    "skillLevel": 7
+  },
+  "upgradeChessId": null,
+  "upgradeNum": 0
+}

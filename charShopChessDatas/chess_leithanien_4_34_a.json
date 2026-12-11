@@ -1,0 +1,17 @@
+{
+  "backupCharId": "char_4011_lessng",
+  "backupCharPotRank": 0,
+  "backupCharSkillIndex": 0,
+  "backupCharUniEquipId": null,
+  "backupTmplId": null,
+  "charId": "char_4011_lessng",
+  "chessId": "chess_leithanien_4_34_a",
+  "chessLevel": 3,
+  "chessType": "PRESET",
+  "defaultSkillIndex": 0,
+  "defaultUniEquipId": "uniequip_003_lessng",
+  "goldenChessId": "chess_leithanien_4_34_b",
+  "isHidden": false,
+  "shopLevelSortId": 38,
+  "tmplId": null
+}
