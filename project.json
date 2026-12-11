@@ -6727,6 +6727,96 @@
       },
       "levelDataVersion": "V080",
       "rewardPools": {
+        "pool_chess_shop_5_reward": [
+          {
+            "chessId": "chess_char_4_18_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_char_4_19_v079_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_char_5_01_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_char_5_06_v079_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_char_5_11_v079_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_char_5_14_v079_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_char_5_20_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_char_5_24_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_char_5_25_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_char_5_27_v079_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_char_6_07_v079_2_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_char_6_12_v079_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_char_6_16_v079_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_judgement_5_41_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_leithanien_3_31_v079_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_rainbow_5_24_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_rhodes_3_29_v079_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_rhodes_4_31_v079_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_rhodes_4_32_v079_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_rhodes_5_28_v079_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_rhodes_5_30_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_ursus_6_22_v079_a",
+            "value": 1
+          }
+        ],
         "pool_equip_greyy": [
           {
             "chessId": "chess_item_2_10_e_a",
