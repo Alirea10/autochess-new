@@ -97,6 +97,44 @@
           }
         ]
       }
+    ],
+    "ON_OTHER_BUFF_LATE_ENABLE": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+CheckMainBuffId, Assembly-CSharp",
+        "_idToFilter": "dream.castle.nightmare"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+CheckBuffAbnormalCombo, Assembly-CSharp",
+        "_useMainBuff": true,
+        "_abnormalCombo": "NIGHTMARE"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalCombo, Assembly-CSharp",
+        "_abnormalCombo": "NIGHTMARE",
+        "_targetType": "BUFF_OWNER",
+        "_isUnset": false,
+        "_strictCombo": true
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+CheckUnitAlive, Assembly-CSharp",
+        "_ownerType": "BUFF_SOURCE"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+CheckTargetInRange, Assembly-CSharp",
+        "_targetType": "BUFF_OWNER",
+        "_soureceType": "BUFF_SOURCE",
+        "_rangeId": "",
+        "_autoRange": true,
+        "_checkRadius": false,
+        "_rangeRadius": 0,
+        "_customDirection": false,
+        "_direction": 0,
+        "_directionKey": "direction"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AutoChessTriggerGarrisonAbility, Assembly-CSharp",
+        "_target": "BUFF_SOURCE"
+      }
     ]
   }
 }

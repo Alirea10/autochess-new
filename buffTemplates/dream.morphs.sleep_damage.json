@@ -10,10 +10,35 @@
         "_sideMask": "ENEMY"
       },
       {
-        "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalCombo, Assembly-CSharp",
-        "_abnormalCombo": "SLEEPING",
-        "_targetType": "MODIFIER_TARGET",
-        "_isUnset": false
+        "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
+        "_conditionNode": {
+          "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalCombo, Assembly-CSharp",
+          "_abnormalCombo": "SLEEPING",
+          "_targetType": "MODIFIER_TARGET",
+          "_isUnset": false
+        },
+        "_succeedNodes": [],
+        "_failNodes": [
+          {
+            "$type": "Torappu.Battle.Action.Nodes+CheckContainsBuff, Assembly-CSharp",
+            "_buffKeys": [
+              "dream.castle.nightmare"
+            ],
+            "_buffSourceType": "BUFF_SOURCE",
+            "_checkBuffSource": false,
+            "_checkSourceHost": false,
+            "_loadFromBlackboard": false,
+            "_targetType": "MODIFIER_TARGET",
+            "isAND": true
+          },
+          {
+            "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalCombo, Assembly-CSharp",
+            "_abnormalCombo": "NIGHTMARE",
+            "_targetType": "MODIFIER_TARGET",
+            "_isUnset": false,
+            "_strictCombo": true
+          }
+        ]
       },
       {
         "$type": "Torappu.Battle.Action.Nodes+AutoChessAssignBondStackCntToBB, Assembly-CSharp",

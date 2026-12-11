@@ -20,6 +20,11 @@
         "key": "dream_neutral_scale",
         "value": 1,
         "valueStr": null
+      },
+      {
+        "key": "dream_nightmare_member_count",
+        "value": 6,
+        "valueStr": null
       }
     ],
     "countType": "NONE",

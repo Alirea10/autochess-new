@@ -43,12 +43,12 @@
     }
   ],
   "charLevel": 0,
-  "description": "<战斗中>攻击范围内每有一个单位进入<@ba.vup>沉睡</>，使已激活的【梦城堡】层数<@ba.vup>+2</>（每场战斗至多<@ba.vup>20</>层）",
+  "description": "<战斗中>攻击范围内每有一个单位进入<@ba.vup>沉睡</>或受到梦境链接施加的<@ba.vup>噩梦</>，使已激活的【梦城堡】层数<@ba.vup>+2</>（每场战斗至多<@ba.vup>20</>层）",
   "effectType": "ADD_BOND",
   "eventEffect": null,
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "持续叠加",
   "eventTypeIcon": "icon_bond",
   "eventTypeSmallIcon": "s_icon_bond",
-  "garrisonDesc": "<战斗中>攻击范围内每有一个单位进入<@ba.vup>沉睡</>，使已激活的【梦城堡】层数<@ba.vup>+2</>（每场战斗至多<@ba.vup>20</>层）"
+  "garrisonDesc": "<战斗中>攻击范围内每有一个单位进入<@ba.vup>沉睡</>或受到梦境链接施加的<@ba.vup>噩梦</>，使已激活的【梦城堡】层数<@ba.vup>+2</>（每场战斗至多<@ba.vup>20</>层）"
 }
