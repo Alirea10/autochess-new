@@ -1,12 +1,12 @@
 {
-  "effectId": "enemyeffect_10_6",
-  "effectType": "ENEMY_GAIN",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "悬赏·飞行II",
-  "effectDesc": "为自身接下来<@ba.vup>两场作战</>添加1只开天汽水瓶，将其击倒者获得<@ba.vup>2</>资金",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "为自身接下来<@ba.vup>两场作战</>添加1只开天汽水瓶，将其击倒者获得<@ba.vup>2</>资金",
+  "effectId": "enemyeffect_10_6",
+  "effectName": "悬赏·飞行II",
+  "effectType": "ENEMY_GAIN",
   "enemyPrice": 2,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

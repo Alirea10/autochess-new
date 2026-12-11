@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<战斗中>【乌萨斯】盟约获得强化：击倒单位时叠加的临时层数提升至6层；在场6名不同【乌萨斯】干员时，提升至8层",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "持续叠加",
-  "eventTypeIcon": "icon_bond",
-  "eventTypeSmallIcon": "s_icon_bond",
-  "eventEffect": null,
-  "effectType": "ADD_BOND",
-  "charLevel": 0,
   "battleRuneKey": "env_gbuff_new_with_verify",
   "blackboard": [
     {
@@ -16,12 +8,12 @@
     },
     {
       "key": "ex_bond_cnt",
-      "value": 4.0,
+      "value": 4,
       "valueStr": null
     },
     {
       "key": "ex_bond_cnt[power]",
-      "value": 4.0,
+      "value": 4,
       "valueStr": null
     },
     {
@@ -30,5 +22,13 @@
       "valueStr": "garrison_10023_b"
     }
   ],
-  "description": "<战斗中>【乌萨斯】盟约获得强化：击倒单位时叠加的临时层数提升至6层；在场6名不同【乌萨斯】干员时，提升至8层"
+  "charLevel": 0,
+  "description": "<战斗中>【乌萨斯】盟约获得强化：击倒单位时叠加的临时层数提升至6层；在场6名不同【乌萨斯】干员时，提升至8层",
+  "effectType": "ADD_BOND",
+  "eventEffect": null,
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "持续叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "garrisonDesc": "<战斗中>【乌萨斯】盟约获得强化：击倒单位时叠加的临时层数提升至6层；在场6名不同【乌萨斯】干员时，提升至8层"
 }

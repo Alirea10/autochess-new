@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数<@ba.vup>+1</>（每回合至多叠加14层）",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "持续叠加",
-  "eventTypeIcon": "icon_bond",
-  "eventTypeSmallIcon": "s_icon_bond",
-  "eventEffect": null,
-  "effectType": "ADD_BOND",
-  "charLevel": 0,
   "battleRuneKey": "char_dynamic_ability_new",
   "blackboard": [
     {
@@ -16,7 +8,7 @@
     },
     {
       "key": "kill_count",
-      "value": 1.0,
+      "value": 1,
       "valueStr": null
     },
     {
@@ -31,7 +23,7 @@
     },
     {
       "key": "bond_add_count",
-      "value": 1.0,
+      "value": 1,
       "valueStr": null
     },
     {
@@ -46,7 +38,7 @@
     },
     {
       "key": "bond_use_char_range",
-      "value": 1.0,
+      "value": 1,
       "valueStr": null
     },
     {
@@ -65,5 +57,13 @@
       "valueStr": "gar_event_enemykilled_inrange"
     }
   ],
-  "description": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数<@ba.vup>+1</>（每回合至多叠加14层）"
+  "charLevel": 0,
+  "description": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数<@ba.vup>+1</>（每回合至多叠加14层）",
+  "effectType": "ADD_BOND",
+  "eventEffect": null,
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "持续叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "garrisonDesc": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数<@ba.vup>+1</>（每回合至多叠加14层）"
 }

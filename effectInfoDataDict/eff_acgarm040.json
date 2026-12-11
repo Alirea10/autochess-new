@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "每开启一次技能，获得<@ba.vup>8%</>的攻击力加成（最多叠加<@ba.vup>10</>次）",
@@ -7,6 +8,5 @@
   "effectName": "炎国短刀",
   "effectType": "EQUIP",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

@@ -1,17 +1,17 @@
 [
   {
-    "key": "skill_gain_gold_cd_by_gold",
     "blackboard": [
       {
         "key": "mingold",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
         "key": "maxgold",
-        "value": 6.0,
+        "value": 6,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "skill_gain_gold_cd_by_gold"
   }
 ]

@@ -1,12 +1,12 @@
 {
-  "effectId": "aceffect_band_91",
-  "effectType": "BAND_SKILL",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "消解空间",
-  "effectDesc": "【消解空间】\\n<@autochess.dgreen>拖拽使用</>：选择一名我方干员，下场战斗开始后首次受到伤害时使其击倒，并召唤整备区最右侧干员",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "【消解空间】\\n<@autochess.dgreen>拖拽使用</>：选择一名我方干员，下场战斗开始后首次受到伤害时使其击倒，并召唤整备区最右侧干员",
+  "effectId": "aceffect_band_91",
+  "effectName": "消解空间",
+  "effectType": "BAND_SKILL",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

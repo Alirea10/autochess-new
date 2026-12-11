@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "使周围八格的【阿戈尔】干员回复10点技力",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "作战能力",
-  "eventTypeIcon": "icon_battle",
-  "eventTypeSmallIcon": "s_icon_battle",
-  "eventEffect": "map_v079_buff03",
-  "effectType": "GAIN_BUFF",
-  "charLevel": 0,
   "battleRuneKey": "env_gbuff_new_with_verify",
   "blackboard": [
     {
@@ -26,7 +18,7 @@
     },
     {
       "key": "sp",
-      "value": 10.0,
+      "value": 10,
       "valueStr": null
     },
     {
@@ -35,5 +27,13 @@
       "valueStr": "egirShip"
     }
   ],
-  "description": "使周围八格的【阿戈尔】干员回复10点技力"
+  "charLevel": 0,
+  "description": "使周围八格的【阿戈尔】干员回复10点技力",
+  "effectType": "GAIN_BUFF",
+  "eventEffect": "map_v079_buff03",
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "作战能力",
+  "eventTypeIcon": "icon_battle",
+  "eventTypeSmallIcon": "s_icon_battle",
+  "garrisonDesc": "使周围八格的【阿戈尔】干员回复10点技力"
 }

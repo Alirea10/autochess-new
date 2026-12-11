@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "战斗结束后，装备者替换为高一阶的随机干员",
@@ -7,6 +8,5 @@
   "effectName": "突变细胞",
   "effectType": "EQUIP",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

@@ -4,10 +4,10 @@
   "charLevel": 0,
   "description": "本干员三合一为精锐状态时获得<@ba.vup>1</>件高阶装备：“骑士戒律”",
   "effectType": "NONE",
+  "eventEffect": null,
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "作战能力",
   "eventTypeIcon": "icon_battle",
   "eventTypeSmallIcon": "s_icon_battle",
-  "garrisonDesc": "本干员三合一为精锐状态时获得<@ba.vup>1</>件高阶装备：“骑士戒律”",
-  "eventEffect": null
+  "garrisonDesc": "本干员三合一为精锐状态时获得<@ba.vup>1</>件高阶装备：“骑士戒律”"
 }

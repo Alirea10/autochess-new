@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "【变形同构】每<@ba.vup>5</>回合获得<@ba.vup>1</>件特殊装备<变形同构体>\\n<@ba.acrem><变形同构体>：与特定装备一同装备时装备者将视为特定盟约成员</>",
@@ -7,6 +8,5 @@
   "effectName": "变形同构",
   "effectType": "BAND_SKILL",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

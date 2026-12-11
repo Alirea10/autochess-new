@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new_with_verify",
     "blackboard": [
       {
         "key": "key",
@@ -9,13 +8,13 @@
       },
       {
         "key": "magic_resistance",
-        "value": 20.0,
+        "value": 20,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new_with_verify"
   },
   {
-    "key": "env_gbuff_new_with_verify",
     "blackboard": [
       {
         "key": "key",
@@ -24,9 +23,10 @@
       },
       {
         "key": "silence",
-        "value": 5.0,
+        "value": 5,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new_with_verify"
   }
 ]

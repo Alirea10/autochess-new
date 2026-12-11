@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "攻击无视目标<@ba.vup>25%</>法术抗性",
@@ -7,6 +8,5 @@
   "effectName": "激光发射器",
   "effectType": "EQUIP",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

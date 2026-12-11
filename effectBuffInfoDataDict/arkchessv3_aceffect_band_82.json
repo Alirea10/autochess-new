@@ -1,10 +1,9 @@
 [
   {
-    "key": "refresh_shop_count_gain_coin_bond_char_chess",
     "blackboard": [
       {
         "key": "refresh_count",
-        "value": 4.0,
+        "value": 4,
         "valueStr": null
       },
       {
@@ -14,9 +13,10 @@
       },
       {
         "key": "max_count",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "refresh_shop_count_gain_coin_bond_char_chess"
   }
 ]

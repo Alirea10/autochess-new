@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -19,9 +18,10 @@
       },
       {
         "key": "sp",
-        "value": 15.0,
+        "value": 15,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   }
 ]

@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "【得闲饮茶】第<@autochess.dgreen>1</>、<@ba.vup>2</>回合的资金暂存至第<@autochess.dgreen>3</>回合发放；第<@autochess.dgreen>3</>回合进入休整期时，获得<@ba.vup>2</>、<@ba.vup>4</>阶随机干员各<@ba.vup>1</>名",
@@ -7,6 +8,5 @@
   "effectName": "得闲饮茶",
   "effectType": "BAND_SKILL",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

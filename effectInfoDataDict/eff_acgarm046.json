@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "攻击力<@ba.vup>+60%</>，攻击速度<@ba.vdown>-10</>",
@@ -7,6 +8,5 @@
   "effectName": "阿戈尔重刃",
   "effectType": "EQUIP",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

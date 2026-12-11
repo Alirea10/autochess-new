@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "使身前一格干员回复<@ba.vup>2</>点技力",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "作战能力",
-  "eventTypeIcon": "icon_battle",
-  "eventTypeSmallIcon": "s_icon_battle",
-  "eventEffect": "map_v079_buff03",
-  "effectType": "GAIN_BUFF",
-  "charLevel": 0,
   "battleRuneKey": "env_gbuff_new_with_verify",
   "blackboard": [
     {
@@ -21,7 +13,7 @@
     },
     {
       "key": "sp",
-      "value": 2.0,
+      "value": 2,
       "valueStr": null
     },
     {
@@ -35,5 +27,13 @@
       "valueStr": null
     }
   ],
-  "description": "使身前一格干员回复<@ba.vup>2</>点技力"
+  "charLevel": 0,
+  "description": "使身前一格干员回复<@ba.vup>2</>点技力",
+  "effectType": "GAIN_BUFF",
+  "eventEffect": "map_v079_buff03",
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "作战能力",
+  "eventTypeIcon": "icon_battle",
+  "eventTypeSmallIcon": "s_icon_battle",
+  "garrisonDesc": "使身前一格干员回复<@ba.vup>2</>点技力"
 }

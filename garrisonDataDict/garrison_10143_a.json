@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "开启技能时 使自身已激活的盟约层数+1（每回合至多叠加7层）",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "持续叠加",
-  "eventTypeIcon": "icon_bond",
-  "eventTypeSmallIcon": "s_icon_bond",
-  "eventEffect": null,
-  "effectType": "ADD_BOND",
-  "charLevel": 0,
   "battleRuneKey": "env_gbuff_new_with_verify",
   "blackboard": [
     {
@@ -36,12 +28,12 @@
     },
     {
       "key": "max_add_count_per_battle",
-      "value": 7.0,
+      "value": 7,
       "valueStr": null
     },
     {
       "key": "bond_add_count",
-      "value": 1.0,
+      "value": 1,
       "valueStr": null
     },
     {
@@ -50,5 +42,13 @@
       "valueStr": "garrison_10143_a"
     }
   ],
-  "description": "开启技能时 使自身已激活的盟约层数+1（每回合至多叠加7层）"
+  "charLevel": 0,
+  "description": "开启技能时 使自身已激活的盟约层数+1（每回合至多叠加7层）",
+  "effectType": "ADD_BOND",
+  "eventEffect": null,
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "持续叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "garrisonDesc": "开启技能时 使自身已激活的盟约层数+1（每回合至多叠加7层）"
 }

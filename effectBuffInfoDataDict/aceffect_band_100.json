@@ -1,6 +1,5 @@
 [
   {
-    "key": "skill_add_pos_effect_enemy",
     "blackboard": [
       {
         "key": "enemy_id",
@@ -9,9 +8,10 @@
       },
       {
         "key": "coin",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "skill_add_pos_effect_enemy"
   }
 ]

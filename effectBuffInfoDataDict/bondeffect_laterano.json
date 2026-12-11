@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -19,7 +18,7 @@
       },
       {
         "key": "power_bond_char_cnt",
-        "value": 6.0,
+        "value": 5,
         "valueStr": null
       },
       {
@@ -29,9 +28,10 @@
       },
       {
         "key": "max_atk_for_consume",
-        "value": 2.0,
+        "value": 2,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   }
 ]

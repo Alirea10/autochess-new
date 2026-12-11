@@ -1,6 +1,5 @@
 [
   {
-    "key": "skill_garr_event_extra_exec",
     "blackboard": [
       {
         "key": "event",
@@ -9,12 +8,12 @@
       },
       {
         "key": "count",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
         "key": "skill_target_chess",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
@@ -22,6 +21,7 @@
         "value": 0,
         "valueStr": "map_v079_squad_01"
       }
-    ]
+    ],
+    "key": "skill_garr_event_extra_exec"
   }
 ]

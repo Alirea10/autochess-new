@@ -1,15 +1,14 @@
 [
   {
-    "key": "preparation_start_gain_chess_from_round",
     "blackboard": [
       {
         "key": "round",
-        "value": 5.0,
+        "value": 5,
         "valueStr": null
       },
       {
         "key": "count",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
@@ -22,19 +21,19 @@
         "value": 0,
         "valueStr": "chess_item_6_03_e_a"
       }
-    ]
+    ],
+    "key": "preparation_start_gain_chess_from_round"
   },
   {
-    "key": "preparation_start_gain_chess_from_round",
     "blackboard": [
       {
         "key": "round",
-        "value": 10.0,
+        "value": 10,
         "valueStr": null
       },
       {
         "key": "count",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
@@ -47,19 +46,19 @@
         "value": 0,
         "valueStr": "chess_item_6_03_e_a"
       }
-    ]
+    ],
+    "key": "preparation_start_gain_chess_from_round"
   },
   {
-    "key": "preparation_start_gain_chess_from_round",
     "blackboard": [
       {
         "key": "round",
-        "value": 15.0,
+        "value": 15,
         "valueStr": null
       },
       {
         "key": "count",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
@@ -72,6 +71,7 @@
         "value": 0,
         "valueStr": "chess_item_6_03_e_a"
       }
-    ]
+    ],
+    "key": "preparation_start_gain_chess_from_round"
   }
 ]

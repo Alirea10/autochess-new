@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -9,19 +8,20 @@
       },
       {
         "key": "base_attack_speed",
-        "value": 10.0,
+        "value": 10,
         "valueStr": null
       },
       {
         "key": "attack_speed_per_stack",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
         "key": "power_bond_stack_cnt",
-        "value": 40.0,
+        "value": 40,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   }
 ]

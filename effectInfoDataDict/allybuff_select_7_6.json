@@ -1,12 +1,12 @@
 {
-  "effectId": "allybuff_select_7_6",
-  "effectType": "BUFF_GAIN",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "乌萨斯驰援",
-  "effectDesc": "<@ba.vup>你</>获得1名随机【乌萨斯】干员棋子（不超过当前调度中心等级）",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": "icon_player_buff",
+  "effectDesc": "<@ba.vup>你</>获得1名随机【乌萨斯】干员棋子（不超过当前调度中心等级）",
+  "effectId": "allybuff_select_7_6",
+  "effectName": "乌萨斯驰援",
+  "effectType": "BUFF_GAIN",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

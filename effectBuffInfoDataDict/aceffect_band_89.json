@@ -1,10 +1,9 @@
 [
   {
-    "key": "skill_act_bond_grow_garr_cnt",
     "blackboard": [
       {
         "key": "initial_count",
-        "value": 9.0,
+        "value": 9,
         "valueStr": null
       },
       {
@@ -14,14 +13,15 @@
       },
       {
         "key": "n",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
         "key": "max_count",
-        "value": 9.0,
+        "value": 9,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "skill_act_bond_grow_garr_cnt"
   }
 ]

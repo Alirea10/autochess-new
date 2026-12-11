@@ -1,10 +1,9 @@
 [
   {
-    "key": "skill_gain_bond_char",
     "blackboard": [
       {
         "key": "count",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
@@ -12,16 +11,17 @@
         "value": 0,
         "valueStr": "leithanienShip"
       }
-    ]
+    ],
+    "key": "skill_gain_bond_char"
   },
   {
-    "key": "skill_cost_grow_per_use",
     "blackboard": [
       {
         "key": "count",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "skill_cost_grow_per_use"
   }
 ]

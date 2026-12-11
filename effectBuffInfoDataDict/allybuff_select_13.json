@@ -1,16 +1,15 @@
 [
   {
-    "key": "global_special_choice_prep_finish_bench_at_least",
     "blackboard": [
       {
         "key": "count",
-        "value": 3.0,
+        "value": 3,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "global_special_choice_prep_finish_bench_at_least"
   },
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -19,9 +18,10 @@
       },
       {
         "key": "magic_resist_penetrate_fixed",
-        "value": 20.0,
+        "value": 20,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   }
 ]

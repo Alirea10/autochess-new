@@ -20,10 +20,10 @@
   "charLevel": 0,
   "description": "<休整期结束时>使自身及身后一格干员的已激活盟约分别各层数<@ba.vup>+6</>",
   "effectType": "SERVER_ADD_BOND_POSITION",
+  "eventEffect": null,
   "eventType": "SERVER_PREP_FIN",
   "eventTypeDesc": "持续叠加",
   "eventTypeIcon": "icon_bond",
   "eventTypeSmallIcon": "s_icon_bond",
-  "garrisonDesc": "<休整期结束时>使自身及身后一格干员的已激活盟约分别各层数<@ba.vup>+6</>",
-  "eventEffect": null
+  "garrisonDesc": "<休整期结束时>使自身及身后一格干员的已激活盟约分别各层数<@ba.vup>+6</>"
 }

@@ -1,10 +1,9 @@
 [
   {
-    "key": "give_coin_in_round",
     "blackboard": [
       {
         "key": "round",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
@@ -12,14 +11,14 @@
         "value": 0,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "give_coin_in_round"
   },
   {
-    "key": "give_coin_in_round",
     "blackboard": [
       {
         "key": "round",
-        "value": 2.0,
+        "value": 2,
         "valueStr": null
       },
       {
@@ -27,29 +26,29 @@
         "value": 0,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "give_coin_in_round"
   },
   {
-    "key": "give_coin_in_round",
     "blackboard": [
       {
         "key": "round",
-        "value": 3.0,
+        "value": 3,
         "valueStr": null
       },
       {
         "key": "coin",
-        "value": 15.0,
+        "value": 15,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "give_coin_in_round"
   },
   {
-    "key": "prep_start_gain_chess_from_pool_in_round",
     "blackboard": [
       {
         "key": "round",
-        "value": 3.0,
+        "value": 3,
         "valueStr": null
       },
       {
@@ -64,17 +63,17 @@
       },
       {
         "key": "count",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "prep_start_gain_chess_from_pool_in_round"
   },
   {
-    "key": "prep_start_gain_chess_from_pool_in_round",
     "blackboard": [
       {
         "key": "round",
-        "value": 3.0,
+        "value": 3,
         "valueStr": null
       },
       {
@@ -89,9 +88,10 @@
       },
       {
         "key": "count",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "prep_start_gain_chess_from_pool_in_round"
   }
 ]

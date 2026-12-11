@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "生命值大于<@ba.vup>70%</>时，免疫<$ba.stun>晕眩</>、<$ba.frozen>冻结</>等特殊状态",
@@ -7,6 +8,5 @@
   "effectName": "浓缩嗅盐",
   "effectType": "EQUIP",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

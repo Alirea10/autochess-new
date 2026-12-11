@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "只需两名本干员即可合成精锐",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "作战能力",
-  "eventTypeIcon": "icon_battle",
-  "eventTypeSmallIcon": "s_icon_battle",
-  "eventEffect": "map_v079_buff03",
-  "effectType": "NONE",
-  "charLevel": 0,
   "battleRuneKey": "无",
   "blackboard": [
     {
@@ -15,5 +7,13 @@
       "valueStr": "garrison_10103_b"
     }
   ],
-  "description": "只需两名本干员即可合成精锐"
+  "charLevel": 0,
+  "description": "只需两名本干员即可合成精锐",
+  "effectType": "NONE",
+  "eventEffect": "map_v079_buff03",
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "作战能力",
+  "eventTypeIcon": "icon_battle",
+  "eventTypeSmallIcon": "s_icon_battle",
+  "garrisonDesc": "只需两名本干员即可合成精锐"
 }

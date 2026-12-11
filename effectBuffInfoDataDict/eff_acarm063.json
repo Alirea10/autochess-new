@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new_with_verify",
     "blackboard": [
       {
         "key": "key",
@@ -9,7 +8,7 @@
       },
       {
         "key": "radius",
-        "value": 3.0,
+        "value": 3,
         "valueStr": null
       },
       {
@@ -17,6 +16,7 @@
         "value": 1.2999999523162842,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new_with_verify"
   }
 ]

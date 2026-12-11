@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<战斗中>【卡西米尔】每叠加5层，本干员部署后100秒内基础攻击力<@ba.vup>+10</>、基础生命上限<@ba.vup>+50</>",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "作战能力",
-  "eventTypeIcon": "icon_battle",
-  "eventTypeSmallIcon": "s_icon_battle",
-  "eventEffect": "map_v079_buff03",
-  "effectType": "GAIN_BUFF",
-  "charLevel": 0,
   "battleRuneKey": "env_gbuff_new_with_verify",
   "blackboard": [
     {
@@ -16,7 +8,7 @@
     },
     {
       "key": "divide_num",
-      "value": 5.0,
+      "value": 5,
       "valueStr": null
     },
     {
@@ -26,17 +18,17 @@
     },
     {
       "key": "atk",
-      "value": 10.0,
+      "value": 10,
       "valueStr": null
     },
     {
       "key": "max_hp",
-      "value": 50.0,
+      "value": 50,
       "valueStr": null
     },
     {
       "key": "duration",
-      "value": 100.0,
+      "value": 100,
       "valueStr": null
     },
     {
@@ -45,5 +37,13 @@
       "valueStr": "garrison_10071_a"
     }
   ],
-  "description": "<战斗中>【卡西米尔】每叠加5层，本干员部署后100秒内基础攻击力<@ba.vup>+10</>、基础生命上限<@ba.vup>+50</>"
+  "charLevel": 0,
+  "description": "<战斗中>【卡西米尔】每叠加5层，本干员部署后100秒内基础攻击力<@ba.vup>+10</>、基础生命上限<@ba.vup>+50</>",
+  "effectType": "GAIN_BUFF",
+  "eventEffect": "map_v079_buff03",
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "作战能力",
+  "eventTypeIcon": "icon_battle",
+  "eventTypeSmallIcon": "s_icon_battle",
+  "garrisonDesc": "<战斗中>【卡西米尔】每叠加5层，本干员部署后100秒内基础攻击力<@ba.vup>+10</>、基础生命上限<@ba.vup>+50</>"
 }

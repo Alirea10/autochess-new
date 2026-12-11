@@ -1,10 +1,9 @@
 [
   {
-    "key": "prep_finish_char_bond_add_layer",
     "blackboard": [
       {
         "key": "layer",
-        "value": 2.0,
+        "value": 2,
         "valueStr": null
       },
       {
@@ -19,9 +18,10 @@
       },
       {
         "key": "max",
-        "value": 2.0,
+        "value": 2,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "prep_finish_char_bond_add_layer"
   }
 ]

@@ -1,12 +1,12 @@
 {
-  "effectId": "eff_acgarm150",
-  "effectType": "EQUIP",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "动能单手弩",
-  "effectDesc": "造成伤害时有<@ba.vup>30%</>概率使该次攻击力提升至<@ba.vup>130%</>；<@ba.rem>若与“动能加速器”同时持有则组合为“动能轰击弩”</>",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "造成伤害时有<@ba.vup>30%</>概率使该次攻击力提升至<@ba.vup>130%</>；<@ba.rem>若与“动能加速器”同时持有则组合为“动能轰击弩”</>",
+  "effectId": "eff_acgarm150",
+  "effectName": "动能单手弩",
+  "effectType": "EQUIP",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

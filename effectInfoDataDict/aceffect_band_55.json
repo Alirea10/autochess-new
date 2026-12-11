@@ -1,12 +1,12 @@
 {
-  "effectId": "aceffect_band_55",
-  "effectType": "BAND_SKILL",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "最佳品味",
-  "effectDesc": "【最佳品味-2级】\\n<@autochess.dgreen>点击使用</>：随机获取当前调度中心内的2名干员",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "【最佳品味-2级】\\n<@autochess.dgreen>点击使用</>：随机获取当前调度中心内的2名干员",
+  "effectId": "aceffect_band_55",
+  "effectName": "最佳品味",
+  "effectType": "BAND_SKILL",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

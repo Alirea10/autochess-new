@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -9,7 +8,7 @@
       },
       {
         "key": "base_time",
-        "value": 5.0,
+        "value": 5,
         "valueStr": null
       },
       {
@@ -19,18 +18,18 @@
       },
       {
         "key": "max_buff_stack_cnt",
-        "value": 25.0,
+        "value": 25,
         "valueStr": null
       },
       {
         "key": "base_attack_speed",
-        "value": 12.0,
+        "value": 12,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   },
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -39,13 +38,13 @@
       },
       {
         "key": "power_bond_char_cnt",
-        "value": 6.0,
+        "value": 6,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   },
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -54,7 +53,7 @@
       },
       {
         "key": "power_bond_char_cnt",
-        "value": 6.0,
+        "value": 6,
         "valueStr": null
       },
       {
@@ -74,32 +73,32 @@
       },
       {
         "key": "act3autochess_bond_eff_sargon_power[tile_buff][mag_damage].unmovable_duration",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
         "key": "act3autochess_bond_eff_sargon_power[tile_buff][mag_damage].magic_damage_base",
-        "value": 5000.0,
+        "value": 5000,
         "valueStr": null
       },
       {
         "key": "act3autochess_bond_eff_sargon_power[tile_buff][mag_damage].magic_damage_per_stack",
-        "value": 25.0,
+        "value": 25,
         "valueStr": null
       },
       {
         "key": "act3autochess_bond_eff_sargon_power[tile_buff][mag_damage].magic_damage_max",
-        "value": 100000.0,
+        "value": 100000,
         "valueStr": null
       },
       {
         "key": "act3autochess_bond_eff_sargon_power[tile_buff][mag_damage].interval",
-        "value": 5.0,
+        "value": 5,
         "valueStr": null
       },
       {
         "key": "act3autochess_bond_eff_sargon_power[tile_buff][mag_damage].first_trigger_interval",
-        "value": 5.0,
+        "value": 5,
         "valueStr": null
       },
       {
@@ -114,9 +113,10 @@
       },
       {
         "key": "act3autochess_bond_eff_sargon_power[tile_buff][mag_damage_2].magic_damage_max",
-        "value": 100000.0,
+        "value": 100000,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   }
 ]

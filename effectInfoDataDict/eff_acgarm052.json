@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "每次攻击或治疗后，本场战斗中攻击速度<@ba.vup>+2</>，最高<@ba.vup>60</>层",
@@ -7,6 +8,5 @@
   "effectName": "有限加速器",
   "effectType": "EQUIP",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

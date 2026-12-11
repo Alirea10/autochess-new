@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<战斗中>对每名敌人首次造成伤害时使目标陷入<@ba.vup>8秒</>寒冷",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "作战能力",
-  "eventTypeIcon": "icon_battle",
-  "eventTypeSmallIcon": "s_icon_battle",
-  "eventEffect": "map_v079_buff03",
-  "effectType": "GAIN_BUFF",
-  "charLevel": 0,
   "battleRuneKey": "env_gbuff_new_with_verify",
   "blackboard": [
     {
@@ -25,5 +17,13 @@
       "valueStr": "garrison_10088_b"
     }
   ],
-  "description": "<战斗中>对每名敌人首次造成伤害时使目标陷入<@ba.vup>8秒</>寒冷"
+  "charLevel": 0,
+  "description": "<战斗中>对每名敌人首次造成伤害时使目标陷入<@ba.vup>8秒</>寒冷",
+  "effectType": "GAIN_BUFF",
+  "eventEffect": "map_v079_buff03",
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "作战能力",
+  "eventTypeIcon": "icon_battle",
+  "eventTypeSmallIcon": "s_icon_battle",
+  "garrisonDesc": "<战斗中>对每名敌人首次造成伤害时使目标陷入<@ba.vup>8秒</>寒冷"
 }

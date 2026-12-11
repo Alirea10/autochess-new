@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "所有干员攻击时有<@ba.vup>40%</>的概率对敌人施加<@ba.vup>1</>秒的寒冷",
@@ -7,6 +8,5 @@
   "effectName": "“极光”",
   "effectType": "BOND",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

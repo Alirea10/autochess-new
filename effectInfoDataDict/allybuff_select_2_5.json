@@ -1,12 +1,12 @@
 {
-  "effectId": "allybuff_select_2_5",
-  "effectType": "BUFF_GAIN",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "佩佩的盟誓",
-  "effectDesc": "【萨尔贡】【灵巧】层数<@ba.vup>+15</>，若存在<@ba.vup>其他队友</>则他们也获得",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": "icon_team_buff",
+  "effectDesc": "【萨尔贡】【灵巧】层数<@ba.vup>+15</>，若存在<@ba.vup>其他队友</>则他们也获得",
+  "effectId": "allybuff_select_2_5",
+  "effectName": "佩佩的盟誓",
+  "effectType": "BUFF_GAIN",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

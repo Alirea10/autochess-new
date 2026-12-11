@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "自身获得1点sp",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "作战能力",
-  "eventTypeIcon": "icon_battle",
-  "eventTypeSmallIcon": "s_icon_battle",
-  "eventEffect": "map_v079_buff03",
-  "effectType": "GAIN_BUFF",
-  "charLevel": 0,
   "battleRuneKey": "env_gbuff_new_with_verify",
   "blackboard": [
     {
@@ -26,9 +18,17 @@
     },
     {
       "key": "sp",
-      "value": 1.0,
+      "value": 1,
       "valueStr": null
     }
   ],
-  "description": "自身获得1点sp"
+  "charLevel": 0,
+  "description": "自身获得1点sp",
+  "effectType": "GAIN_BUFF",
+  "eventEffect": "map_v079_buff03",
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "作战能力",
+  "eventTypeIcon": "icon_battle",
+  "eventTypeSmallIcon": "s_icon_battle",
+  "garrisonDesc": "自身获得1点sp"
 }

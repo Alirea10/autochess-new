@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<战斗开始时>使已激活的【乌萨斯】临时层数<@ba.vup>+8</>",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "持续叠加",
-  "eventTypeIcon": "icon_bond",
-  "eventTypeSmallIcon": "s_icon_bond",
-  "eventEffect": null,
-  "effectType": "ADD_BOND",
-  "charLevel": 0,
   "battleRuneKey": "env_gbuff_new_with_verify",
   "blackboard": [
     {
@@ -46,14 +38,22 @@
     },
     {
       "key": "bond_add_count",
-      "value": 8.0,
+      "value": 8,
       "valueStr": null
     },
     {
       "key": "bond_add_as_tmp",
-      "value": 1.0,
+      "value": 1,
       "valueStr": null
     }
   ],
-  "description": "<战斗开始时>使已激活的【乌萨斯】临时层数<@ba.vup>+8</>"
+  "charLevel": 0,
+  "description": "<战斗开始时>使已激活的【乌萨斯】临时层数<@ba.vup>+8</>",
+  "effectType": "ADD_BOND",
+  "eventEffect": null,
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "持续叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "garrisonDesc": "<战斗开始时>使已激活的【乌萨斯】临时层数<@ba.vup>+8</>"
 }

@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new_with_verify",
     "blackboard": [
       {
         "key": "key",
@@ -9,9 +8,10 @@
       },
       {
         "key": "max_respawn_cnt",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new_with_verify"
   }
 ]

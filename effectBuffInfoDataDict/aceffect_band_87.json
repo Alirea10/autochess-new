@@ -1,10 +1,9 @@
 [
   {
-    "key": "skill_layer_limit_grow_round",
     "blackboard": [
       {
         "key": "skill_target_chess",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
@@ -12,6 +11,7 @@
         "value": 0,
         "valueStr": "map_v079_squad_01"
       }
-    ]
+    ],
+    "key": "skill_layer_limit_grow_round"
   }
 ]

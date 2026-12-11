@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new_with_verify",
     "blackboard": [
       {
         "key": "key",
@@ -14,7 +13,7 @@
       },
       {
         "key": "skill_target_chess",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
@@ -22,6 +21,7 @@
         "value": 0,
         "valueStr": "map_v079_squad_05"
       }
-    ]
+    ],
+    "key": "env_gbuff_new_with_verify"
   }
 ]

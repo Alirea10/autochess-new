@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<战斗中>部署时【阿戈尔】盟约每叠加10层，使自身及周围四格的干员攻击力<@ba.vup>+1%</>，持续30秒",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "作战能力",
-  "eventTypeIcon": "icon_battle",
-  "eventTypeSmallIcon": "s_icon_battle",
-  "eventEffect": "map_v079_buff03",
-  "effectType": "GAIN_BUFF",
-  "charLevel": 0,
   "battleRuneKey": "env_gbuff_new_with_verify",
   "blackboard": [
     {
@@ -40,5 +32,13 @@
       "valueStr": "garrison_10144_b"
     }
   ],
-  "description": "<战斗中>部署时【阿戈尔】盟约每叠加10层，使自身及周围四格的干员攻击力<@ba.vup>+1%</>，持续30秒"
+  "charLevel": 0,
+  "description": "<战斗中>部署时【阿戈尔】盟约每叠加10层，使自身及周围四格的干员攻击力<@ba.vup>+1%</>，持续30秒",
+  "effectType": "GAIN_BUFF",
+  "eventEffect": "map_v079_buff03",
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "作战能力",
+  "eventTypeIcon": "icon_battle",
+  "eventTypeSmallIcon": "s_icon_battle",
+  "garrisonDesc": "<战斗中>部署时【阿戈尔】盟约每叠加10层，使自身及周围四格的干员攻击力<@ba.vup>+1%</>，持续30秒"
 }

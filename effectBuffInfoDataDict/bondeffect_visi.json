@@ -1,21 +1,20 @@
 [
   {
-    "key": "bond_layer_gain_coin",
     "blackboard": [
       {
         "key": "layer",
-        "value": 10.0,
+        "value": 10,
         "valueStr": null
       },
       {
         "key": "count",
-        "value": 2.0,
+        "value": 2,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "bond_layer_gain_coin"
   },
   {
-    "key": "bond_goods_disc_tier2",
     "blackboard": [
       {
         "key": "layer_list",
@@ -29,9 +28,10 @@
       },
       {
         "key": "discount",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "bond_goods_disc_tier2"
   }
 ]

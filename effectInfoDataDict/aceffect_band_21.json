@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "【重点监护】开始作战时，使场上每个不同等阶的<@ba.vup>1</>个随机我方干员的所属盟约层数<@ba.vup>+2</>",
@@ -7,6 +8,5 @@
   "effectName": "重点监护",
   "effectType": "BAND_SKILL",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

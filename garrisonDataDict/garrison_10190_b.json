@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】层数<@ba.vup>+2</>（每场战斗至多叠加32层），【迅捷】层数<@ba.vup>+2</>（每场战斗至多叠加16层）",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "持续叠加",
-  "eventTypeIcon": "icon_bond",
-  "eventTypeSmallIcon": "s_icon_bond",
-  "eventEffect": null,
-  "effectType": "ADD_BOND",
-  "charLevel": 0,
   "battleRuneKey": "char_dynamic_ability_new",
   "blackboard": [
     {
@@ -46,12 +38,12 @@
     },
     {
       "key": "bond_add_count",
-      "value": 2.0,
+      "value": 2,
       "valueStr": null
     },
     {
       "key": "max_add_count_per_battle",
-      "value": 32.0,
+      "value": 32,
       "valueStr": null
     },
     {
@@ -61,9 +53,17 @@
     },
     {
       "key": "at_root",
-      "value": 1.0,
+      "value": 1,
       "valueStr": null
     }
   ],
-  "description": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】层数<@ba.vup>+2</>（每场战斗至多叠加32层），【迅捷】层数<@ba.vup>+2</>（每场战斗至多叠加16层）"
+  "charLevel": 0,
+  "description": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】层数<@ba.vup>+2</>（每场战斗至多叠加32层），【迅捷】层数<@ba.vup>+2</>（每场战斗至多叠加16层）",
+  "effectType": "ADD_BOND",
+  "eventEffect": null,
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "持续叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "garrisonDesc": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】层数<@ba.vup>+2</>（每场战斗至多叠加32层），【迅捷】层数<@ba.vup>+2</>（每场战斗至多叠加16层）"
 }

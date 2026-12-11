@@ -1,12 +1,12 @@
 {
-  "effectId": "eff_acgarm069",
-  "effectType": "EQUIP",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "拟态物质",
-  "effectDesc": "<@ba.vdown>装备时销毁</>，若已拥有至少2名该初始干员，则再获得1名该初始干员；否则随机获得1名同阶干员",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "<@ba.vdown>装备时销毁</>，若已拥有至少2名该初始干员，则再获得1名该初始干员；否则随机获得1名同阶干员",
+  "effectId": "eff_acgarm069",
+  "effectName": "拟态物质",
+  "effectType": "EQUIP",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "【替身娃娃】每回合首次出售初始干员时，改为与调度中心中随机一名干员交换",
@@ -7,6 +8,5 @@
   "effectName": "替身娃娃",
   "effectType": "BAND_SKILL",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

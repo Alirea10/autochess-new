@@ -1,12 +1,12 @@
 {
-  "effectId": "eff_acgarm113",
-  "effectType": "EQUIP",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "精打细算玩偶",
-  "effectDesc": "<@ba.vdown>装备时销毁</>，之后每回合开始时额外获得<@ba.vup>2</>资金",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "<@ba.vdown>装备时销毁</>，之后每回合开始时额外获得<@ba.vup>2</>资金",
+  "effectId": "eff_acgarm113",
+  "effectName": "精打细算玩偶",
+  "effectType": "EQUIP",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

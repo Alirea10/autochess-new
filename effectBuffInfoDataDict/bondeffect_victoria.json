@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -19,7 +18,7 @@
       },
       {
         "key": "power_bond_char_cnt",
-        "value": 6.0,
+        "value": 6,
         "valueStr": null
       },
       {
@@ -32,19 +31,19 @@
         "value": 0.4000000059604645,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   },
   {
-    "key": "bond_layer_added_reward_equip",
     "blackboard": [
       {
         "key": "layer",
-        "value": 25.0,
+        "value": 25,
         "valueStr": null
       },
       {
         "key": "count",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
@@ -52,6 +51,7 @@
         "value": 0,
         "valueStr": "pool_equip_vict"
       }
-    ]
+    ],
+    "key": "bond_layer_added_reward_equip"
   }
 ]

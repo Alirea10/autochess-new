@@ -20,10 +20,10 @@
   "charLevel": 0,
   "description": "<进入休整期时>获得<@ba.vup>1</>件随机装备",
   "effectType": "SERVER_POOL_EQUIP",
+  "eventEffect": null,
   "eventType": "SERVER_PREP_START",
   "eventTypeDesc": "整备能力",
   "eventTypeIcon": "icon_gold",
   "eventTypeSmallIcon": "s_icon_gold",
-  "garrisonDesc": "<进入休整期时>获得<@ba.vup>1</>件随机装备",
-  "eventEffect": null
+  "garrisonDesc": "<进入休整期时>获得<@ba.vup>1</>件随机装备"
 }

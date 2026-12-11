@@ -1,12 +1,12 @@
 {
-  "effectId": "eff_acarm127",
-  "effectType": "EQUIP",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "雪祀之衣",
-  "effectDesc": "生命上限<@ba.vup>+15%</>，使携带者更不容易受到攻击且阻挡数<@ba.vdown>-1</>",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "生命上限<@ba.vup>+15%</>，使携带者更不容易受到攻击且阻挡数<@ba.vdown>-1</>",
+  "effectId": "eff_acarm127",
+  "effectName": "雪祀之衣",
+  "effectType": "EQUIP",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

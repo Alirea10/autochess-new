@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": "icon_team_buff",
   "effectDesc": "所有干员造成的伤害提升<@ba.vup>50%</>",
@@ -7,6 +8,5 @@
   "effectName": "呵斥",
   "effectType": "BOND",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<获得时>获得等同于当前调度中心等级两倍的【炎】层数",
-  "eventType": "SERVER_GAIN",
-  "eventTypeDesc": "单次叠加",
-  "eventTypeIcon": "icon_bond",
-  "eventTypeSmallIcon": "s_icon_bond",
-  "eventEffect": null,
-  "effectType": "SERVER_ADD_BOND_METHOD",
-  "charLevel": 0,
   "battleRuneKey": null,
   "blackboard": [
     {
@@ -21,9 +13,17 @@
     },
     {
       "key": "multi",
-      "value": 2.0,
+      "value": 2,
       "valueStr": null
     }
   ],
-  "description": "<获得时>获得等同于当前调度中心等级两倍的【炎】层数"
+  "charLevel": 0,
+  "description": "<获得时>获得等同于当前调度中心等级两倍的【炎】层数",
+  "effectType": "SERVER_ADD_BOND_METHOD",
+  "eventEffect": null,
+  "eventType": "SERVER_GAIN",
+  "eventTypeDesc": "单次叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "garrisonDesc": "<获得时>获得等同于当前调度中心等级两倍的【炎】层数"
 }

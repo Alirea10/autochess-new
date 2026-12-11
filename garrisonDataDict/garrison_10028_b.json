@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<休整期结束时>使自身及身前一格干员已激活的盟约叠加等同于其售出价格2倍的层数",
-  "eventType": "SERVER_PREP_FIN",
-  "eventTypeDesc": "持续叠加",
-  "eventTypeIcon": "icon_bond",
-  "eventTypeSmallIcon": "s_icon_bond",
-  "eventEffect": null,
-  "effectType": "SERVER_ADD_BOND_POSITION_COUNT_SELL_PRICE",
-  "charLevel": 0,
   "battleRuneKey": null,
   "blackboard": [
     {
@@ -16,12 +8,12 @@
     },
     {
       "key": "count",
-      "value": 1.0,
+      "value": 1,
       "valueStr": null
     },
     {
       "key": "multi",
-      "value": 2.0,
+      "value": 2,
       "valueStr": null
     },
     {
@@ -30,5 +22,13 @@
       "valueStr": "character_target_inboard"
     }
   ],
-  "description": "<休整期结束时>使自身及身前一格干员已激活的盟约叠加等同于其售出价格2倍的层数"
+  "charLevel": 0,
+  "description": "<休整期结束时>使自身及身前一格干员已激活的盟约叠加等同于其售出价格2倍的层数",
+  "effectType": "SERVER_ADD_BOND_POSITION_COUNT_SELL_PRICE",
+  "eventEffect": null,
+  "eventType": "SERVER_PREP_FIN",
+  "eventTypeDesc": "持续叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "garrisonDesc": "<休整期结束时>使自身及身前一格干员已激活的盟约叠加等同于其售出价格2倍的层数"
 }

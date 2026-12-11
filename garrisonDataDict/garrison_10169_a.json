@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": null,
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "作战能力",
-  "eventTypeIcon": "icon_battle",
-  "eventTypeSmallIcon": "s_icon_battle",
-  "eventEffect": "map_v079_buff03",
-  "effectType": "GAIN_BUFF",
-  "charLevel": 0,
   "battleRuneKey": "env_gbuff_new_with_verify",
   "blackboard": [
     {
@@ -16,7 +8,7 @@
     },
     {
       "key": "sp",
-      "value": 3.0,
+      "value": 3,
       "valueStr": null
     },
     {
@@ -40,5 +32,13 @@
       "valueStr": "garrison_10169_a"
     }
   ],
-  "description": null
+  "charLevel": 0,
+  "description": null,
+  "effectType": "GAIN_BUFF",
+  "eventEffect": "map_v079_buff03",
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "作战能力",
+  "eventTypeIcon": "icon_battle",
+  "eventTypeSmallIcon": "s_icon_battle",
+  "garrisonDesc": null
 }

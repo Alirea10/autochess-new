@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "阻挡敌人时，受到来自非自身阻挡单位的伤害降低<@ba.vup>40%</>",
@@ -7,6 +8,5 @@
   "effectName": "防暴盾",
   "effectType": "EQUIP",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

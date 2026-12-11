@@ -23,17 +23,17 @@
     },
     {
       "key": "bond_add_count",
-      "value": 12,
+      "value": 6,
       "valueStr": null
     }
   ],
   "charLevel": 0,
-  "description": "<战斗中>开启技能时，使已激活的【乌萨斯】【精准】层数<@ba.vup>+10</>",
+  "description": "<战斗中>开启技能时，使已激活的【乌萨斯】【精准】层数<@ba.vup>+6</>",
   "effectType": "ADD_BOND",
+  "eventEffect": null,
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "持续叠加",
   "eventTypeIcon": "icon_bond",
   "eventTypeSmallIcon": "s_icon_bond",
-  "garrisonDesc": "<战斗中>开启技能时，使已激活的【乌萨斯】【精准】层数<@ba.vup>+10</>",
-  "eventEffect": null
+  "garrisonDesc": "<战斗中>开启技能时，使已激活的【乌萨斯】【精准】层数<@ba.vup>+6</>"
 }

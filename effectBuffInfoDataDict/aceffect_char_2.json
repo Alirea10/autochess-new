@@ -1,6 +1,5 @@
 [
   {
-    "key": "char_attribute_mul",
     "blackboard": [
       {
         "key": "atk",
@@ -12,10 +11,10 @@
         "value": 1.0499999523162842,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "char_attribute_mul"
   },
   {
-    "key": "acbattle_shop_char_cultivate_effect",
     "blackboard": [
       {
         "key": "atk",
@@ -27,6 +26,7 @@
         "value": 1.0499999523162842,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "acbattle_shop_char_cultivate_effect"
   }
 ]

@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -34,19 +33,20 @@
       },
       {
         "key": "damage_value",
-        "value": 5000.0,
+        "value": 5000,
         "valueStr": null
       },
       {
         "key": "power_bond_char_cnt",
-        "value": 6.0,
+        "value": 6,
         "valueStr": null
       },
       {
         "key": "max_free_respawn_cnt",
-        "value": 3.0,
+        "value": 3,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   }
 ]

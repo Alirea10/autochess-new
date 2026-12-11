@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "【文火慢炖】第<@autochess.dgreen>8</>回合开始时，若仅激活了<@ba.vup>1</>个盟约，使其增加<@ba.vup>36</>层；否则使所有已激活盟约增加<@ba.vup>12</>层",
@@ -7,6 +8,5 @@
   "effectName": "文火慢炖",
   "effectType": "BAND_SKILL",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

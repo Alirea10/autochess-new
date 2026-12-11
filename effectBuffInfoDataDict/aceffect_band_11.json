@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new_with_verify",
     "blackboard": [
       {
         "key": "key",
@@ -14,9 +13,10 @@
       },
       {
         "key": "max_stack_cnt",
-        "value": 10.0,
+        "value": 10,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new_with_verify"
   }
 ]

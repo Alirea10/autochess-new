@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<战斗中>【阿戈尔】盟约每叠加20层，自身及周围四格干员每次造成伤害时使目标移动速度<@ba.vdown>-1%</>，持续3秒",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "作战能力",
-  "eventTypeIcon": "icon_battle",
-  "eventTypeSmallIcon": "s_icon_battle",
-  "eventEffect": "map_v079_buff03",
-  "effectType": "GAIN_BUFF",
-  "charLevel": 0,
   "battleRuneKey": "char_dynamic_ability_new",
   "blackboard": [
     {
@@ -26,7 +18,7 @@
     },
     {
       "key": "denominator",
-      "value": 20.0,
+      "value": 20,
       "valueStr": null
     },
     {
@@ -36,12 +28,12 @@
     },
     {
       "key": "slow_duration",
-      "value": 3.0,
+      "value": 3,
       "valueStr": null
     },
     {
       "key": "at_root",
-      "value": 1.0,
+      "value": 1,
       "valueStr": null
     },
     {
@@ -50,5 +42,13 @@
       "valueStr": "garrison_10059_a"
     }
   ],
-  "description": "<战斗中>【阿戈尔】盟约每叠加20层，自身及周围四格干员每次造成伤害时使目标移动速度<@ba.vdown>-1%</>，持续3秒"
+  "charLevel": 0,
+  "description": "<战斗中>【阿戈尔】盟约每叠加20层，自身及周围四格干员每次造成伤害时使目标移动速度<@ba.vdown>-1%</>，持续3秒",
+  "effectType": "GAIN_BUFF",
+  "eventEffect": "map_v079_buff03",
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "作战能力",
+  "eventTypeIcon": "icon_battle",
+  "eventTypeSmallIcon": "s_icon_battle",
+  "garrisonDesc": "<战斗中>【阿戈尔】盟约每叠加20层，自身及周围四格干员每次造成伤害时使目标移动速度<@ba.vdown>-1%</>，持续3秒"
 }

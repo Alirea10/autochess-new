@@ -1,12 +1,12 @@
 {
-  "effectId": "eff_acarm117",
-  "effectType": "EQUIP",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "天马之枪",
-  "effectDesc": "攻击力<@ba.vup>+50%</>，<@ba.rem>若与“天马之盔”同时持有则组合为“天马之耀”</>",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "攻击力<@ba.vup>+50%</>，<@ba.rem>若与“天马之盔”同时持有则组合为“天马之耀”</>",
+  "effectId": "eff_acarm117",
+  "effectName": "天马之枪",
+  "effectType": "EQUIP",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

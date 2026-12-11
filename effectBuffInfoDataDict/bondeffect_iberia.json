@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -9,7 +8,7 @@
       },
       {
         "key": "dot_duration",
-        "value": 10.0,
+        "value": 10,
         "valueStr": null
       },
       {
@@ -24,7 +23,7 @@
       },
       {
         "key": "power_bond_char_cnt",
-        "value": 6.0,
+        "value": 6,
         "valueStr": null
       },
       {
@@ -39,7 +38,7 @@
       },
       {
         "key": "act3autochess_bond_eff_iberia[enemy][speed].speed_duration",
-        "value": 10.0,
+        "value": 10,
         "valueStr": null
       },
       {
@@ -49,7 +48,7 @@
       },
       {
         "key": "act3autochess_bond_eff_iberia[enemy][speed].max_stack_cnt",
-        "value": 20.0,
+        "value": 20,
         "valueStr": null
       },
       {
@@ -59,9 +58,10 @@
       },
       {
         "key": "atk_scale",
-        "value": 3.0,
+        "value": 3,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   }
 ]

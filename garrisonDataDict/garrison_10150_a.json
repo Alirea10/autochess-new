@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "攻击范围内及整备区干员的再部署时间-3秒",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "作战能力",
-  "eventTypeIcon": "icon_battle",
-  "eventTypeSmallIcon": "s_icon_battle",
-  "eventEffect": "map_v079_buff03",
-  "effectType": "GAIN_BUFF",
-  "charLevel": 0,
   "battleRuneKey": "env_gbuff_new_with_verify",
   "blackboard": [
     {
@@ -16,17 +8,17 @@
     },
     {
       "key": "use_to_hand",
-      "value": 1.0,
+      "value": 1,
       "valueStr": null
     },
     {
       "key": "use_to_attackrange",
-      "value": 1.0,
+      "value": 1,
       "valueStr": null
     },
     {
       "key": "remaining_respawn_time",
-      "value": 3.0,
+      "value": 3,
       "valueStr": null
     },
     {
@@ -40,5 +32,13 @@
       "valueStr": "garrison_10150_a"
     }
   ],
-  "description": "攻击范围内及整备区干员的再部署时间-3秒"
+  "charLevel": 0,
+  "description": "攻击范围内及整备区干员的再部署时间-3秒",
+  "effectType": "GAIN_BUFF",
+  "eventEffect": "map_v079_buff03",
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "作战能力",
+  "eventTypeIcon": "icon_battle",
+  "eventTypeSmallIcon": "s_icon_battle",
+  "garrisonDesc": "攻击范围内及整备区干员的再部署时间-3秒"
 }

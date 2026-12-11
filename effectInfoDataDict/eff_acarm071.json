@@ -1,12 +1,12 @@
 {
-  "effectId": "eff_acarm071",
-  "effectType": "EQUIP",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "博士投影",
-  "effectDesc": "<@ba.vdown>装备后下个回合开始时销毁</>，并使该干员晋升为精锐干员",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "<@ba.vdown>装备后下个回合开始时销毁</>，并使该干员晋升为精锐干员",
+  "effectId": "eff_acarm071",
+  "effectName": "博士投影",
+  "effectType": "EQUIP",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

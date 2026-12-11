@@ -1,12 +1,12 @@
 {
-  "effectId": "enemyeffect_16_11",
-  "effectType": "ENEMY_GAIN",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "悬赏·损伤I",
-  "effectDesc": "为自身<@ba.vup>下场战斗</>添加1只心虚设计师，将其击倒者获得<@ba.vup>1</>资金",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "为自身<@ba.vup>下场战斗</>添加1只心虚设计师，将其击倒者获得<@ba.vup>1</>资金",
+  "effectId": "enemyeffect_16_11",
+  "effectName": "悬赏·损伤I",
+  "effectType": "ENEMY_GAIN",
   "enemyPrice": 1,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

@@ -20,10 +20,10 @@
   "charLevel": 0,
   "description": "【闪耀】所有干员造成的伤害提升<@ba.vup>25%</>，造成法术伤害附带相当于<@ba.vup>30%</>伤害的<$ba.dt.burning2>灼燃损伤</>",
   "effectType": "GAIN_BUFF",
+  "eventEffect": null,
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "作战能力",
   "eventTypeIcon": "icon_battle",
   "eventTypeSmallIcon": "s_icon_battle",
-  "garrisonDesc": "【闪耀】所有干员造成的伤害提升<@ba.vup>25%</>，造成法术伤害附带相当于<@ba.vup>30%</>伤害的<$ba.dt.burning2>灼燃损伤</>",
-  "eventEffect": null
+  "garrisonDesc": "【闪耀】所有干员造成的伤害提升<@ba.vup>25%</>，造成法术伤害附带相当于<@ba.vup>30%</>伤害的<$ba.dt.burning2>灼燃损伤</>"
 }

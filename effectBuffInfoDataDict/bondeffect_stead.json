@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -24,7 +23,7 @@
       },
       {
         "key": "power_bond_char_cnt",
-        "value": 3.0,
+        "value": 3,
         "valueStr": null
       },
       {
@@ -34,7 +33,7 @@
       },
       {
         "key": "weak[limit]",
-        "value": 5.0,
+        "value": 5,
         "valueStr": null
       },
       {
@@ -44,14 +43,15 @@
       },
       {
         "key": "base_damage_value",
-        "value": 850.0,
+        "value": 850,
         "valueStr": null
       },
       {
         "key": "damage_value_per_stack",
-        "value": 10.0,
+        "value": 10,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   }
 ]

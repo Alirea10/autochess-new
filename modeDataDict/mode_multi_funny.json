@@ -21,13 +21,7 @@
   "modeColor": "f6a329",
   "specialPhaseTime": 16,
   "activeBondIdList": [
-    "yanShip",
-    "sargonShip",
-    "victoriaShip",
-    "kjeragShip",
-    "siracusaShip",
     "ursusShip",
-    "iberiaShip",
     "leithanienShip",
     "preciShip",
     "swiftShip",
@@ -48,8 +42,6 @@
     "testBond"
   ],
   "inactiveBondIdList": [
-    "egirShip",
-    "kazimierzShip",
     "skillfulShip",
     "miraShip",
     "investShip",

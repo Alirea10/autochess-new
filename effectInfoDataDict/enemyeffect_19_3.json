@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "为自身接下来<@ba.vup>两场作战</>添加1只深池侦察犬pro，将其击倒者获得<@ba.vup>1</>资金",
@@ -7,6 +8,5 @@
   "effectName": "悬赏·折射I",
   "effectType": "ENEMY_GAIN",
   "enemyPrice": 1,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

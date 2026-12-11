@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<战斗中>部署时使已激活的【突袭】层数<@ba.vup>+8</>（每回合至多叠加32层）",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "持续叠加",
-  "eventTypeIcon": "icon_bond",
-  "eventTypeSmallIcon": "s_icon_bond",
-  "eventEffect": null,
-  "effectType": "ADD_BOND",
-  "charLevel": 0,
   "battleRuneKey": "env_gbuff_new_with_verify",
   "blackboard": [
     {
@@ -41,12 +33,12 @@
     },
     {
       "key": "bond_add_count",
-      "value": 8.0,
+      "value": 8,
       "valueStr": null
     },
     {
       "key": "max_add_count_per_battle",
-      "value": 32.0,
+      "value": 32,
       "valueStr": null
     },
     {
@@ -55,5 +47,13 @@
       "valueStr": "garrison_10132_b"
     }
   ],
-  "description": "<战斗中>部署时使已激活的【突袭】层数<@ba.vup>+8</>（每回合至多叠加32层）"
+  "charLevel": 0,
+  "description": "<战斗中>部署时使已激活的【突袭】层数<@ba.vup>+8</>（每回合至多叠加32层）",
+  "effectType": "ADD_BOND",
+  "eventEffect": null,
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "持续叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "garrisonDesc": "<战斗中>部署时使已激活的【突袭】层数<@ba.vup>+8</>（每回合至多叠加32层）"
 }

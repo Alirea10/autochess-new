@@ -1,12 +1,12 @@
 {
-  "effectId": "eff_band24",
-  "effectType": "BAND_SKILL",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "电气化！",
-  "effectDesc": "【电气化！】\\n<@autochess.dgreen>拖拽使用</>：选择调度中心的一件装备使其<@ba.vdown>立刻销毁</>，并在下次战斗开始时使场上所有还有空栏位的干员暂时获得该装备直到战斗结束（无法对<@ba.vdown><装备时销毁></>的装备使用）",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "【电气化！】\\n<@autochess.dgreen>拖拽使用</>：选择调度中心的一件装备使其<@ba.vdown>立刻销毁</>，并在下次战斗开始时使场上所有还有空栏位的干员暂时获得该装备直到战斗结束（无法对<@ba.vdown><装备时销毁></>的装备使用）",
+  "effectId": "eff_band24",
+  "effectName": "电气化！",
+  "effectType": "BAND_SKILL",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

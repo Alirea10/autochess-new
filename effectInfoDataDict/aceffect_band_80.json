@@ -1,12 +1,12 @@
 {
-  "effectId": "aceffect_band_80",
-  "effectType": "BAND_SKILL",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "私募基金",
-  "effectDesc": "【私募基金】\\n<@autochess.dgreen>点击使用</>：随机获得<@ba.vup>1-6</>资金<@ba.acrem>（冷却回合数等同于获得资金）</>",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "【私募基金】\\n<@autochess.dgreen>点击使用</>：随机获得<@ba.vup>1-6</>资金<@ba.acrem>（冷却回合数等同于获得资金）</>",
+  "effectId": "aceffect_band_80",
+  "effectName": "私募基金",
+  "effectType": "BAND_SKILL",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

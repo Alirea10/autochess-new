@@ -1,17 +1,17 @@
 [
   {
-    "key": "promote_char_extra_award",
     "blackboard": [
       {
         "key": "n",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
         "key": "count",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "promote_char_extra_award"
   }
 ]

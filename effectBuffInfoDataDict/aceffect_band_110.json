@@ -1,6 +1,5 @@
 [
   {
-    "key": "skill_mark_pos_grow_use_cnt",
     "blackboard": [
       {
         "key": "use_count",
@@ -17,6 +16,7 @@
         "value": 0,
         "valueStr": "eff_band19"
       }
-    ]
+    ],
+    "key": "skill_mark_pos_grow_use_cnt"
   }
 ]

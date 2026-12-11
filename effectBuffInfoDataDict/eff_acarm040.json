@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new_with_verify",
     "blackboard": [
       {
         "key": "key",
@@ -9,7 +8,7 @@
       },
       {
         "key": "prob",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
@@ -19,9 +18,10 @@
       },
       {
         "key": "atk_buff_cnt",
-        "value": 10.0,
+        "value": 10,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new_with_verify"
   }
 ]

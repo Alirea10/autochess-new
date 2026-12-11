@@ -1,6 +1,5 @@
 [
   {
-    "key": "bond_refresh_shop_next_free",
     "blackboard": [
       {
         "key": "probk",
@@ -17,16 +16,17 @@
         "value": 0.18000000715255737,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "bond_refresh_shop_next_free"
   },
   {
-    "key": "bond_layer_shop_same_tier",
     "blackboard": [
       {
         "key": "layer",
-        "value": 100.0,
+        "value": 100,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "bond_layer_shop_same_tier"
   }
 ]

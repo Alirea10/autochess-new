@@ -1,12 +1,12 @@
 {
-  "effectId": "eff_acgarm138",
-  "effectType": "EQUIP",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "乌萨斯呼吸器",
-  "effectDesc": "阻挡数<@ba.vup>+1</>，攻击力<@ba.vup>+30%</>，每次再部署时上述加成效果叠加（最多叠加<@ba.vup>3</>次）",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "阻挡数<@ba.vup>+1</>，攻击力<@ba.vup>+30%</>，每次再部署时上述加成效果叠加（最多叠加<@ba.vup>3</>次）",
+  "effectId": "eff_acgarm138",
+  "effectName": "乌萨斯呼吸器",
+  "effectType": "EQUIP",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "【通关奖励】每使用<@ba.vup>20</>资金，获得一名不高于当前调度中心等级的随机干员",
@@ -7,6 +8,5 @@
   "effectName": "通关奖励",
   "effectType": "BAND_SKILL",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

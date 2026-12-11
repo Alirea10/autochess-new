@@ -1,12 +1,12 @@
 {
-  "effectId": "eff_acgarm158",
-  "effectType": "EQUIP",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "瓶装烈性反应",
-  "effectDesc": "携带者对处于元素爆发状态的敌人造成的伤害额外增加<@ba.vup>50%</>",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "携带者对处于元素爆发状态的敌人造成的伤害额外增加<@ba.vup>50%</>",
+  "effectId": "eff_acgarm158",
+  "effectName": "瓶装烈性反应",
+  "effectType": "EQUIP",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

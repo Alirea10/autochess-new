@@ -45,10 +45,10 @@
   "charLevel": 0,
   "description": "【117】击倒敌人时，使已激活的【叙拉古】层数<@ba.vup>+2",
   "effectType": "ADD_BOND",
+  "eventEffect": null,
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "持续叠加",
   "eventTypeIcon": "icon_bond",
   "eventTypeSmallIcon": "s_icon_bond",
-  "garrisonDesc": "【117】击倒敌人时，使已激活的【叙拉古】层数<@ba.vup>+2",
-  "eventEffect": null
+  "garrisonDesc": "【117】击倒敌人时，使已激活的【叙拉古】层数<@ba.vup>+2"
 }

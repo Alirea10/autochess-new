@@ -1,12 +1,12 @@
 {
-  "effectId": "aceffect_band_54",
-  "effectType": "BAND_SKILL",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "最佳品味",
-  "effectDesc": "【最佳品味-1级】\\n<@autochess.dgreen>点击使用</>：随机获取当前调度中心内的1名干员\\n<@autochess.dgreen>消耗资金达到120时升级为获取2名{@unlock}</>",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "【最佳品味-1级】\\n<@autochess.dgreen>点击使用</>：随机获取当前调度中心内的1名干员\\n<@autochess.dgreen>消耗资金达到120时升级为获取2名{@unlock}</>",
+  "effectId": "aceffect_band_54",
+  "effectName": "最佳品味",
+  "effectType": "BAND_SKILL",
   "enemyPrice": 0,
-  "showTag": "value_target",
-  "displayInHUD": false
+  "showTag": "value_target"
 }

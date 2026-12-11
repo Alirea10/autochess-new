@@ -1,15 +1,14 @@
 [
   {
-    "key": "preparation_start_gain_chess_from_round",
     "blackboard": [
       {
         "key": "round",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
         "key": "count",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
@@ -22,6 +21,7 @@
         "value": 0,
         "valueStr": "chess_char_5_22_v079_a"
       }
-    ]
+    ],
+    "key": "preparation_start_gain_chess_from_round"
   }
 ]

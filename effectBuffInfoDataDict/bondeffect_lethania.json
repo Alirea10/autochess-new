@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -19,22 +18,22 @@
       },
       {
         "key": "power_bond_char_cnt",
-        "value": 6.0,
+        "value": 6,
         "valueStr": null
       },
       {
         "key": "summon_cnt_max_1",
-        "value": 10.0,
+        "value": 10,
         "valueStr": null
       },
       {
         "key": "summon_cnt_max_2",
-        "value": 20.0,
+        "value": 20,
         "valueStr": null
       },
       {
         "key": "summon_prob_base",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
@@ -44,7 +43,7 @@
       },
       {
         "key": "summon_prob_max",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
@@ -59,13 +58,13 @@
       },
       {
         "key": "big_prob_max",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   },
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -84,22 +83,22 @@
       },
       {
         "key": "act3autochess_bond_eff_lethania[enemy].power_bond_char_cnt",
-        "value": 6.0,
+        "value": 6,
         "valueStr": null
       },
       {
         "key": "act3autochess_bond_eff_lethania[enemy].summon_cnt_max_1",
-        "value": 10.0,
+        "value": 10,
         "valueStr": null
       },
       {
         "key": "act3autochess_bond_eff_lethania[enemy].summon_cnt_max_2",
-        "value": 20.0,
+        "value": 20,
         "valueStr": null
       },
       {
         "key": "act3autochess_bond_eff_lethania[enemy].summon_prob_base",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
@@ -109,7 +108,7 @@
       },
       {
         "key": "act3autochess_bond_eff_lethania[enemy].summon_prob_max",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
@@ -124,9 +123,10 @@
       },
       {
         "key": "act3autochess_bond_eff_lethania[enemy].big_prob_max",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   }
 ]

@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "为自身<@ba.vup>下场战斗</>添加1只暴鸰，若各自行动阶段就达成完美作战，获得<@ba.vup>2</>资金",
@@ -7,6 +8,5 @@
   "effectName": "战术特训·飞行II",
   "effectType": "ENEMY_GAIN",
   "enemyPrice": 2,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

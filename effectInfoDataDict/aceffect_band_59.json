@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "【团伙行动】主动刷新<@ba.vup>6</>次调度中心后获得一名不高于当前调度中心等级的<叙拉古>干员（每回合至多获得<@ba.vup>2</>名）\\n<@ba.vdown>在<叙拉古>部分干员缺席时体验可能不完整</>",
@@ -7,6 +8,5 @@
   "effectName": "团伙行动",
   "effectType": "BAND_SKILL",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

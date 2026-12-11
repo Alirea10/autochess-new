@@ -1,17 +1,9 @@
 {
-  "garrisonDesc": "<休整期结束时>本回合每消耗3资金<@ba.vup>(已消耗{showtag_value_1}资金)</>，使已激活的【奥术】层数<@ba.vup>+4</>（每回合至多叠加36层）",
-  "eventType": "SERVER_PREP_FIN",
-  "eventTypeDesc": "持续叠加",
-  "eventTypeIcon": "icon_bond",
-  "eventTypeSmallIcon": "s_icon_bond",
-  "eventEffect": null,
-  "effectType": "SERVER_ADD_BOND_ROUND_COIN_COST",
-  "charLevel": 0,
   "battleRuneKey": null,
   "blackboard": [
     {
       "key": "layer",
-      "value": 4.0,
+      "value": 4,
       "valueStr": null
     },
     {
@@ -21,12 +13,12 @@
     },
     {
       "key": "count",
-      "value": 3.0,
+      "value": 3,
       "valueStr": null
     },
     {
       "key": "max",
-      "value": 36.0,
+      "value": 36,
       "valueStr": null
     },
     {
@@ -35,5 +27,13 @@
       "valueStr": "character_target_inboard"
     }
   ],
-  "description": "<休整期结束时>本回合每消耗3资金<@ba.vup>(已消耗{showtag_value_1}资金)</>，使已激活的【奥术】层数<@ba.vup>+4</>（每回合至多叠加36层）"
+  "charLevel": 0,
+  "description": "<休整期结束时>本回合每消耗3资金<@ba.vup>(已消耗{showtag_value_1}资金)</>，使已激活的【奥术】层数<@ba.vup>+4</>（每回合至多叠加36层）",
+  "effectType": "SERVER_ADD_BOND_ROUND_COIN_COST",
+  "eventEffect": null,
+  "eventType": "SERVER_PREP_FIN",
+  "eventTypeDesc": "持续叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "garrisonDesc": "<休整期结束时>本回合每消耗3资金<@ba.vup>(已消耗{showtag_value_1}资金)</>，使已激活的【奥术】层数<@ba.vup>+4</>（每回合至多叠加36层）"
 }

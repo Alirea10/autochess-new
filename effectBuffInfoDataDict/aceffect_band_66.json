@@ -1,6 +1,5 @@
 [
   {
-    "key": "buy_bond_char_cnt_gain_equip",
     "blackboard": [
       {
         "key": "bond",
@@ -9,24 +8,25 @@
       },
       {
         "key": "count",
-        "value": 3.0,
+        "value": 3,
         "valueStr": null
       },
       {
         "key": "count2",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "buy_bond_char_cnt_gain_equip"
   },
   {
-    "key": "auto_chess_effect_replace",
     "blackboard": [
       {
         "key": "bondeffect_victoria",
         "value": 0,
         "valueStr": "bondeffect_victoria_2"
       }
-    ]
+    ],
+    "key": "auto_chess_effect_replace"
   }
 ]

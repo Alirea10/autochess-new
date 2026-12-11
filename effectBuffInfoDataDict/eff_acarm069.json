@@ -1,6 +1,6 @@
 [
   {
-    "key": "use_equip_reward_same_tier",
-    "blackboard": []
+    "blackboard": [],
+    "key": "use_equip_reward_same_tier"
   }
 ]

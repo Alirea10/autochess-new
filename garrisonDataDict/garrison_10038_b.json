@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<战斗中>周围八格每有一名敌人触发元素损伤爆发使自身已激活的盟约层数<@ba.vup>+2</>（每回合至多叠加16层）",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "持续叠加",
-  "eventTypeIcon": "icon_bond",
-  "eventTypeSmallIcon": "s_icon_bond",
-  "eventEffect": null,
-  "effectType": "ADD_BOND",
-  "charLevel": 0,
   "battleRuneKey": "char_dynamic_ability_new",
   "blackboard": [
     {
@@ -16,7 +8,7 @@
     },
     {
       "key": "at_root",
-      "value": 1.0,
+      "value": 1,
       "valueStr": null
     },
     {
@@ -26,7 +18,7 @@
     },
     {
       "key": "garrison_prob_key",
-      "value": 1.0,
+      "value": 1,
       "valueStr": null
     },
     {
@@ -46,12 +38,12 @@
     },
     {
       "key": "bond_add_count",
-      "value": 2.0,
+      "value": 2,
       "valueStr": null
     },
     {
       "key": "max_add_count_per_battle",
-      "value": 16.0,
+      "value": 16,
       "valueStr": null
     },
     {
@@ -65,5 +57,13 @@
       "valueStr": "x-4"
     }
   ],
-  "description": "<战斗中>周围八格每有一名敌人触发元素损伤爆发使自身已激活的盟约层数<@ba.vup>+2</>（每回合至多叠加16层）"
+  "charLevel": 0,
+  "description": "<战斗中>周围八格每有一名敌人触发元素损伤爆发使自身已激活的盟约层数<@ba.vup>+2</>（每回合至多叠加16层）",
+  "effectType": "ADD_BOND",
+  "eventEffect": null,
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "持续叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "garrisonDesc": "<战斗中>周围八格每有一名敌人触发元素损伤爆发使自身已激活的盟约层数<@ba.vup>+2</>（每回合至多叠加16层）"
 }

@@ -1,9 +1,9 @@
 {
   "chessId": "chess_rhodes_3_28_a",
-  "desc": "<进入休整期时><休整期结束时>使【罗德岛】层数<@ba.vup>+8</>",
+  "desc": "<进入休整期时><休整期结束时>使【罗德岛】层数<@ba.vup>+2</>",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_183_a",
+    "garrison_10222_a",
     "garrison_184_a"
   ],
   "isGolden": false,

@@ -1,6 +1,5 @@
 [
   {
-    "key": "skill_remove_gain_bond_char",
     "blackboard": [
       {
         "key": "bond",
@@ -12,16 +11,17 @@
         "value": 0,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "skill_remove_gain_bond_char"
   },
   {
-    "key": "auto_chess_effect_replace",
     "blackboard": [
       {
         "key": "bondeffect_yan_2",
         "value": 0,
         "valueStr": "bondeffect_yan"
       }
-    ]
+    ],
+    "key": "auto_chess_effect_replace"
   }
 ]

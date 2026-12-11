@@ -1,12 +1,12 @@
 {
-  "effectId": "aceffect_band_30",
-  "effectType": "BAND_SKILL",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "人才盲盒",
-  "effectDesc": "【人才盲盒】\\n<@autochess.dgreen>被动效果</>：从第4回合开始每2回合获得1名【维多利亚】干员（等阶不高于当前调度中心）",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "【人才盲盒】\\n<@autochess.dgreen>被动效果</>：从第4回合开始每2回合获得1名【维多利亚】干员（等阶不高于当前调度中心）",
+  "effectId": "aceffect_band_30",
+  "effectName": "人才盲盒",
+  "effectType": "BAND_SKILL",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

@@ -1,6 +1,5 @@
 [
   {
-    "key": "round_start_all_player_change_enemy_2",
     "blackboard": [
       {
         "key": "min",
@@ -9,7 +8,7 @@
       },
       {
         "key": "max",
-        "value": 2.0,
+        "value": 2,
         "valueStr": null
       },
       {
@@ -19,12 +18,12 @@
       },
       {
         "key": "round",
-        "value": 5.0,
+        "value": 5,
         "valueStr": null
       },
       {
         "key": "count",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
@@ -37,6 +36,7 @@
         "value": 0.9900000095367432,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "round_start_all_player_change_enemy_2"
   }
 ]

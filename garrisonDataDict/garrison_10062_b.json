@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<战斗中>自身被击倒或与替身发生替换时使周围八格的【阿戈尔】干员回复<@ba.vup>10</>点技力",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "作战能力",
-  "eventTypeIcon": "icon_battle",
-  "eventTypeSmallIcon": "s_icon_battle",
-  "eventEffect": "map_v079_buff03",
-  "effectType": "GAIN_BUFF",
-  "charLevel": 0,
   "battleRuneKey": "env_gbuff_new_with_verify",
   "blackboard": [
     {
@@ -40,5 +32,13 @@
       "valueStr": "act3autochess_gar_effect_addsp_inrange"
     }
   ],
-  "description": "<战斗中>自身被击倒或与替身发生替换时使周围八格的【阿戈尔】干员回复<@ba.vup>10</>点技力"
+  "charLevel": 0,
+  "description": "<战斗中>自身被击倒或与替身发生替换时使周围八格的【阿戈尔】干员回复<@ba.vup>10</>点技力",
+  "effectType": "GAIN_BUFF",
+  "eventEffect": "map_v079_buff03",
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "作战能力",
+  "eventTypeIcon": "icon_battle",
+  "eventTypeSmallIcon": "s_icon_battle",
+  "garrisonDesc": "<战斗中>自身被击倒或与替身发生替换时使周围八格的【阿戈尔】干员回复<@ba.vup>10</>点技力"
 }

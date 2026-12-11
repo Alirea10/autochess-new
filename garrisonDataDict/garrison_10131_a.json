@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<战斗中>攻击力和生命上限+<@ba.vup>25%</>，造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "作战能力",
-  "eventTypeIcon": "icon_battle",
-  "eventTypeSmallIcon": "s_icon_battle",
-  "eventEffect": "map_v079_buff03",
-  "effectType": "GAIN_BUFF",
-  "charLevel": 0,
   "battleRuneKey": "env_gbuff_new_with_verify",
   "blackboard": [
     {
@@ -20,5 +12,13 @@
       "valueStr": "garrison_10131_a"
     }
   ],
-  "description": "<战斗中>攻击力和生命上限+<@ba.vup>25%</>，造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）"
+  "charLevel": 0,
+  "description": "<战斗中>攻击力和生命上限+<@ba.vup>25%</>，造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）",
+  "effectType": "GAIN_BUFF",
+  "eventEffect": "map_v079_buff03",
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "作战能力",
+  "eventTypeIcon": "icon_battle",
+  "eventTypeSmallIcon": "s_icon_battle",
+  "garrisonDesc": "<战斗中>攻击力和生命上限+<@ba.vup>25%</>，造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）"
 }

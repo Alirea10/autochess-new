@@ -1,6 +1,5 @@
 [
   {
-    "key": "buy_bond_char_gain_coin",
     "blackboard": [
       {
         "key": "bond",
@@ -9,14 +8,15 @@
       },
       {
         "key": "count",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
         "key": "max_count",
-        "value": 3.0,
+        "value": 3,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "buy_bond_char_gain_coin"
   }
 ]

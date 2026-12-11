@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -24,17 +23,17 @@
       },
       {
         "key": "power_bond_char_cnt",
-        "value": 6.0,
+        "value": 6,
         "valueStr": null
       },
       {
         "key": "bond_eff_kjerag[storm].interval",
-        "value": 25.0,
+        "value": 25,
         "valueStr": null
       },
       {
         "key": "bond_eff_kjerag[storm].base_time",
-        "value": 20.0,
+        "value": 20,
         "valueStr": null
       },
       {
@@ -42,7 +41,8 @@
         "value": 0.10000000149011612,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   },
   {
     "key": "bond_layer_added_reward_equip",

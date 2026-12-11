@@ -1,9 +1,9 @@
 {
   "chessId": "chess_rainbow_1_21_b",
-  "desc": "攻击力和生命值+<@ba.vup>30%</>",
+  "desc": "<获得时>自身所属盟约层数<@ba.vup>+4</>（无需激活盟约）",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_02_a"
+    "garrison_10221_b"
   ],
   "isGolden": true,
   "showTag": null,

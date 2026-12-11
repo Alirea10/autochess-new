@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<获得时>【奥术】层数<@ba.vup>+10</>，【远见】层数<@ba.vup>+5</>\n<战斗中>【奥术】【远见】每叠加3层，本干员攻击速度<@ba.vup>+1</>",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "持续叠加",
-  "eventTypeIcon": "icon_bond",
-  "eventTypeSmallIcon": "s_icon_bond",
-  "eventEffect": null,
-  "effectType": "ADD_BOND",
-  "charLevel": 0,
   "battleRuneKey": "env_gbuff_new_with_verify",
   "blackboard": [
     {
@@ -16,7 +8,7 @@
     },
     {
       "key": "divide_num",
-      "value": 3.0,
+      "value": 3,
       "valueStr": null
     },
     {
@@ -26,7 +18,7 @@
     },
     {
       "key": "attack_speed",
-      "value": 1.0,
+      "value": 1,
       "valueStr": null
     },
     {
@@ -35,5 +27,13 @@
       "valueStr": "garrison_10092_a"
     }
   ],
-  "description": "<获得时>【奥术】层数<@ba.vup>+10</>，【远见】层数<@ba.vup>+5</>\n<战斗中>【奥术】【远见】每叠加3层，本干员攻击速度<@ba.vup>+1</>"
+  "charLevel": 0,
+  "description": "<获得时>【奥术】层数<@ba.vup>+10</>，【远见】层数<@ba.vup>+5</>\n<战斗中>【奥术】【远见】每叠加3层，本干员攻击速度<@ba.vup>+1</>",
+  "effectType": "ADD_BOND",
+  "eventEffect": null,
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "持续叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "garrisonDesc": "<获得时>【奥术】层数<@ba.vup>+10</>，【远见】层数<@ba.vup>+5</>\n<战斗中>【奥术】【远见】每叠加3层，本干员攻击速度<@ba.vup>+1</>"
 }

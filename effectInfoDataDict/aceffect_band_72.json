@@ -1,12 +1,12 @@
 {
-  "effectId": "aceffect_band_72",
-  "effectType": "BAND_SKILL",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "好多委托！",
-  "effectDesc": "【好多委托！】\\n<@autochess.dgreen>被动效果</>：每次进入休整期时，从2个随机指令中选择1个并替换当前指令",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "【好多委托！】\\n<@autochess.dgreen>被动效果</>：每次进入休整期时，从2个随机指令中选择1个并替换当前指令",
+  "effectId": "aceffect_band_72",
+  "effectName": "好多委托！",
+  "effectType": "BAND_SKILL",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

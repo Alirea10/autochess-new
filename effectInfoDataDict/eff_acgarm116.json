@@ -1,12 +1,12 @@
 {
-  "effectId": "eff_acgarm116",
-  "effectType": "EQUIP",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "见钱眼开玩偶",
-  "effectDesc": "<@ba.vdown>装备时销毁</>，下回合额外获得<@ba.vup>4</>资金",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "<@ba.vdown>装备时销毁</>，下回合额外获得<@ba.vup>4</>资金",
+  "effectId": "eff_acgarm116",
+  "effectName": "见钱眼开玩偶",
+  "effectType": "EQUIP",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

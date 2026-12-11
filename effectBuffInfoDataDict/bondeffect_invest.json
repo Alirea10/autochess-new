@@ -1,6 +1,5 @@
 [
   {
-    "key": "bond_layer_char_garrison_bonus",
     "blackboard": [
       {
         "key": "layer",
@@ -14,17 +13,17 @@
       },
       {
         "key": "count",
-        "value": 2.0,
+        "value": 2,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "bond_layer_char_garrison_bonus"
   },
   {
-    "key": "bond_layer_char_garrison_bonus",
     "blackboard": [
       {
         "key": "layer",
-        "value": 100.0,
+        "value": 100,
         "valueStr": null
       },
       {
@@ -34,9 +33,10 @@
       },
       {
         "key": "count",
-        "value": 3.0,
+        "value": 3,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "bond_layer_char_garrison_bonus"
   }
 ]

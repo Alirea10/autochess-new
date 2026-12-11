@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -29,7 +28,7 @@
       },
       {
         "key": "power_bond_char_cnt",
-        "value": 6.0,
+        "value": 6,
         "valueStr": null
       },
       {
@@ -54,12 +53,12 @@
       },
       {
         "key": "damage_one_minus_max",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
         "key": "bleed_duration",
-        "value": 10.0,
+        "value": 10,
         "valueStr": null
       },
       {
@@ -72,6 +71,7 @@
         "value": 50,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   }
 ]

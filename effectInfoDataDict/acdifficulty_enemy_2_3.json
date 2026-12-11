@@ -1,12 +1,12 @@
 {
-  "effectId": "acdifficulty_enemy_2_3",
-  "effectType": "ENEMY",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "补给线VI",
-  "effectDesc": "所有敌人最大生命值<@ba.vup>+20%</>",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": "icon_team_buff",
+  "effectDesc": "所有敌人最大生命值<@ba.vup>+20%</>",
+  "effectId": "acdifficulty_enemy_2_3",
+  "effectName": "补给线VI",
+  "effectType": "ENEMY",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

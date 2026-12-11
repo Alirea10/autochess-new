@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": "icon_boss_debuff",
   "effectDesc": "领袖敌人获得减益效果：防御力<@ba.vup>-200</>",
@@ -7,6 +8,5 @@
   "effectName": "裁决：脆弱",
   "effectType": "BUFF_GAIN",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

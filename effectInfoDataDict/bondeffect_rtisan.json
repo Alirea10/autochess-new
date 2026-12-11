@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "己方干员每携带<@autochess.dgreen>1</>件普通装备，攻击力<@ba.vup>+{0:0%}</><@autochess.gray>（受层数影响）</>；精锐装备提供<@ba.vup>双倍</>加成，多件装备的加成可叠加。",
@@ -7,6 +8,5 @@
   "effectName": "巧匠",
   "effectType": "BOND",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

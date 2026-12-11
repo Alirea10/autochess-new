@@ -1,20 +1,19 @@
 [
   {
-    "key": "skill_cost_round_grow_reset_on_use",
     "blackboard": [
       {
         "key": "delta",
-        "value": 2.0,
+        "value": 2,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "skill_cost_round_grow_reset_on_use"
   },
   {
-    "key": "skill_gain_bond_char",
     "blackboard": [
       {
         "key": "count",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
@@ -22,16 +21,17 @@
         "value": 0,
         "valueStr": "kazimierzShip"
       }
-    ]
+    ],
+    "key": "skill_gain_bond_char"
   },
   {
-    "key": "auto_chess_effect_replace",
     "blackboard": [
       {
         "key": "bondeffect_kazimierz_2",
         "value": 0,
         "valueStr": "bondeffect_kazimierz"
       }
-    ]
+    ],
+    "key": "auto_chess_effect_replace"
   }
 ]

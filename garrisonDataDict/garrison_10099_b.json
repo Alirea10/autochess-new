@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<战斗中>攻击范围内每有一名敌人陷入恐惧使已激活的【迅捷】层数<@ba.vup>+8</>（每回合至多叠加40层）",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "持续叠加",
-  "eventTypeIcon": "icon_bond",
-  "eventTypeSmallIcon": "s_icon_bond",
-  "eventEffect": null,
-  "effectType": "ADD_BOND",
-  "charLevel": 0,
   "battleRuneKey": "char_dynamic_ability_new",
   "blackboard": [
     {
@@ -31,12 +23,12 @@
     },
     {
       "key": "check_ab_flag",
-      "value": 33.0,
+      "value": 33,
       "valueStr": null
     },
     {
       "key": "prob",
-      "value": 1.0,
+      "value": 1,
       "valueStr": null
     },
     {
@@ -56,14 +48,22 @@
     },
     {
       "key": "bond_add_count",
-      "value": 8.0,
+      "value": 8,
       "valueStr": null
     },
     {
       "key": "max_add_count_per_battle",
-      "value": 40.0,
+      "value": 40,
       "valueStr": null
     }
   ],
-  "description": "<战斗中>攻击范围内每有一名敌人陷入恐惧使已激活的【迅捷】层数<@ba.vup>+8</>（每回合至多叠加40层）"
+  "charLevel": 0,
+  "description": "<战斗中>攻击范围内每有一名敌人陷入恐惧使已激活的【迅捷】层数<@ba.vup>+8</>（每回合至多叠加40层）",
+  "effectType": "ADD_BOND",
+  "eventEffect": null,
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "持续叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "garrisonDesc": "<战斗中>攻击范围内每有一名敌人陷入恐惧使已激活的【迅捷】层数<@ba.vup>+8</>（每回合至多叠加40层）"
 }

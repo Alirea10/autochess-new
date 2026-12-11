@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<战斗中>自身及身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限<@ba.vup>+75%</>",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "持续叠加",
-  "eventTypeIcon": "icon_bond",
-  "eventTypeSmallIcon": "s_icon_bond",
-  "eventEffect": null,
-  "effectType": "ADD_BOND",
-  "charLevel": 0,
   "battleRuneKey": "env_gbuff_new_with_verify",
   "blackboard": [
     {
@@ -40,5 +32,13 @@
       "valueStr": "character_target_inboard"
     }
   ],
-  "description": "<战斗中>自身及身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限<@ba.vup>+75%</>"
+  "charLevel": 0,
+  "description": "<战斗中>自身及身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限<@ba.vup>+75%</>",
+  "effectType": "ADD_BOND",
+  "eventEffect": null,
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "持续叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "garrisonDesc": "<战斗中>自身及身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限<@ba.vup>+75%</>"
 }

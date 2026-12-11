@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": "icon_team_buff",
   "effectDesc": "你获得<@ba.vup>1</>资金，若存在<@ba.vup>其他队友</>则他们也获得",
@@ -7,6 +8,5 @@
   "effectName": "财富",
   "effectType": "BUFF_GAIN",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

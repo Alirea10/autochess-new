@@ -1,6 +1,6 @@
 {
   "chessId": "chess_rhodes_5_28_v079_b",
-  "desc": "<战斗中>【萨尔贡】每叠加5层，本干员攻击力<@ba.vup>+2%</>",
+  "desc": "<战斗中>【罗德岛】每叠加5层，本干员攻击力<@ba.vup>+2%</>",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_10048_b"

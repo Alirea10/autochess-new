@@ -3,7 +3,7 @@
   "blackboard": [
     {
       "key": "count",
-      "value": 4,
+      "value": 2,
       "valueStr": null
     },
     {
@@ -13,12 +13,12 @@
     }
   ],
   "charLevel": 0,
-  "description": "<休整期结束时>使自身已激活的盟约层数<@ba.vup>+4</>",
+  "description": "<休整期结束时>使自身已激活的盟约层数<@ba.vup>+2</>",
   "effectType": "SERVER_ADD_BOND_CHESS_ALL",
+  "eventEffect": null,
   "eventType": "SERVER_PREP_FIN",
   "eventTypeDesc": "持续叠加",
   "eventTypeIcon": "icon_bond",
   "eventTypeSmallIcon": "s_icon_bond",
-  "garrisonDesc": "<休整期结束时>使自身已激活的盟约层数<@ba.vup>+4</>",
-  "eventEffect": null
+  "garrisonDesc": "<休整期结束时>使自身已激活的盟约层数<@ba.vup>+2</>"
 }

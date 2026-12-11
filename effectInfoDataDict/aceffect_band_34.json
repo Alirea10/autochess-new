@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "【利滚利】每回合剩余的资金可以继承，剩余至少<@ba.vup>5</>资金时，每回合额外获得<@ba.vup>1</>资金",
@@ -7,6 +8,5 @@
   "effectName": "利滚利",
   "effectType": "BAND_SKILL",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

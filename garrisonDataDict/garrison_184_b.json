@@ -8,17 +8,17 @@
     },
     {
       "key": "count",
-      "value": 12,
+      "value": 4,
       "valueStr": null
     }
   ],
   "charLevel": 0,
-  "description": "<休整期结束时>使【罗德岛】层数<@ba.vup>+12</>",
+  "description": "<休整期结束时>使【罗德岛】层数<@ba.vup>+4</>",
   "effectType": "SERVER_ADD_BOND",
+  "eventEffect": null,
   "eventType": "SERVER_PREP_FIN",
   "eventTypeDesc": "持续叠加",
   "eventTypeIcon": "icon_bond",
   "eventTypeSmallIcon": "s_icon_bond",
-  "garrisonDesc": "<休整期结束时>使【罗德岛】层数<@ba.vup>+12</>",
-  "eventEffect": null
+  "garrisonDesc": "<休整期结束时>使【罗德岛】层数<@ba.vup>+4</>"
 }

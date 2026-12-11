@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new_with_verify",
     "blackboard": [
       {
         "key": "key",
@@ -12,10 +11,10 @@
         "value": 0.30000001192092896,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new_with_verify"
   },
   {
-    "key": "env_gbuff_new_with_verify",
     "blackboard": [
       {
         "key": "key",
@@ -32,6 +31,7 @@
         "value": 0,
         "valueStr": "none"
       }
-    ]
+    ],
+    "key": "env_gbuff_new_with_verify"
   }
 ]

@@ -1,10 +1,9 @@
 [
   {
-    "key": "global_special_choice_all_activated",
-    "blackboard": []
+    "blackboard": [],
+    "key": "global_special_choice_all_activated"
   },
   {
-    "key": "env_gbuff_new_with_verify",
     "blackboard": [
       {
         "key": "key",
@@ -21,6 +20,7 @@
         "value": 0.30000001192092896,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new_with_verify"
   }
 ]

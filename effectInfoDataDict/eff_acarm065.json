@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "每攻击<@ba.vup>1</>个目标，回复自身<@ba.vup>2%</>最大生命值",
@@ -7,6 +8,5 @@
   "effectName": "休眠子裔",
   "effectType": "EQUIP",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

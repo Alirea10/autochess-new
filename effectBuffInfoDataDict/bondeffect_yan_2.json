@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -29,18 +28,18 @@
       },
       {
         "key": "ex_atk_scale_max",
-        "value": 10.0,
+        "value": 10,
         "valueStr": null
       },
       {
         "key": "power_bond_char_cnt",
-        "value": 6.0,
+        "value": 6,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   },
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -49,7 +48,7 @@
       },
       {
         "key": "power_bond_char_cnt",
-        "value": 6.0,
+        "value": 6,
         "valueStr": null
       },
       {
@@ -67,6 +66,7 @@
         "value": 30.0,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   }
 ]

@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "【墨色真颜】若你的场上存在同名干员，这些干员攻击力<@ba.vup>+30%</>\\n【幻画为真】第<@autochess.dgreen>1</>回合获得<@ba.vup>1</>个特殊法术<画卷>\\n<@ba.acrem><画卷>：使用后可以复制该法术范围内的1名干员（包括精锐状态和携带的装备）</>",
@@ -7,6 +8,5 @@
   "effectName": "墨色真颜",
   "effectType": "BAND_SKILL",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

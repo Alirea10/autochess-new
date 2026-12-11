@@ -1,22 +1,22 @@
 [
   {
-    "key": "coin_carry_over",
     "blackboard": [
       {
         "key": "capital",
-        "value": 5.0,
+        "value": 5,
         "valueStr": null
       },
       {
         "key": "interest",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       },
       {
         "key": "max",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "coin_carry_over"
   }
 ]

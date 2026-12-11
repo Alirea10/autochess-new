@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -17,6 +16,7 @@
         "value": 0,
         "valueStr": "enemy_9012_acloon|enemy_9024_acsgnt|enemy_9025_aclts|enemy_9026_acltm|enemy_9038_achest"
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   }
 ]

@@ -1,12 +1,12 @@
 [
   {
-    "key": "skill_take_shop_char",
     "blackboard": [
       {
         "key": "count",
-        "value": 1.0,
+        "value": 1,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "skill_take_shop_char"
   }
 ]

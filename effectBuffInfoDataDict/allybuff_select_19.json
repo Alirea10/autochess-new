@@ -1,16 +1,15 @@
 [
   {
-    "key": "global_special_choice_prep_finish_bench_at_most",
     "blackboard": [
       {
         "key": "count",
         "value": 0,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "global_special_choice_prep_finish_bench_at_most"
   },
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -22,6 +21,7 @@
         "value": 0.30000001192092896,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   }
 ]

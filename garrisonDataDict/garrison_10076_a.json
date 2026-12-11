@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<战斗中>每击倒一名敌人使已激活的【叙拉古】【精准】层数<@ba.vup>+2</>（每回合至多叠加8层）",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "持续叠加",
-  "eventTypeIcon": "icon_bond",
-  "eventTypeSmallIcon": "s_icon_bond",
-  "eventEffect": null,
-  "effectType": "ADD_BOND",
-  "charLevel": 0,
   "battleRuneKey": "env_gbuff_new_with_verify",
   "blackboard": [
     {
@@ -26,7 +18,7 @@
     },
     {
       "key": "check_cnt",
-      "value": 1.0,
+      "value": 1,
       "valueStr": null
     },
     {
@@ -46,12 +38,12 @@
     },
     {
       "key": "bond_add_count",
-      "value": 2.0,
+      "value": 2,
       "valueStr": null
     },
     {
       "key": "max_add_count_per_battle",
-      "value": 8.0,
+      "value": 8,
       "valueStr": null
     },
     {
@@ -60,5 +52,13 @@
       "valueStr": "garrison_10076_a"
     }
   ],
-  "description": "<战斗中>每击倒一名敌人使已激活的【叙拉古】【精准】层数<@ba.vup>+2</>（每回合至多叠加8层）"
+  "charLevel": 0,
+  "description": "<战斗中>每击倒一名敌人使已激活的【叙拉古】【精准】层数<@ba.vup>+2</>（每回合至多叠加8层）",
+  "effectType": "ADD_BOND",
+  "eventEffect": null,
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "持续叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "garrisonDesc": "<战斗中>每击倒一名敌人使已激活的【叙拉古】【精准】层数<@ba.vup>+2</>（每回合至多叠加8层）"
 }

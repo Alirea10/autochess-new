@@ -1,5 +1,6 @@
 {
   "continuedRound": -1,
+  "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
   "effectDesc": "所有干员最大生命值+<@ba.vup>2000</>，每秒回复<@ba.vup>1%</>最大生命值。当前生命值大于<@ba.vup>80%</>时，攻击力<@ba.vup>+50%</>\n",
@@ -7,6 +8,5 @@
   "effectName": "明灯",
   "effectType": "BOND",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

@@ -25,10 +25,10 @@
   "charLevel": 0,
   "description": "",
   "effectType": "GAIN_BUFF",
+  "eventEffect": null,
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "作战能力",
   "eventTypeIcon": "icon_battle",
   "eventTypeSmallIcon": "s_icon_battle",
-  "garrisonDesc": "",
-  "eventEffect": null
+  "garrisonDesc": ""
 }

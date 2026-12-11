@@ -1,12 +1,12 @@
 {
-  "effectId": "eff_acgarm066",
-  "effectType": "EQUIP",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "盟约之币",
-  "effectDesc": "<@ba.vdown>装备时销毁</>，并获得<@ba.vup>2</>资金",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "<@ba.vdown>装备时销毁</>，并获得<@ba.vup>2</>资金",
+  "effectId": "eff_acgarm066",
+  "effectName": "盟约之币",
+  "effectType": "EQUIP",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

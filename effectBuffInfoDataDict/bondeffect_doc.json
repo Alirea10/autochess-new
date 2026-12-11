@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new",
     "blackboard": [
       {
         "key": "key",
@@ -19,7 +18,7 @@
       },
       {
         "key": "power_bond_char_cnt",
-        "value": 3.0,
+        "value": 3,
         "valueStr": null
       },
       {
@@ -42,6 +41,7 @@
         "value": 0.07999999821186066,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new"
   }
 ]

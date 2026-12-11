@@ -1,6 +1,5 @@
 [
   {
-    "key": "global_special_choice_bond_addlayer",
     "blackboard": [
       {
         "key": "bond_list",
@@ -9,9 +8,10 @@
       },
       {
         "key": "count",
-        "value": 15.0,
+        "value": 15,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "global_special_choice_bond_addlayer"
   }
 ]

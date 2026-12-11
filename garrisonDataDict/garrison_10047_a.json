@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<战斗中>每次开启技能时使已激活的【萨尔贡】【精准】层数<@ba.vup>+4</>（每回合至多叠加16层）",
-  "eventType": "IN_BATTLE",
-  "eventTypeDesc": "持续叠加",
-  "eventTypeIcon": "icon_bond",
-  "eventTypeSmallIcon": "s_icon_bond",
-  "eventEffect": null,
-  "effectType": "ADD_BOND",
-  "charLevel": 0,
   "battleRuneKey": "env_gbuff_new_with_verify",
   "blackboard": [
     {
@@ -41,12 +33,12 @@
     },
     {
       "key": "bond_add_count",
-      "value": 4.0,
+      "value": 4,
       "valueStr": null
     },
     {
       "key": "max_add_count_per_battle",
-      "value": 16.0,
+      "value": 16,
       "valueStr": null
     },
     {
@@ -55,5 +47,13 @@
       "valueStr": "garrison_10047_a"
     }
   ],
-  "description": "<战斗中>每次开启技能时使已激活的【萨尔贡】【精准】层数<@ba.vup>+4</>（每回合至多叠加16层）"
+  "charLevel": 0,
+  "description": "<战斗中>每次开启技能时使已激活的【萨尔贡】【精准】层数<@ba.vup>+4</>（每回合至多叠加16层）",
+  "effectType": "ADD_BOND",
+  "eventEffect": null,
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "持续叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "garrisonDesc": "<战斗中>每次开启技能时使已激活的【萨尔贡】【精准】层数<@ba.vup>+4</>（每回合至多叠加16层）"
 }

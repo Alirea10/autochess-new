@@ -1,12 +1,12 @@
 {
-  "effectId": "eff_acgarm139",
-  "effectType": "EQUIP",
-  "effectCounterType": "NONE",
   "continuedRound": -1,
-  "effectName": "投机骰子",
-  "effectDesc": "<@ba.vdown>装备时销毁</>，从3个指令中选择1个替换当前指令",
+  "displayInHUD": false,
+  "effectCounterType": "NONE",
   "effectDecoIconId": null,
+  "effectDesc": "<@ba.vdown>装备时销毁</>，从3个指令中选择1个替换当前指令",
+  "effectId": "eff_acgarm139",
+  "effectName": "投机骰子",
+  "effectType": "EQUIP",
   "enemyPrice": 0,
-  "showTag": null,
-  "displayInHUD": false
+  "showTag": null
 }

@@ -1,6 +1,5 @@
 [
   {
-    "key": "env_gbuff_new_with_verify",
     "blackboard": [
       {
         "key": "key",
@@ -9,14 +8,15 @@
       },
       {
         "key": "stun",
-        "value": 2.0,
+        "value": 2,
         "valueStr": null
       },
       {
         "key": "duration",
-        "value": 10.0,
+        "value": 10,
         "valueStr": null
       }
-    ]
+    ],
+    "key": "env_gbuff_new_with_verify"
   }
 ]

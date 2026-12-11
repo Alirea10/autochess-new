@@ -1,12 +1,4 @@
 {
-  "garrisonDesc": "<获得时>【谢拉格】层数<@ba.vup>+{showtag_value_1}</>（每次触发后升级，至多叠加8层）",
-  "eventType": "SERVER_GAIN",
-  "eventTypeDesc": "单次叠加",
-  "eventTypeIcon": "icon_bond",
-  "eventTypeSmallIcon": "s_icon_bond",
-  "eventEffect": null,
-  "effectType": "SERVER_ADD_BOND_UPGRADE_LAYER",
-  "charLevel": 0,
   "battleRuneKey": null,
   "blackboard": [
     {
@@ -16,12 +8,12 @@
     },
     {
       "key": "count",
-      "value": 1.0,
+      "value": 1,
       "valueStr": null
     },
     {
       "key": "delta_count",
-      "value": 1.0,
+      "value": 1,
       "valueStr": null
     },
     {
@@ -30,5 +22,13 @@
       "valueStr": null
     }
   ],
-  "description": "<获得时>【谢拉格】层数<@ba.vup>+{showtag_value_1}</>（每次触发后升级，至多叠加8层）"
+  "charLevel": 0,
+  "description": "<获得时>【谢拉格】层数<@ba.vup>+{showtag_value_1}</>（每次触发后升级，至多叠加8层）",
+  "effectType": "SERVER_ADD_BOND_UPGRADE_LAYER",
+  "eventEffect": null,
+  "eventType": "SERVER_GAIN",
+  "eventTypeDesc": "单次叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "garrisonDesc": "<获得时>【谢拉格】层数<@ba.vup>+{showtag_value_1}</>（每次触发后升级，至多叠加8层）"
 }

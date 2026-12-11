@@ -1,10 +1,10 @@
 {
-  "itemId": "chess_item_5_09_e_a",
   "goldenItemId": null,
   "hideInShop": false,
-  "itemLevel": 5,
   "iconLevel": 0,
-  "shopLevelSortId": 8,
+  "itemId": "chess_item_5_09_e_a",
+  "itemLevel": 5,
   "itemType": "EQUIP",
+  "shopLevelSortId": 8,
   "trapId": "trap_1142_acarm142"
 }
