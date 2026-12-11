@@ -1,0 +1,69 @@
+{
+  "battleRuneKey": "char_dynamic_ability_new",
+  "blackboard": [
+    {
+      "key": "key",
+      "value": 0,
+      "valueStr": "act1autochess_gar_event_enemykilled_inrange"
+    },
+    {
+      "key": "garrison_event_key",
+      "value": 0,
+      "valueStr": "gar_event_enemykilled_inrange"
+    },
+    {
+      "key": "garrison_key",
+      "value": 0,
+      "valueStr": "garrison_10417_a"
+    },
+    {
+      "key": "kill_count",
+      "value": 1,
+      "valueStr": null
+    },
+    {
+      "key": "bond_type",
+      "value": 0,
+      "valueStr": "bond_by_id"
+    },
+    {
+      "key": "bond_id",
+      "value": 0,
+      "valueStr": "judgementShip"
+    },
+    {
+      "key": "bond_add_count",
+      "value": 1,
+      "valueStr": null
+    },
+    {
+      "key": "bond_add_type",
+      "value": 0,
+      "valueStr": "by_count"
+    },
+    {
+      "key": "garrison_type",
+      "value": 0,
+      "valueStr": "garrison_add_bond"
+    },
+    {
+      "key": "use_attack_range",
+      "value": 0,
+      "valueStr": null
+    },
+    {
+      "key": "range_id",
+      "value": 0,
+      "valueStr": "x-4"
+    }
+  ],
+  "charLevel": 0,
+  "description": "<战斗中>周围八格每有一名敌人被击倒，使【审判】层数<@ba.vup>+1</>",
+  "effectType": "ADD_BOND",
+  "eventEffect": null,
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "持续叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "garrisonDesc": "<战斗中>周围八格每有一名敌人被击倒，使【审判】层数<@ba.vup>+1</>"
+}

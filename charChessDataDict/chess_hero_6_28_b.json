@@ -1,0 +1,20 @@
+{
+  "chessId": "chess_hero_6_28_b",
+  "desc": "<战斗中>核心盟约每叠加<@autochess.dgreen>3</>层，本干员攻击力<@ba.vup>+3%</>\n<战斗中>周围八格每有一名敌人被击倒，使【审判】层数<@ba.vup>+2</>",
+  "equipSlotNum": 2,
+  "garrisonIds": [
+    "garrison_10317_b",
+    "garrison_10417_b"
+  ],
+  "isGolden": true,
+  "showTag": null,
+  "status": {
+    "charLevel": 90,
+    "equipLevel": 3,
+    "evolvePhase": "PHASE_2",
+    "favorPoint": 2,
+    "skillLevel": 7
+  },
+  "upgradeChessId": null,
+  "upgradeNum": 0
+}

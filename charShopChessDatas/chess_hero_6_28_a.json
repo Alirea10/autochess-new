@@ -1,0 +1,17 @@
+{
+  "backupCharId": "char_4009_irene",
+  "backupCharPotRank": 0,
+  "backupCharSkillIndex": 0,
+  "backupCharUniEquipId": null,
+  "backupTmplId": null,
+  "charId": "char_4009_irene",
+  "chessId": "chess_hero_6_28_a",
+  "chessLevel": 6,
+  "chessType": "PRESET",
+  "defaultSkillIndex": 2,
+  "defaultUniEquipId": "uniequip_002_irene",
+  "goldenChessId": "chess_hero_6_28_b",
+  "isHidden": false,
+  "shopLevelSortId": 1000,
+  "tmplId": null
+}
