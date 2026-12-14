@@ -1,6 +1,6 @@
 {
   "chessId": "chess_char_5_14_v079_a",
-  "desc": "<战斗中>自身及身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限<@ba.vup>+75%</>",
+  "desc": "<战斗中>自身及身前一格【先锋】【灵巧】干员每场战斗的叠层上限<@ba.vup>+75%</>",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_226_a",

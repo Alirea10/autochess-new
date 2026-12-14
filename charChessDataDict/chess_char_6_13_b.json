@@ -1,9 +1,10 @@
 {
   "chessId": "chess_char_6_13_b",
-  "desc": "<获得时>使下个休整期额外获得<@ba.vup>4</>资金",
+  "desc": "<获得时>使下个休整期额外获得<@ba.vup>4</>资金，并立即获得<@ba.vup>1</>次免费刷新",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_32_b"
+    "garrison_32_b",
+    "garrison_113_a"
   ],
   "isGolden": true,
   "showTag": null,

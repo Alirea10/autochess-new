@@ -1,6 +1,6 @@
 {
   "chessId": "chess_leithanien_3_32_a",
-  "desc": "<战斗中>开启技能时，若同一行有<@ba.vup>3</>名干员，使已激活的【莱塔尼亚】层数<@ba.vup>+2</>",
+  "desc": "<战斗中>开启技能时，若同一行有<@autochess.dgreen>3</>名干员，使已激活的【莱塔尼亚】层数<@ba.vup>+2</>（每场战斗至多叠加<@ba.vup>8</>层）",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_192_a"

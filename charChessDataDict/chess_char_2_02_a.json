@@ -1,9 +1,9 @@
 {
   "chessId": "chess_char_2_02_a",
-  "desc": "<进入休整期时>使自身已激活的盟约层数<@ba.vup>+2</>",
+  "desc": "<进入休整期时>使已激活的【莱茵生命】层数<@ba.vup>+3</>、【远见】层数<@ba.vup>+2</>",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_80_a"
+    "garrison_253_a"
   ],
   "isGolden": false,
   "showTag": null,

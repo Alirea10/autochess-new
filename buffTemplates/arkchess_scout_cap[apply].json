@@ -1,0 +1,101 @@
+{
+  "effectKey": "",
+  "eventToActions": {
+    "ON_BUFF_START": [
+      {
+        "_assignAllPlayerIndex": false,
+        "_assignCurrentMaxBond": false,
+        "_bondBlackboardKey": "none",
+        "_bondId": "scoutShip",
+        "_byPosition": false,
+        "_checkDiffWithOldStoreCnt": false,
+        "_keyToStoreCnt": "bond_stack_cnt",
+        "_target": "BUFF_OWNER",
+        "$type": "Torappu.Battle.Action.Nodes+AutoChessAssignBondStackCntToBB, Assembly-CSharp",
+        "_playerIndexBBKey": "autochess_player_index"
+      },
+      {
+        "_abilityName": "",
+        "_addParamKey": null,
+        "_dividedParamKey": "cap_step",
+        "_finalAbs": false,
+        "_finalCeil": false,
+        "_finalFloor": true,
+        "_finalRound": false,
+        "_inputKey": "bond_stack_cnt",
+        "_maxValueKey": null,
+        "_minusParamKey": null,
+        "_minValueKey": null,
+        "_multiplyParamKey": "cap_per_step",
+        "_outputKey": "new_cap",
+        "_useAbilityBlackboard": false,
+        "_useRemainder": false,
+        "$type": "Torappu.Battle.Action.Nodes+CalculateBlackboardValueViaParams, Assembly-CSharp"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AssignValueToBB, Assembly-CSharp",
+        "_blackboardKey": "prev_cap",
+        "_value": 0,
+        "_copyFromKey": null,
+        "_assignString": false,
+        "_blackboardSource": "CURRENT",
+        "_keySource": "CONSTANT",
+        "_keyTargetType": "TARGET"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AssignCharacterSharedBBToBlackboard, Assembly-CSharp",
+        "_character": "BUFF_OWNER",
+        "_sourceBBKey": "arkchess_scout_applied",
+        "_targetBBKey": "prev_cap",
+        "_sourceKeyFromBBKey": null
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AlwaysNext, Assembly-CSharp"
+      },
+      {
+        "_abilityName": "",
+        "_addParamKey": null,
+        "_dividedParamKey": null,
+        "_finalAbs": false,
+        "_finalCeil": false,
+        "_finalFloor": false,
+        "_finalRound": false,
+        "_inputKey": "new_cap",
+        "_maxValueKey": null,
+        "_minusParamKey": "prev_cap",
+        "_minValueKey": null,
+        "_multiplyParamKey": null,
+        "_outputKey": "cap_delta",
+        "_useAbilityBlackboard": false,
+        "_useRemainder": false,
+        "$type": "Torappu.Battle.Action.Nodes+CalculateBlackboardValueViaParams, Assembly-CSharp"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AddCharacterSharedBlackboard, Assembly-CSharp",
+        "_target": "BUFF_OWNER",
+        "_isStringBB": false,
+        "_blackboardKey": "max_add_count_per_battle_modify_add",
+        "_bbKeyFromBB": "",
+        "_value": 0,
+        "_valueStr": "",
+        "_isOverwrite": false,
+        "_useValueKey": true,
+        "_valueKey": "cap_delta"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AddCharacterSharedBlackboard, Assembly-CSharp",
+        "_target": "BUFF_OWNER",
+        "_isStringBB": false,
+        "_blackboardKey": "arkchess_scout_applied",
+        "_bbKeyFromBB": "",
+        "_value": 0,
+        "_valueStr": "",
+        "_isOverwrite": true,
+        "_useValueKey": true,
+        "_valueKey": "new_cap"
+      }
+    ]
+  },
+  "onEventPriority": "DEFAULT",
+  "templateKey": "arkchess_scout_cap[apply]"
+}

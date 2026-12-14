@@ -1,6 +1,6 @@
 {
   "chessId": "chess_char_4_18_a",
-  "desc": "<战斗中>开启技能时，使自身已激活的盟约层数<@ba.vup>+3</>（每场作战至多<@ba.vup>15</>层）",
+  "desc": "<战斗中>开启技能时，使自身已激活的盟约层数<@ba.vup>+4</>（每场作战至多<@ba.vup>16</>层）",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_97_a"

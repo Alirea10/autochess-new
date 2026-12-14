@@ -4,31 +4,21 @@
       {
         "key": "key",
         "value": 0,
-        "valueStr": "act1autochess_bond_eff_laterano"
+        "valueStr": "arkchess_laterano_skill"
       },
       {
-        "key": "base_ammo_percent",
-        "value": 0.05000000074505806,
+        "key": "base_attack",
+        "value": 0.2,
         "valueStr": null
       },
       {
-        "key": "ammo_percent_per_stack",
-        "value": 0.014999999664723873,
+        "key": "attack_per_layer",
+        "value": 0.005,
         "valueStr": null
       },
       {
         "key": "power_bond_char_cnt",
         "value": 5,
-        "valueStr": null
-      },
-      {
-        "key": "atk_per_consume",
-        "value": 0.03999999910593033,
-        "valueStr": null
-      },
-      {
-        "key": "max_atk_for_consume",
-        "value": 2,
         "valueStr": null
       }
     ],

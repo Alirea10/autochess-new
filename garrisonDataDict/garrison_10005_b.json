@@ -9,7 +9,7 @@
     {
       "key": "bond",
       "value": 0,
-      "valueStr": "siracusaShip,leithanienShip"
+      "valueStr": "miraShip,leithanienShip"
     },
     {
       "key": "layer",
@@ -18,12 +18,12 @@
     }
   ],
   "charLevel": 0,
-  "description": "<刷新时>若为本回合首次主动刷新，使已激活的【叙拉古】【莱塔尼亚】层数<@ba.vup>+6</>（此干员在整备区也生效）",
+  "description": "<刷新时>若为本回合首次主动刷新，使已激活的【奇迹】【莱塔尼亚】层数<@ba.vup>+6</>（此干员在整备区也生效）",
   "effectType": "SERVER_GAIN_BOND_LAYER_BY_REFRESH_CNT",
   "eventEffect": null,
   "eventType": "SERVER_REFRESH_SHOP",
   "eventTypeDesc": "持续叠加",
   "eventTypeIcon": "icon_bond",
   "eventTypeSmallIcon": "s_icon_bond",
-  "garrisonDesc": "<刷新时>若为本回合首次主动刷新，使已激活的【叙拉古】【莱塔尼亚】层数<@ba.vup>+6</>（此干员在整备区也生效）"
+  "garrisonDesc": "<刷新时>若为本回合首次主动刷新，使已激活的【奇迹】【莱塔尼亚】层数<@ba.vup>+6</>（此干员在整备区也生效）"
 }

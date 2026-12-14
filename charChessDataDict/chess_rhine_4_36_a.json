@@ -1,6 +1,6 @@
 {
   "chessId": "chess_rhine_4_36_a",
-  "desc": "【莱茵生命】【奥术】【精准】每叠加<@autochess.dgreen>3</>层，本干员攻击力<@ba.vup>+2%</>",
+  "desc": "【莱茵生命】【奥术】【精准】每叠加<@autochess.dgreen>3</>层，本干员攻击力<@ba.vup>+1.5%</>",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_209_a"

@@ -9,7 +9,7 @@
     {
       "key": "bond",
       "value": 0,
-      "valueStr": "investShip,rhodesShip"
+      "valueStr": "investShip"
     },
     {
       "key": "multi",
@@ -28,12 +28,12 @@
     }
   ],
   "charLevel": 0,
-  "description": "<休整期结束时>本回合每获得过一名干员，使已激活的【投资人】【罗德岛】层数<@ba.vup>+2</><@ba.vup>(已获得{showtag_value_1}名)</>（每回合至多叠加16层）",
+  "description": "<休整期结束时>本回合每获得一名干员，使已激活的【投资人】层数<@ba.vup>+2</>、【罗德岛】层数<@ba.vup>+1</>（至多计入<@autochess.dgreen>8</>名干员）",
   "effectType": "SERVER_ADD_BOND_METHOD",
   "eventEffect": null,
   "eventType": "SERVER_PREP_FIN",
   "eventTypeDesc": "持续叠加",
   "eventTypeIcon": "icon_bond",
   "eventTypeSmallIcon": "s_icon_bond",
-  "garrisonDesc": "<休整期结束时>本回合每获得过一名干员，使已激活的【投资人】【罗德岛】层数<@ba.vup>+2</><@ba.vup>(已获得{showtag_value_1}名)</>（每回合至多叠加16层）"
+  "garrisonDesc": "<休整期结束时>本回合每获得一名干员，使已激活的【投资人】层数<@ba.vup>+2</>、【罗德岛】层数<@ba.vup>+1</>（至多计入<@autochess.dgreen>8</>名干员）"
 }

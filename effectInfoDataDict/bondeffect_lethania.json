@@ -3,7 +3,7 @@
   "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
-  "effectDesc": "【莱塔尼亚】干员和召唤物攻击力<@ba.vup>+{0:0%}</><@autochess.gray>（受层数影响）</>，场上敌人被击倒时在附近召唤“一个小节”（场上最多存在10个）\n<在场<@autochess.dgreen>6</>名不同【莱塔尼亚】干员>召唤“一个小节”时<@ba.vup>{1:0%}</><@autochess.gray>（受层数影响）</>概率改为召唤“一个乐部”，在场时使【莱塔尼亚】干员攻速+20；场上【莱塔尼亚】召唤物上限提升至20；场上我方干员被击倒时会额外召唤“一个小节”\n<@ba.vup>女皇之声</>：开战后的前<@autochess.dgreen>10</>秒处于<@ba.vup>沉寂</>，【莱塔尼亚】干员每秒回复最大生命值的<@ba.vup>0.5%</>。随后<@ba.vup>激昂</>与<@ba.vup>低沉</>交替，每段持续<@autochess.dgreen>10</>秒，后续维持激昂。激昂时，【莱塔尼亚】干员攻击速度<@ba.vup>+80</>，每层盟约额外<@ba.vup>+0.3</>；低沉时，【莱塔尼亚】干员造成的法术伤害<@ba.vup>+50%</>，每层盟约额外<@ba.vup>+1%</>。激昂与低沉切换后的<@autochess.dgreen>5</>秒内，两种效果同时生效。",
+  "effectDesc": "【莱塔尼亚】干员和召唤物攻击力<@ba.vup>+{0:0%}</><@autochess.gray>（受层数影响）</>，场上敌人被击倒时在附近召唤“一个小节”（场上最多存在10个）\n<在场<@autochess.dgreen>6</>名不同【莱塔尼亚】干员>召唤“一个小节”时<@ba.vup>{1:0%}</><@autochess.gray>（受层数影响）</>概率改为召唤“一个乐部”，在场时使【莱塔尼亚】干员攻速+20；场上【莱塔尼亚】召唤物上限提升至20；场上我方干员被击倒时会额外召唤“一个小节”\n<@ba.vup>女皇之声</>：开战后的前<@autochess.dgreen>10</>秒处于<@ba.vup>沉寂</>，【莱塔尼亚】干员每秒回复最大生命值的<@ba.vup>0.5%</>。随后<@ba.vup>激昂</>与<@ba.vup>低沉</>交替，每段持续<@autochess.dgreen>10</>秒，后续维持激昂。激昂时，【莱塔尼亚】干员攻击速度<@ba.vup>+40</>，每层盟约额外<@ba.vup>+0.3</>；低沉时，【莱塔尼亚】干员造成的法术伤害<@ba.vup>+25%</>，每层盟约额外<@ba.vup>+1%</>。激昂与低沉切换后的<@autochess.dgreen>2</>秒内，两种效果同时生效。",
   "effectId": "bondeffect_lethania",
   "effectName": "莱塔尼亚",
   "effectType": "BOND",

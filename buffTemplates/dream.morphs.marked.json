@@ -1,0 +1,175 @@
+{
+  "effectKey": "",
+  "eventToActions": {
+    "ON_BUFF_START": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
+        "_conditionNode": {
+          "$type": "Torappu.Battle.Action.Nodes+FilterByCharacterSharedBlackboard, Assembly-CSharp",
+          "_target": "BUFF_SOURCE",
+          "_blackboardKey": "dream_morphs_remaining",
+          "_valueToCompare": 0,
+          "_valueToCompareKey": "",
+          "_condType": "GT"
+        },
+        "_succeedNodes": [
+          {
+            "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
+            "_conditionNode": {
+              "$type": "Torappu.Battle.Action.Nodes+CheckContainsBuff, Assembly-CSharp",
+              "_buffKeys": [
+                "dream.morphs.picked"
+              ],
+              "_buffSourceType": "BUFF_SOURCE",
+              "_checkBuffSource": false,
+              "_checkSourceHost": false,
+              "_loadFromBlackboard": false,
+              "_targetType": "BUFF_OWNER",
+              "isAND": true
+            },
+            "_succeedNodes": [],
+            "_failNodes": [
+              {
+                "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
+                "_conditionNode": {
+                  "$type": "Torappu.Battle.Action.Nodes+CheckContainsBuff, Assembly-CSharp",
+                  "_buffKeys": [
+                    "dream.castle.mark"
+                  ],
+                  "_buffSourceType": "BUFF_SOURCE",
+                  "_checkBuffSource": false,
+                  "_checkSourceHost": false,
+                  "_loadFromBlackboard": false,
+                  "_targetType": "BUFF_OWNER",
+                  "isAND": true
+                },
+                "_succeedNodes": [
+                  {
+                    "$type": "Torappu.Battle.Action.Nodes+AddCharacterSharedBlackboard, Assembly-CSharp",
+                    "_target": "BUFF_SOURCE",
+                    "_isStringBB": false,
+                    "_blackboardKey": "dream_morphs_remaining",
+                    "_bbKeyFromBB": "",
+                    "_value": -1,
+                    "_valueStr": "",
+                    "_isOverwrite": false,
+                    "_useValueKey": false,
+                    "_valueKey": ""
+                  },
+                  {
+                    "_buff": {
+                      "attributes": {
+                        "abnormalAntis": [],
+                        "abnormalComboImmunes": [],
+                        "abnormalCombos": [],
+                        "abnormalFlags": [],
+                        "abnormalImmunes": [],
+                        "attributeModifiers": []
+                      },
+                      "audioSignal": null,
+                      "blackboard": [],
+                      "buffKey": "dream.morphs.picked",
+                      "clearAllStackCntWhenTimeUp": false,
+                      "disableOverride": false,
+                      "durationKey": null,
+                      "enableInitDirectionFromSource": false,
+                      "firstTriggerInterval": -1,
+                      "independentCharacterSource": false,
+                      "isDamageMissable": false,
+                      "isDurableBuff": false,
+                      "isFreezable": false,
+                      "isLevitatable": false,
+                      "isSilenceable": false,
+                      "isStunnable": false,
+                      "lifeTime": 0.05,
+                      "lifeTimeType": "LIMITED",
+                      "loadFromDB": false,
+                      "maxStackCnt": 1,
+                      "maxValidStackCnt": -1,
+                      "onEventPriority": "DEFAULT",
+                      "overrideEffectKey": null,
+                      "overrideKey": null,
+                      "overrideOnEventPriority": false,
+                      "overrideType": "UNIQUE",
+                      "priority": -1,
+                      "priorityBBKeys": [],
+                      "refreshRemainingTimeWhenStackMax": true,
+                      "statusResistable": "AUTOMATIC",
+                      "stripBlackboardParamsWithBuffKey": false,
+                      "takeSnapshotWhenExtend": false,
+                      "templateKey": "empty",
+                      "triggerCnt": 0,
+                      "triggerInterval": -1,
+                      "triggerLifeType": "IMMEDIATELY",
+                      "waitFirstTriggerInterval": true
+                    },
+                    "_buffOwner": "BUFF_OWNER",
+                    "_finishDerivedBuffIfParentFinish": false,
+                    "_isDerivedBuff": false,
+                    "$type": "Torappu.Battle.Action.Nodes+CreateBuff, Assembly-CSharp"
+                  },
+                  {
+                    "_buff": {
+                      "attributes": {
+                        "abnormalAntis": [],
+                        "abnormalComboImmunes": [],
+                        "abnormalCombos": [],
+                        "abnormalFlags": [],
+                        "abnormalImmunes": [],
+                        "attributeModifiers": []
+                      },
+                      "audioSignal": null,
+                      "blackboard": [],
+                      "buffKey": "dream.castle.mark",
+                      "clearAllStackCntWhenTimeUp": false,
+                      "disableOverride": false,
+                      "durationKey": null,
+                      "enableInitDirectionFromSource": false,
+                      "firstTriggerInterval": -1,
+                      "independentCharacterSource": false,
+                      "isDamageMissable": false,
+                      "isDurableBuff": false,
+                      "isFreezable": false,
+                      "isLevitatable": false,
+                      "isSilenceable": false,
+                      "isStunnable": false,
+                      "lifeTime": 5,
+                      "lifeTimeType": "LIMITED",
+                      "loadFromDB": false,
+                      "maxStackCnt": 1,
+                      "maxValidStackCnt": -1,
+                      "onEventPriority": "DEFAULT",
+                      "overrideEffectKey": null,
+                      "overrideKey": null,
+                      "overrideOnEventPriority": false,
+                      "overrideType": "UNIQUE",
+                      "priority": -1,
+                      "priorityBBKeys": [],
+                      "refreshRemainingTimeWhenStackMax": true,
+                      "statusResistable": "AUTOMATIC",
+                      "stripBlackboardParamsWithBuffKey": false,
+                      "takeSnapshotWhenExtend": false,
+                      "templateKey": "empty",
+                      "triggerCnt": 0,
+                      "triggerInterval": -1,
+                      "triggerLifeType": "IMMEDIATELY",
+                      "waitFirstTriggerInterval": true
+                    },
+                    "_buffOwner": "BUFF_OWNER",
+                    "_finishDerivedBuffIfParentFinish": false,
+                    "_isDerivedBuff": false,
+                    "$type": "Torappu.Battle.Action.Nodes+CreateBuff, Assembly-CSharp"
+                  }
+                ],
+                "_failNodes": []
+              }
+            ]
+          }
+        ],
+        "_failNodes": []
+      }
+    ]
+  },
+  "onEventPriority": "DEFAULT",
+  "templateKey": "dream.morphs.marked"
+}

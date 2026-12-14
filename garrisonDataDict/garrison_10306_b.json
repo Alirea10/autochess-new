@@ -43,7 +43,7 @@
     },
     {
       "key": "max_add_count_per_battle",
-      "value": 40,
+      "value": 32,
       "valueStr": null
     },
     {
@@ -58,12 +58,12 @@
     }
   ],
   "charLevel": 0,
-  "description": "<战斗中>攻击范围内每有一名敌人被击倒，使已激活的【彩虹小队】层数<@ba.vup>+2</>（每场战斗至多叠加<@ba.vup>40</>层）",
+  "description": "<战斗中>攻击范围内每有一名敌人被击倒，使已激活的【彩虹小队】层数<@ba.vup>+2</>（每场战斗至多叠加<@ba.vup>32</>层）",
   "effectType": "ADD_BOND",
   "eventEffect": null,
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "持续叠加",
   "eventTypeIcon": "icon_bond",
   "eventTypeSmallIcon": "s_icon_bond",
-  "garrisonDesc": "<战斗中>攻击范围内每有一名敌人被击倒，使已激活的【彩虹小队】层数<@ba.vup>+2</>（每场战斗至多叠加<@ba.vup>40</>层）"
+  "garrisonDesc": "<战斗中>攻击范围内每有一名敌人被击倒，使已激活的【彩虹小队】层数<@ba.vup>+2</>（每场战斗至多叠加<@ba.vup>32</>层）"
 }

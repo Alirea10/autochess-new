@@ -1,9 +1,10 @@
 {
   "chessId": "chess_char_5_20_b",
-  "desc": "<休整期结束时>本回合每刷新过<@ba.vup>1</>次，使已激活的【叙拉古】【雷姆必拓】层数<@ba.vup>+8</>（每回合至多<@ba.vup>24</>层）",
+  "desc": "<休整期结束时>本回合每刷新1次，使已激活的【雷姆必拓】层数<@ba.vup>+8</>、【奇迹】层数<@ba.vup>+4</>（至多计入<@autochess.dgreen>3</>次刷新）",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_147_b"
+    "garrison_147_b",
+    "garrison_255_b"
   ],
   "isGolden": true,
   "showTag": null,

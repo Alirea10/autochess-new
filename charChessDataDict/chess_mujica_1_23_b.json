@@ -1,9 +1,8 @@
 {
   "chessId": "chess_mujica_1_23_b",
-  "desc": "<休整期结束时>自身正前方的所有干员所属已激活盟约分别各层数<@ba.vup>+2</>\n<进入休整期时>使自身及身前一格干员的已激活盟约分别各层数<@ba.vup>+3</>",
+  "desc": "<进入休整期时>使自身及身前一格干员的已激活盟约分别各层数<@ba.vup>+2</>",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_83_b",
     "garrison_150_a"
   ],
   "isGolden": true,

@@ -1,9 +1,10 @@
 {
   "chessId": "chess_judgement_5_41_a",
-  "desc": "<休整期结束时>整备区每有一名干员，使已激活的【精准】【审判】层数<@ba.vup>+2</>",
+  "desc": "<休整期结束时>整备区每有一名干员，使已激活的【精准】层数<@ba.vup>+1</>、【审判】层数<@ba.vup>+2</>",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_10318_a"
+    "garrison_10318_a",
+    "garrison_257_a"
   ],
   "isGolden": false,
   "showTag": null,

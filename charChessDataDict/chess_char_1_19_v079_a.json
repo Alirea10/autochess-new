@@ -1,6 +1,6 @@
 {
   "chessId": "chess_char_1_19_v079_a",
-  "desc": "<战斗中>部署时使已激活的【卡西米尔】层数<@ba.vup>+1</>（每回合至多叠加2层）",
+  "desc": "<战斗中>部署时使已激活的【先锋】层数<@ba.vup>+1</>（每回合至多叠加2层）",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_10068_a"

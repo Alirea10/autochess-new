@@ -3,22 +3,27 @@
   "blackboard": [
     {
       "key": "count",
-      "value": 4,
-      "valueStr": null
+      "value": 0,
+      "valueStr": "4,2"
     },
     {
       "key": "conditionkey",
       "value": 0,
       "valueStr": "character_target_inboard"
+    },
+    {
+      "key": "bond",
+      "value": 0,
+      "valueStr": "rhineShip,rtisanShip"
     }
   ],
   "charLevel": 0,
-  "description": "<休整期结束时>使自身已激活的盟约层数<@ba.vup>+4</>",
-  "effectType": "SERVER_ADD_BOND_CHESS_ALL",
+  "description": "<休整期结束时>使已激活的【莱茵生命】层数<@ba.vup>+4</>、【巧匠】层数<@ba.vup>+2</>",
+  "effectType": "SERVER_ADD_MULTIPLE_BOND",
   "eventEffect": null,
   "eventType": "SERVER_PREP_FIN",
   "eventTypeDesc": "持续叠加",
   "eventTypeIcon": "icon_bond",
   "eventTypeSmallIcon": "s_icon_bond",
-  "garrisonDesc": "<休整期结束时>使自身已激活的盟约层数<@ba.vup>+4</>"
+  "garrisonDesc": "<休整期结束时>使已激活的【莱茵生命】层数<@ba.vup>+4</>、【巧匠】层数<@ba.vup>+2</>"
 }

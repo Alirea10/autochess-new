@@ -1,6 +1,6 @@
 {
   "chessId": "chess_hero_6_28_a",
-  "desc": "<战斗中>核心盟约每叠加<@autochess.dgreen>3</>层，本干员攻击力<@ba.vup>+2%</>\n<战斗中>周围八格每有一名敌人被击倒，使【审判】层数<@ba.vup>+1</>",
+  "desc": "<战斗中>核心盟约每叠加<@autochess.dgreen>3</>层，本干员攻击力<@ba.vup>+2%</>\n<战斗中>周围八格每有一名敌人被击倒，使【审判】层数<@ba.vup>+1</>（本特质每场战斗至多叠加<@ba.vup>12</>层）",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_10317_a",

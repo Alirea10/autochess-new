@@ -1,6 +1,6 @@
 {
   "chessId": "chess_kazdel_1_24_b",
-  "desc": "<获得时>自身所属盟约层数<@ba.vup>+3</>（无需激活盟约）",
+  "desc": "<获得时>自身所属盟约层数<@ba.vup>+4</>（无需激活盟约）",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_110_a"

@@ -18,17 +18,17 @@
     },
     {
       "key": "atk",
-      "value": 0.04,
+      "value": 0.03,
       "valueStr": null
     }
   ],
   "charLevel": 0,
-  "description": "【莱茵生命】【奥术】【精准】每叠加<@autochess.dgreen>3</>层，本干员攻击力<@ba.vup>+4%</>",
+  "description": "【莱茵生命】【奥术】【精准】每叠加<@autochess.dgreen>3</>层，本干员攻击力<@ba.vup>+3%</>",
   "effectType": "GAIN_BUFF",
   "eventEffect": null,
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "作战能力",
   "eventTypeIcon": "icon_battle",
   "eventTypeSmallIcon": "s_icon_battle",
-  "garrisonDesc": "【莱茵生命】【奥术】【精准】每叠加<@autochess.dgreen>3</>层，本干员攻击力<@ba.vup>+4%</>"
+  "garrisonDesc": "【莱茵生命】【奥术】【精准】每叠加<@autochess.dgreen>3</>层，本干员攻击力<@ba.vup>+3%</>"
 }

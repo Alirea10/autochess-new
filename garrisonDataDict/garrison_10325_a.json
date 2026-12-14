@@ -18,12 +18,12 @@
     }
   ],
   "charLevel": 0,
-  "description": "<开启技能时>给攻击范围内至多<@autochess.dgreen>1</>名敌人施加<@ba.vup>梦痕</>，持续<@autochess.dgreen>3</>秒",
+  "description": "<开启技能时>给攻击范围内至多<@autochess.dgreen>1</>名敌人施加<@ba.vup>梦痕</>，优先选择没有梦痕的目标，持续<@autochess.dgreen>5</>秒",
   "effectType": "GAIN_BUFF",
   "eventEffect": null,
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "作战能力",
   "eventTypeIcon": "icon_battle",
   "eventTypeSmallIcon": "s_icon_battle",
-  "garrisonDesc": "<开启技能时>给攻击范围内至多<@autochess.dgreen>1</>名敌人施加<@ba.vup>梦痕</>，持续<@autochess.dgreen>3</>秒"
+  "garrisonDesc": "<开启技能时>给攻击范围内至多<@autochess.dgreen>1</>名敌人施加<@ba.vup>梦痕</>，优先选择没有梦痕的目标，持续<@autochess.dgreen>5</>秒"
 }

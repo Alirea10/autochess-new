@@ -1,6 +1,6 @@
 {
   "chessId": "chess_char_5_24_b",
-  "desc": "【奥术】每叠加<@autochess.dgreen>1</>层，本干员攻击力<@ba.vup>+6%</>",
+  "desc": "【奥术】每叠加<@autochess.dgreen>2</>层，本干员攻击力<@ba.vup>+3%</>",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_204_b"

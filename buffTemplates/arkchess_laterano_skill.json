@@ -1,0 +1,217 @@
+{
+  "effectKey": "",
+  "eventToActions": {
+    "ON_BUFF_START": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
+        "_conditionNode": {
+          "$type": "Torappu.Battle.Action.Nodes+AutoChessFilterCharacterBondIds, Assembly-CSharp",
+          "_target": "BUFF_OWNER",
+          "_bondIds": [
+            "lateranoShip"
+          ],
+          "_checkTargetInRangeId": null,
+          "_considerManiShip": true,
+          "_bondIdsKey": null
+        },
+        "_succeedNodes": [],
+        "_failNodes": [
+          {
+            "$type": "Torappu.Battle.Action.Nodes+FinishBuff, Assembly-CSharp",
+            "_decCntIfStack": false,
+            "_updateOverrideMap": true
+          }
+        ]
+      }
+    ],
+    "ON_SKILL_CAST_SUCCEED": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
+        "_conditionNode": {
+          "$type": "Torappu.Battle.Action.Nodes+AutoChessFilterCharacterBondIds, Assembly-CSharp",
+          "_target": "BUFF_OWNER",
+          "_bondIds": [
+            "lateranoShip"
+          ],
+          "_checkTargetInRangeId": null,
+          "_considerManiShip": true,
+          "_bondIdsKey": null
+        },
+        "_succeedNodes": [
+          {
+            "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
+            "_conditionNode": {
+              "$type": "Torappu.Battle.Action.Nodes+AutoChessAssignBondCharCntToBB, Assembly-CSharp",
+              "_target": "BUFF_OWNER",
+              "_bondId": "lateranoShip",
+              "_keyToStoreCnt": "bond_char_cnt",
+              "_filterCount": true,
+              "_keyToCompare": "power_bond_char_cnt",
+              "_condType": "GE",
+              "_getPlayerIndexFormBB": false,
+              "_playerIndexBBKey": "autochess_player_index",
+              "_useMaxBondCharCntInCurArea": false
+            },
+            "_succeedNodes": [
+              {
+                "_allowedBuildableType": "NONE",
+                "_alwaysIncludeSourceBlocker": false,
+                "_alwaysIncudeCurAtkTarget": false,
+                "_buffs": [
+                  {
+                    "attributes": {
+                      "abnormalAntis": [],
+                      "abnormalComboImmunes": [],
+                      "abnormalCombos": [],
+                      "abnormalFlags": [],
+                      "abnormalImmunes": [],
+                      "attributeModifiers": []
+                    },
+                    "audioSignal": null,
+                    "blackboard": [],
+                    "buffKey": "arkchess_laterano_skill[attack]",
+                    "clearAllStackCntWhenTimeUp": false,
+                    "disableOverride": false,
+                    "durationKey": null,
+                    "enableInitDirectionFromSource": false,
+                    "firstTriggerInterval": -1,
+                    "independentCharacterSource": false,
+                    "isDamageMissable": false,
+                    "isDurableBuff": false,
+                    "isFreezable": false,
+                    "isLevitatable": false,
+                    "isSilenceable": false,
+                    "isStunnable": false,
+                    "lifeTime": 8,
+                    "lifeTimeType": "LIMITED",
+                    "loadFromDB": false,
+                    "maxStackCnt": 1,
+                    "maxValidStackCnt": -1,
+                    "onEventPriority": "DEFAULT",
+                    "overrideEffectKey": null,
+                    "overrideKey": null,
+                    "overrideOnEventPriority": false,
+                    "overrideType": "UNIQUE",
+                    "priority": -1,
+                    "priorityBBKeys": [],
+                    "refreshRemainingTimeWhenStackMax": true,
+                    "statusResistable": "AUTOMATIC",
+                    "stripBlackboardParamsWithBuffKey": false,
+                    "takeSnapshotWhenExtend": false,
+                    "templateKey": "arkchess_laterano_skill[attack]",
+                    "triggerCnt": 0,
+                    "triggerInterval": -1,
+                    "triggerLifeType": "IMMEDIATELY",
+                    "waitFirstTriggerInterval": true
+                  }
+                ],
+                "_checkGiantTrapAllLocateTiles": false,
+                "_excludeCurAtkTarget": false,
+                "_excludeTarget": false,
+                "_filterByBuildableType": false,
+                "_filterTargets": false,
+                "_filterType": "ALL",
+                "_finishDerivedBuffIfParentFinish": false,
+                "_isDerivedBuff": false,
+                "_limitMaxTarget": false,
+                "_maxTargetKey": "max_target",
+                "_radius": 0,
+                "_randomTarget": false,
+                "_rangeId": null,
+                "_rangeModeIndex": -1,
+                "_rangeTargetSideType": "ALLY",
+                "_removeExcludeTargetBeforeShrink": false,
+                "_sourceType": "BUFF_OWNER",
+                "_targetOptions": {
+                  "abnormalCombo": "SLEEPING",
+                  "abnormalFlag": "STUNNED",
+                  "checkUnitType": false,
+                  "enableAdvancedOptions": true,
+                  "excludeAbnormalFlag": "STUNNED",
+                  "excludeSomeAbnormalFlags": false,
+                  "ignoreAllyTargetFree": true,
+                  "ignoreHealFree": true,
+                  "ignoreTargetFree": true,
+                  "ignoreTargetSide": false,
+                  "onlyIgnoreSomeOfTargetFreeCase": false,
+                  "professionMask": "NONE",
+                  "purposeMask": "NONE",
+                  "targetCategory": "DEFAULT",
+                  "targetMotion": "ALL",
+                  "targetSide": "ALLY",
+                  "unitTypeMask": "NONE"
+                },
+                "_targetType": "BUFF_OWNER",
+                "_useAttackRange": false,
+                "_useCurrentModeRange": false,
+                "_useGlobalRange": true,
+                "_useRadius": false,
+                "_useRangeToShow": false,
+                "_useTargetRangeInsteadOfSource": false,
+                "$type": "Torappu.Battle.Action.Nodes+CreateBuffInRange, Assembly-CSharp",
+                "_useHostAsSource": false
+              }
+            ],
+            "_failNodes": [
+              {
+                "_buff": {
+                  "attributes": {
+                    "abnormalAntis": [],
+                    "abnormalComboImmunes": [],
+                    "abnormalCombos": [],
+                    "abnormalFlags": [],
+                    "abnormalImmunes": [],
+                    "attributeModifiers": []
+                  },
+                  "audioSignal": null,
+                  "blackboard": [],
+                  "buffKey": "arkchess_laterano_skill[attack]",
+                  "clearAllStackCntWhenTimeUp": false,
+                  "disableOverride": false,
+                  "durationKey": null,
+                  "enableInitDirectionFromSource": false,
+                  "firstTriggerInterval": -1,
+                  "independentCharacterSource": false,
+                  "isDamageMissable": false,
+                  "isDurableBuff": false,
+                  "isFreezable": false,
+                  "isLevitatable": false,
+                  "isSilenceable": false,
+                  "isStunnable": false,
+                  "lifeTime": 8,
+                  "lifeTimeType": "LIMITED",
+                  "loadFromDB": false,
+                  "maxStackCnt": 1,
+                  "maxValidStackCnt": -1,
+                  "onEventPriority": "DEFAULT",
+                  "overrideEffectKey": null,
+                  "overrideKey": null,
+                  "overrideOnEventPriority": false,
+                  "overrideType": "UNIQUE",
+                  "priority": -1,
+                  "priorityBBKeys": [],
+                  "refreshRemainingTimeWhenStackMax": true,
+                  "statusResistable": "AUTOMATIC",
+                  "stripBlackboardParamsWithBuffKey": false,
+                  "takeSnapshotWhenExtend": false,
+                  "templateKey": "arkchess_laterano_skill[attack]",
+                  "triggerCnt": 0,
+                  "triggerInterval": -1,
+                  "triggerLifeType": "IMMEDIATELY",
+                  "waitFirstTriggerInterval": true
+                },
+                "_buffOwner": "BUFF_OWNER",
+                "_finishDerivedBuffIfParentFinish": false,
+                "_isDerivedBuff": false,
+                "$type": "Torappu.Battle.Action.Nodes+CreateBuff, Assembly-CSharp"
+              }
+            ]
+          }
+        ],
+        "_failNodes": []
+      }
+    ]
+  },
+  "onEventPriority": "DEFAULT",
+  "templateKey": "arkchess_laterano_skill"
+}

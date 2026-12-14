@@ -1,6 +1,6 @@
 {
   "chessId": "chess_leithanien_4_34_a",
-  "desc": "<部署时>使自身已激活的盟约层数<@ba.vup>+2</>（每场战斗至多叠加<@ba.vup>6</>层）",
+  "desc": "<部署时>使自身已激活的盟约层数<@ba.vup>+3</>（每场战斗至多叠加<@ba.vup>9</>层）",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_10316_a"

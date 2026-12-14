@@ -17,7 +17,7 @@
       {
         "$type": "Torappu.Battle.Action.Nodes+AssignValueToBB, Assembly-CSharp",
         "_blackboardKey": "queen_voice_steps_per_cycle",
-        "_value": 4,
+        "_value": 10,
         "_copyFromKey": null,
         "_assignString": false,
         "_blackboardSource": "CURRENT",
@@ -167,7 +167,7 @@
           "_buffKey": null,
           "_blackboardKey": "queen_voice_step",
           "_blackboardKeyFromBb": null,
-          "_valueToCompare": 2,
+          "_valueToCompare": 5,
           "_anotherKeyToCompare": null,
           "_condType": "LT"
         },
@@ -288,7 +288,7 @@
                 "_buffKey": null,
                 "_blackboardKey": "queen_voice_step",
                 "_blackboardKeyFromBb": null,
-                "_valueToCompare": 4,
+                "_valueToCompare": 10,
                 "_anotherKeyToCompare": null,
                 "_condType": "LT"
               },
@@ -299,7 +299,7 @@
                 "_buffKey": null,
                 "_blackboardKey": "queen_voice_step",
                 "_blackboardKeyFromBb": null,
-                "_valueToCompare": 31,
+                "_valueToCompare": 76,
                 "_anotherKeyToCompare": null,
                 "_condType": "GE"
               }
@@ -349,7 +349,7 @@
                       "blackboard": [
                         {
                           "key": "base_attack_speed",
-                          "value": 80,
+                          "value": 40,
                           "valueStr": null
                         },
                         {
@@ -437,7 +437,7 @@
                     "_buffKey": null,
                     "_blackboardKey": "queen_voice_step_in_cycle",
                     "_blackboardKeyFromBb": null,
-                    "_valueToCompare": 2,
+                    "_valueToCompare": 5,
                     "_anotherKeyToCompare": null,
                     "_condType": "EQUALS"
                   }
@@ -487,7 +487,7 @@
                           "blackboard": [
                             {
                               "key": "base_attack_speed",
-                              "value": 80,
+                              "value": 40,
                               "valueStr": null
                             },
                             {
@@ -568,7 +568,7 @@
                           "blackboard": [
                             {
                               "key": "base_damage_scale",
-                              "value": 1.5,
+                              "value": 1.25,
                               "valueStr": null
                             },
                             {
@@ -630,9 +630,9 @@
                       "_buffKey": null,
                       "_blackboardKey": "queen_voice_step_in_cycle",
                       "_blackboardKeyFromBb": null,
-                      "_valueToCompare": 1,
+                      "_valueToCompare": 5,
                       "_anotherKeyToCompare": null,
-                      "_condType": "EQUALS"
+                      "_condType": "LT"
                     },
                     "_succeedNodes": [
                       {
@@ -693,7 +693,7 @@
                               "blackboard": [
                                 {
                                   "key": "base_damage_scale",
-                                  "value": 1.5,
+                                  "value": 1.25,
                                   "valueStr": null
                                 },
                                 {
@@ -790,7 +790,7 @@
                               "blackboard": [
                                 {
                                   "key": "base_attack_speed",
-                                  "value": 80,
+                                  "value": 40,
                                   "valueStr": null
                                 },
                                 {

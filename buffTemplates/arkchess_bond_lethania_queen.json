@@ -74,7 +74,7 @@
               "takeSnapshotWhenExtend": false,
               "templateKey": "arkchess_bond_lethania_queen[timeline]",
               "triggerCnt": 0,
-              "triggerInterval": 5,
+              "triggerInterval": 2,
               "triggerLifeType": "INFINITY",
               "waitFirstTriggerInterval": true
             },

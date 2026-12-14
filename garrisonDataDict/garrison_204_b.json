@@ -8,7 +8,7 @@
     },
     {
       "key": "divide_num",
-      "value": 1,
+      "value": 2,
       "valueStr": null
     },
     {
@@ -18,17 +18,17 @@
     },
     {
       "key": "atk",
-      "value": 0.06,
+      "value": 0.03,
       "valueStr": null
     }
   ],
   "charLevel": 0,
-  "description": "【奥术】每叠加<@autochess.dgreen>1</>层，本干员攻击力<@ba.vup>+6%</>",
+  "description": "【奥术】每叠加<@autochess.dgreen>2</>层，本干员攻击力<@ba.vup>+3%</>",
   "effectType": "GAIN_BUFF",
   "eventEffect": null,
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "作战能力",
   "eventTypeIcon": "icon_battle",
   "eventTypeSmallIcon": "s_icon_battle",
-  "garrisonDesc": "【奥术】每叠加<@autochess.dgreen>1</>层，本干员攻击力<@ba.vup>+6%</>"
+  "garrisonDesc": "【奥术】每叠加<@autochess.dgreen>2</>层，本干员攻击力<@ba.vup>+3%</>"
 }

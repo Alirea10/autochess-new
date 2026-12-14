@@ -28,12 +28,12 @@
     }
   ],
   "charLevel": 0,
-  "description": "<战斗中>核心盟约每叠加<@autochess.dgreen>3</>层，本干员攻击力<@ba.vup>+2%</>\n<战斗中>周围八格每有一名敌人被击倒，使【审判】层数<@ba.vup>+1</>",
+  "description": "<战斗中>核心盟约每叠加<@autochess.dgreen>3</>层，本干员攻击力<@ba.vup>+2%</>\n<战斗中>周围八格每有一名敌人被击倒，使【审判】层数<@ba.vup>+1</>（本特质每场战斗至多叠加<@ba.vup>12</>层）",
   "effectType": "GAIN_BUFF",
   "eventEffect": "map_v079_buff03",
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "作战能力",
   "eventTypeIcon": "icon_battle",
   "eventTypeSmallIcon": "s_icon_battle",
-  "garrisonDesc": "<战斗中>核心盟约每叠加<@autochess.dgreen>3</>层，本干员攻击力<@ba.vup>+2%</>\n<战斗中>周围八格每有一名敌人被击倒，使【审判】层数<@ba.vup>+1</>"
+  "garrisonDesc": "<战斗中>核心盟约每叠加<@autochess.dgreen>3</>层，本干员攻击力<@ba.vup>+2%</>\n<战斗中>周围八格每有一名敌人被击倒，使【审判】层数<@ba.vup>+1</>（本特质每场战斗至多叠加<@ba.vup>12</>层）"
 }

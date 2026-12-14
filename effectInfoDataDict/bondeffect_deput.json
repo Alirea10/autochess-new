@@ -3,7 +3,7 @@
   "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
-  "effectDesc": "所有干员防御力<@ba.vup>+{0:0%}</><@autochess.gray>（受层数影响）</>，再部署时间<@ba.vup>-30%</>\n休整期结束时，使当前所有已激活的盟约层数<@ba.vup>+2</>\n<战场与整备区合计有<@autochess.dgreen>3</>名不同【助力】干员>改为层数<@ba.vup>+6</>\n<达到<@autochess.dgreen>50</>层>所有干员攻击力<@ba.vup>+40%</>\n<达到<@autochess.dgreen>100</>层>所有干员攻击速度<@ba.vup>+40</>\n<每叠加<@autochess.dgreen>20</>层>获得一次<@ba.vup>2</>资金\n<@autochess.gray>（整备区的干员也计入助力）</>",
+  "effectDesc": "所有干员防御力<@ba.vup>+{0:0%}</><@autochess.gray>（受层数影响）</>，再部署时间<@ba.vup>-30%</>\n休整期结束时，使当前所有已激活的盟约层数<@ba.vup>+2</>\n<战场与整备区合计有<@autochess.dgreen>3</>名不同【助力】干员>改为层数<@ba.vup>+4</>\n<达到<@autochess.dgreen>50</>层>所有干员攻击力<@ba.vup>+40%</>\n<达到<@autochess.dgreen>100</>层>所有干员攻击速度<@ba.vup>+40</>\n<每叠加<@autochess.dgreen>20</>层>获得一次<@ba.vup>2</>资金\n<@autochess.gray>（整备区的干员也计入助力）</>",
   "effectId": "bondeffect_deput",
   "effectName": "助力",
   "effectType": "BOND",

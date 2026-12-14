@@ -8,13 +8,13 @@
     },
     {
       "key": "divide_num",
-      "value": 3,
+      "value": 5,
       "valueStr": null
     },
     {
       "key": "bond_id",
       "value": 0,
-      "valueStr": "yanShip,kjeragShip,sargonShip,lateranoShip,victoriaShip,egirShip,kazimierzShip,siracusaShip,ursusShip,rainbowShip,dreamShip,kazdelShip,rhodesShip"
+      "valueStr": "lateranoShip,rainbowShip,dreamShip,kazdelShip,ursusShip,samiShip,rhineShip,leithanienShip,rhodesShip,rimBShip"
     },
     {
       "key": "atk",
@@ -28,12 +28,12 @@
     }
   ],
   "charLevel": 0,
-  "description": "攻击力和生命值+<@ba.vup>40%</>；核心盟约每叠加<@autochess.dgreen>3</>层，本干员攻击力和生命值<@ba.vup>+2%</>",
+  "description": "攻击力和生命值+<@ba.vup>40%</>；核心盟约每叠加<@autochess.dgreen>5</>层，本干员攻击力和生命值<@ba.vup>+2%</>",
   "effectType": "GAIN_BUFF",
   "eventEffect": null,
   "eventType": "IN_BATTLE",
   "eventTypeDesc": "作战能力",
   "eventTypeIcon": "icon_battle",
   "eventTypeSmallIcon": "s_icon_battle",
-  "garrisonDesc": "攻击力和生命值+<@ba.vup>40%</>；核心盟约每叠加<@autochess.dgreen>3</>层，本干员攻击力和生命值<@ba.vup>+2%</>"
+  "garrisonDesc": "攻击力和生命值+<@ba.vup>40%</>；核心盟约每叠加<@autochess.dgreen>5</>层，本干员攻击力和生命值<@ba.vup>+2%</>"
 }

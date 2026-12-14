@@ -33,13 +33,13 @@
     },
     {
       "key": "max_add_count_per_battle",
-      "value": 9,
+      "value": 12,
       "valueStr": null
     },
     {
       "key": "garrison_key",
       "value": 0,
-      "valueStr": "garrison_175_a"
+      "valueStr": "garrison_175_b"
     }
   ],
   "charLevel": 0,

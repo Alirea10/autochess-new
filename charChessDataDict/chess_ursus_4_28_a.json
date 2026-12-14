@@ -1,6 +1,6 @@
 {
   "chessId": "chess_ursus_4_28_a",
-  "desc": "<战斗中>开启技能时，使已激活的【乌萨斯】【精准】层数<@ba.vup>+3</>",
+  "desc": "<战斗中>开启技能时，使已激活的【乌萨斯】【精准】层数<@ba.vup>+3</>（每场战斗至多叠加<@ba.vup>12</>层）",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_171_a"

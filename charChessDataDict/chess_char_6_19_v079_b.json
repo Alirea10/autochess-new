@@ -1,10 +1,11 @@
 {
   "chessId": "chess_char_6_19_v079_b",
-  "desc": "<获得时>自身所属盟约层数<@ba.vup>+16</>（无需激活盟约）\\n<战斗中>【莱塔尼亚】每叠加<@autochess.dgreen>3</>层，本干员攻击力<@ba.vup>+4%</>",
+  "desc": "<获得时>自身所属盟约层数<@ba.vup>+16</>（无需激活盟约）\n<战斗中>【莱塔尼亚】每叠加<@autochess.dgreen>3</>层，本干员攻击力<@ba.vup>+4%</>\n<战斗中>首次部署时，使自身已激活的盟约层数各<@ba.vup>+16</>",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_238_b",
-    "garrison_10305_b"
+    "garrison_10305_b",
+    "garrison_259_b"
   ],
   "isGolden": true,
   "showTag": null,

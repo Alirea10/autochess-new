@@ -4,11 +4,11 @@
     {
       "key": "bond",
       "value": 0,
-      "valueStr": "yanShip,kjeragShip,victoriaShip,sargonShip,ursusShip,kazimierzShip,egirShip,iberiaShip,leithanienShip,siracusaShip"
+      "valueStr": "lateranoShip,rainbowShip,dreamShip,kazdelShip,ursusShip,samiShip,rhineShip,leithanienShip,rhodesShip,rimBShip"
     },
     {
       "key": "count",
-      "value": 40,
+      "value": 20,
       "valueStr": null
     },
     {

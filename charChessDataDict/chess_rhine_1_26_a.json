@@ -1,6 +1,6 @@
 {
   "chessId": "chess_rhine_1_26_a",
-  "desc": "<休整期结束时>使自身已激活的盟约层数<@ba.vup>+2</>",
+  "desc": "<休整期结束时>使已激活的【莱茵生命】层数<@ba.vup>+2</>、【巧匠】层数<@ba.vup>+1</>",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_205_a"

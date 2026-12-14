@@ -4471,8 +4471,6 @@
       "chess_char_1_10_v079_b": "chess_char_1_10_v079_a",
       "chess_char_1_11_v079_a": "chess_char_1_11_v079_a",
       "chess_char_1_11_v079_b": "chess_char_1_11_v079_a",
-      "chess_char_1_12_v079_2_a": "chess_char_1_12_v079_2_a",
-      "chess_char_1_12_v079_2_b": "chess_char_1_12_v079_2_a",
       "chess_char_1_13_v079_2_a": "chess_char_1_13_v079_2_a",
       "chess_char_1_13_v079_2_b": "chess_char_1_13_v079_2_a",
       "chess_char_1_13_v079_a": "chess_char_1_13_v079_a",
@@ -6794,10 +6792,6 @@
           },
           {
             "chessId": "chess_rhodes_3_29_v079_a",
-            "value": 1
-          },
-          {
-            "chessId": "chess_rhodes_4_31_v079_a",
             "value": 1
           },
           {

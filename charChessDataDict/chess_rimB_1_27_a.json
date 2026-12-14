@@ -1,6 +1,6 @@
 {
   "chessId": "chess_rimB_1_27_a",
-  "desc": "<战斗中>开启技能时，使已激活的【雷姆必拓】层数<@ba.vup>+1</>（每场战斗至多<@ba.vup>6</>层）",
+  "desc": "<战斗中>开启技能时，使已激活的【雷姆必拓】层数<@ba.vup>+1</>（每场战斗至多<@ba.vup>4</>层）",
   "equipSlotNum": 2,
   "garrisonIds": [
     "garrison_211_a"

@@ -4,21 +4,31 @@
       {
         "key": "key",
         "value": 0,
-        "valueStr": "act1autochess_bond_eff_scout"
-      },
-      {
-        "key": "atk_per_layer",
-        "value": 0.003,
-        "valueStr": null
-      },
-      {
-        "key": "power_bond_char_cnt",
-        "value": 3,
-        "valueStr": null
+        "valueStr": "arkchess_scout_cap"
       },
       {
         "key": "zero",
         "value": 0,
+        "valueStr": null
+      },
+      {
+        "key": "cap_per_step",
+        "value": 1,
+        "valueStr": null
+      },
+      {
+        "key": "power_bond_stack_cnt",
+        "value": 100,
+        "valueStr": null
+      },
+      {
+        "key": "cap_per_step.stack_step",
+        "value": 0,
+        "valueStr": "cap_step"
+      },
+      {
+        "key": "cap_step",
+        "value": 10,
         "valueStr": null
       }
     ],

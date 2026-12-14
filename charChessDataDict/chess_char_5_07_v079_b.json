@@ -1,9 +1,10 @@
 {
   "chessId": "chess_char_5_07_v079_b",
-  "desc": "<战斗中>部署时使已激活的【突袭】【不屈】层数<@ba.vup>+8</>（每回合至多叠加32层）",
+  "desc": "<战斗中>部署时使已激活的【突袭】层数<@ba.vup>+12</>、【不屈】层数<@ba.vup>+4</>（每场战斗分别至多<@ba.vup>48</>、<@ba.vup>16</>层）",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_10117_b"
+    "garrison_10117_b",
+    "garrison_258_b"
   ],
   "isGolden": true,
   "showTag": null,
