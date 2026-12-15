@@ -13,7 +13,7 @@
   "upgradeNum": 2,
   "trapDuration": -1,
   "effectId": "eff_acarm068",
-  "giveBondId": null,
+  "giveBondId": "rhodesShip",
   "canGiveBond": false,
   "canFuse": false,
   "fuseWith": null,

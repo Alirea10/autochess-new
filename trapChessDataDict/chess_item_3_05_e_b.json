@@ -13,7 +13,7 @@
   "upgradeNum": 0,
   "trapDuration": -1,
   "effectId": "eff_acgarm049",
-  "giveBondId": null,
+  "giveBondId": "kazdelShip",
   "canGiveBond": false,
   "canFuse": false,
   "fuseWith": null,

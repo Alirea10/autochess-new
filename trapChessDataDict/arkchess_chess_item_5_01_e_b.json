@@ -3,7 +3,7 @@
   "charId": "trap_1058_acarm058",
   "chessId": "arkchess_chess_item_5_01_e_b",
   "effectId": "eff_acgarm058",
-  "giveBondId": "ursusShip",
+  "giveBondId": null,
   "isGolden": true,
   "itemType": "EQUIP",
   "purchasePrice": 5,

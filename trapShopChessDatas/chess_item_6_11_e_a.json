@@ -1,6 +1,6 @@
 {
   "goldenItemId": null,
-  "hideInShop": false,
+  "hideInShop": true,
   "iconLevel": 0,
   "itemId": "chess_item_6_11_e_a",
   "itemLevel": 6,

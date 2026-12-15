@@ -6724,6 +6724,79 @@
         }
       },
       "levelDataVersion": "V080",
+      "rewardPoolRules": {
+        "pool_equip_kathe": {
+          "bondIds": [],
+          "excludeIds": [
+            "arkchess_chess_item_6_03_e_a",
+            "arkchess_chess_item_6_05_e_a",
+            "arkchess_chess_item_6_06_e_a",
+            "arkchess_chess_item_6_07_e_a",
+            "arkchess_chess_item_6_10_e_a",
+            "arkchess_chess_item_6_11_e_a",
+            "chess_item_1_01_e_a",
+            "chess_item_2_03_e_a",
+            "chess_item_3_08_e_a",
+            "chess_item_3_09_e_a",
+            "chess_item_4_05_e_a",
+            "chess_item_5_07_e_a",
+            "chess_item_6_04_e_a",
+            "chess_item_6_11_e_a"
+          ],
+          "kind": "equip",
+          "levels": [],
+          "quality": "normal",
+          "source": "all",
+          "visibility": "all",
+          "weight": 1,
+          "weightOverrides": {}
+        },
+        "pool_equip_narant": {
+          "bondIds": [],
+          "excludeIds": [
+            "arkchess_chess_item_6_03_e_a",
+            "arkchess_chess_item_6_05_e_a",
+            "arkchess_chess_item_6_06_e_a",
+            "arkchess_chess_item_6_07_e_a",
+            "arkchess_chess_item_6_10_e_a",
+            "arkchess_chess_item_6_11_e_a",
+            "chess_item_1_01_e_a",
+            "chess_item_2_03_e_a",
+            "chess_item_3_08_e_a",
+            "chess_item_3_09_e_a",
+            "chess_item_4_05_e_a",
+            "chess_item_5_07_e_a",
+            "chess_item_6_04_e_a",
+            "chess_item_6_11_e_a"
+          ],
+          "kind": "equip",
+          "levels": [],
+          "quality": "normal",
+          "source": "all",
+          "visibility": "all",
+          "weight": 1,
+          "weightOverrides": {}
+        },
+        "pool_equip_normal": {
+          "bondIds": [],
+          "excludeIds": [
+            "arkchess_chess_item_6_03_e_a",
+            "arkchess_chess_item_6_05_e_a",
+            "arkchess_chess_item_6_06_e_a",
+            "arkchess_chess_item_6_07_e_a",
+            "arkchess_chess_item_6_10_e_a",
+            "arkchess_chess_item_6_11_e_a",
+            "chess_item_6_04_e_a"
+          ],
+          "kind": "equip",
+          "levels": [],
+          "quality": "normal",
+          "source": "all",
+          "visibility": "all",
+          "weight": 1,
+          "weightOverrides": {}
+        }
+      },
       "rewardPools": {
         "pool_chess_shop_5_reward": [
           {
@@ -6823,6 +6896,878 @@
           {
             "chessId": "chess_item_1_04_e_a",
             "value": 1
+          }
+        ],
+        "pool_equip_kathe": [
+          {
+            "chessId": "arkchess_chess_item_3_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_3_12_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_4_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_4_05_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_4_08_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_4_10_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_5_01_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_5_07_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_5_08_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_6_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_1_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_1_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_1_04_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_1_05_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_1_06_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_1_07_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_01_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_04_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_05_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_06_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_07_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_08_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_09_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_10_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_01_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_04_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_05_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_06_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_07_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_10_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_11_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_12_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_13_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_14_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_15_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_16_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_01_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_04_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_06_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_07_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_08_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_09_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_10_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_11_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_12_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_13_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_14_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_15_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_01_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_04_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_05_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_06_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_08_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_09_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_10_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_11_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_12_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_6_01_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_6_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_6_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_6_07_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_6_09_e_a",
+            "value": 1
+          }
+        ],
+        "pool_equip_narant": [
+          {
+            "chessId": "arkchess_chess_item_3_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_3_12_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_4_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_4_05_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_4_08_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_4_10_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_5_01_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_5_07_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_5_08_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_6_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_1_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_1_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_1_04_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_1_05_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_1_06_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_1_07_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_01_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_04_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_05_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_06_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_07_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_08_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_09_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_10_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_01_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_04_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_05_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_06_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_07_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_10_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_11_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_12_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_13_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_14_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_15_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_16_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_01_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_04_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_06_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_07_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_08_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_09_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_10_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_11_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_12_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_13_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_14_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_15_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_01_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_04_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_05_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_06_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_08_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_09_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_10_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_11_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_12_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_6_01_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_6_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_6_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_6_07_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_6_09_e_a",
+            "value": 1
+          }
+        ],
+        "pool_equip_normal": [
+          {
+            "chessId": "arkchess_chess_item_3_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_3_12_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_4_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_4_05_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_4_08_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_4_10_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_5_01_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_5_07_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_5_08_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "arkchess_chess_item_6_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_1_01_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_1_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_1_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_1_04_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_1_05_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_1_06_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_1_07_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_01_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_04_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_05_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_06_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_07_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_08_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_09_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_2_10_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_01_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_04_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_05_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_06_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_07_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_08_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_09_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_10_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_11_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_12_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_13_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_14_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_15_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_3_16_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_01_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_04_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_05_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_06_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_07_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_08_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_09_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_10_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_11_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_12_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_13_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_14_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_4_15_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_01_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_04_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_05_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_06_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_07_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_08_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_09_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_10_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_11_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_5_12_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_6_01_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_6_02_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_6_03_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_6_07_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_6_09_e_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_item_6_11_e_a",
+            "value": 1
+          }
+        ],
+        "pool_equip_pepe": [
+          {
+            "chessId": "chess_item_1_03_e_a",
+            "value": 100
+          },
+          {
+            "chessId": "chess_item_2_04_e_a",
+            "value": 100
           }
         ]
       },
