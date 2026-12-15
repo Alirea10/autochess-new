@@ -1,0 +1,17 @@
+{
+  "backupCharId": "chess_char_5_31_a",
+  "backupCharPotRank": 0,
+  "backupCharSkillIndex": 0,
+  "backupCharUniEquipId": null,
+  "backupTmplId": null,
+  "charId": "char_4091_ulika",
+  "chessId": "chess_char_5_31_a",
+  "chessLevel": 5,
+  "chessType": "PRESET",
+  "defaultSkillIndex": 0,
+  "defaultUniEquipId": null,
+  "goldenChessId": "chess_char_5_31_b",
+  "isHidden": false,
+  "shopLevelSortId": 31,
+  "tmplId": null
+}

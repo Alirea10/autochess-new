@@ -1,0 +1,19 @@
+{
+  "chessId": "chess_char_5_31_a",
+  "desc": "购买价格更低，需要4名才能合成精锐，精锐后获得两个变形同构体",
+  "equipSlotNum": 2,
+  "garrisonIds": [
+    "garrison_10018_a"
+  ],
+  "isGolden": false,
+  "showTag": null,
+  "status": {
+    "charLevel": 1,
+    "equipLevel": 0,
+    "evolvePhase": "PHASE_0",
+    "favorPoint": 0,
+    "skillLevel": 4
+  },
+  "upgradeChessId": "chess_char_5_31_b",
+  "upgradeNum": 4
+}

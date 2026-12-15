@@ -1,0 +1,19 @@
+{
+  "chessId": "chess_char_5_31_b",
+  "desc": "<获得时>获得两个“变形同构体\"",
+  "equipSlotNum": 2,
+  "garrisonIds": [
+    "garrison_76_b"
+  ],
+  "isGolden": true,
+  "showTag": null,
+  "status": {
+    "charLevel": 30,
+    "equipLevel": 0,
+    "evolvePhase": "PHASE_0",
+    "favorPoint": 0,
+    "skillLevel": 7
+  },
+  "upgradeChessId": null,
+  "upgradeNum": 0
+}
