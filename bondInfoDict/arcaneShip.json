@@ -43,7 +43,7 @@
     "chess_dream_6_41_a",
     "chess_dream_6_41_b"
   ],
-  "desc": "【奥术】干员造成伤害时，额外附加一次一定攻击力的<@ba.vup>法术伤害</><@autochess.gray>（受层数影响）</>\n<在场<@autochess.dgreen>3</>名不同【奥术】干员>场上所有敌人每次受到伤害时<@ba.vup>法术抗性降低</><@autochess.gray>（上限受层数影响）</>；【奥术】干员攻击范围内敌人的隐匿效果<@ba.vup>失效</>",
+  "desc": "【奥术】干员造成伤害时，额外附加一次一定攻击力的<@ba.vup>法术伤害</><@autochess.gray>（受层数影响）</>\n<在场<@autochess.dgreen>3</>名不同【奥术】干员>场上所有敌人每次受到伤害时<@ba.vup>法术抗性降低</><@autochess.gray>（上限受层数影响）</>；【奥术】干员攻击范围内敌人的隐匿效果<@ba.vup>失效</>\n<@ba.acrem>转职装备：奥术法阵</>",
   "effectId": "bondeffect_arcane",
   "iconId": "icon_arcaneShip",
   "isActiveInDeck": false,

@@ -8,7 +8,7 @@
   "activeType": "BATTLE",
   "bondId": "suntShip",
   "chessIdList": [],
-  "desc": "<在场<@autochess.dgreen>2</>名精锐状态的干员>精锐状态的干员攻击力<@ba.vup>+30%</>\n<在场<@autochess.dgreen>5</>名精锐状态的干员>精锐状态的干员技力消耗<@ba.vup>-30%</>\n<@ba.acrem>（所有干员的精锐状态均可激活盟约）</>",
+  "desc": "<在场<@autochess.dgreen>2</>名精锐状态的干员>精锐状态的干员攻击力<@ba.vup>+30%</>\n<在场<@autochess.dgreen>5</>名精锐状态的干员>精锐状态的干员技力消耗<@ba.vup>-30%</>\n<@ba.acrem>（所有干员的精锐状态均可激活盟约）</>\n<@ba.acrem>转职装备：无</>",
   "effectId": "bondeffect_sunt",
   "iconId": "icon_suntShip",
   "isActiveInDeck": false,

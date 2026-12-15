@@ -31,7 +31,7 @@
     "chess_char_4_16_v079_a",
     "chess_char_4_16_v079_b"
   ],
-  "desc": "<@ba.vup>地面干员</>被击倒时，有概率立即<@ba.vup>重新部署</><@autochess.gray>（受层数影响）</>\n<在场<@autochess.dgreen>3</>名不同【不屈】干员><@ba.vup>地面干员</>被击倒时使场上所有干员<@ba.vup>技力+5</>",
+  "desc": "<@ba.vup>地面干员</>被击倒时，有概率立即<@ba.vup>重新部署</><@autochess.gray>（受层数影响）</>\n<在场<@autochess.dgreen>3</>名不同【不屈】干员><@ba.vup>地面干员</>被击倒时使场上所有干员<@ba.vup>技力+5</>\n<@ba.acrem>转职装备：不屈弹射器</>",
   "effectId": "bondeffect_indom",
   "iconId": "icon_indomShip",
   "isActiveInDeck": false,

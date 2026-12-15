@@ -32,7 +32,7 @@
     "chess_char_5_21_v079_a",
     "chess_char_5_21_v079_b"
   ],
-  "desc": "<每叠加<@autochess.dgreen>10</>层>获得一次<@ba.vup>2</>资金\n<首次达到<@autochess.dgreen>80</>层>所有【远见】干员购买价格<@ba.vup>永久-1</>资金\n<首次达到<@autochess.dgreen>150</>层>所有【远见】干员购买价格<@ba.vup>额外永久-1</>资金\n<@autochess.gray>（整备区的【远见】干员也可用于激活盟约）</>",
+  "desc": "<每叠加<@autochess.dgreen>10</>层>获得一次<@ba.vup>2</>资金\n<首次达到<@autochess.dgreen>80</>层>所有【远见】干员购买价格<@ba.vup>永久-1</>资金\n<首次达到<@autochess.dgreen>150</>层>所有【远见】干员购买价格<@ba.vup>额外永久-1</>资金\n<@autochess.gray>（整备区的【远见】干员也可用于激活盟约）</>\n<@ba.acrem>转职装备：无</>",
   "effectId": "bondeffect_visi",
   "iconId": "icon_visiShip",
   "isActiveInDeck": false,

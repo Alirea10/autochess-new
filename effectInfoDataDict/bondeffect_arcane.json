@@ -3,7 +3,7 @@
   "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
-  "effectDesc": "【奥术】干员造成伤害时额外附加一次<@ba.vup>{0:0%}</><@ba.acrem>（受层数影响）</>攻击力的法术伤害\n<在场<@ba.vup>3</>名不同【奥术】干员>场上所有敌人每次受到伤害时法术抗性-1（至多<@ba.vup>{1:0}</>）<@ba.acrem>（受层数影响）</>；【奥术】干员攻击范围内的敌人<$ba.invisible>隐匿</>效果失效",
+  "effectDesc": "【奥术】干员造成伤害时额外附加一次<@ba.vup>{0:0%}</><@ba.acrem>（受层数影响）</>攻击力的法术伤害\n<在场<@ba.vup>3</>名不同【奥术】干员>场上所有敌人每次受到伤害时法术抗性-1（至多<@ba.vup>{1:0}</>）<@ba.acrem>（受层数影响）</>；【奥术】干员攻击范围内的敌人<$ba.invisible>隐匿</>效果失效\n<@ba.acrem>转职装备：奥术法阵</>",
   "effectId": "bondeffect_arcane",
   "effectName": "奥术",
   "effectType": "BOND",

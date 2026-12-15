@@ -19,7 +19,7 @@
     "chess_rhodes_3_29_v079_a",
     "chess_rhodes_3_29_v079_b"
   ],
-  "desc": "干员的“获得时”类特质每次<@ba.vup>触发2次</>\n<达到<@autochess.dgreen>100</>层>“获得时”类特质每次<@ba.vup>触发3次</>\n<@autochess.gray>（整备区的【投资人】干员也可用于激活盟约）</>",
+  "desc": "干员的“获得时”类特质每次<@ba.vup>触发2次</>\n<达到<@autochess.dgreen>100</>层>“获得时”类特质每次<@ba.vup>触发3次</>\n<@autochess.gray>（整备区的【投资人】干员也可用于激活盟约）</>\n<@ba.acrem>转职装备：无</>",
   "effectId": "bondeffect_invest",
   "iconId": "icon_investShip",
   "isActiveInDeck": false,

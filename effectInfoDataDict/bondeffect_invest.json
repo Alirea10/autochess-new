@@ -3,7 +3,7 @@
   "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
-  "effectDesc": "干员的“获得时”类特质每次触发2次\n<达到<@ba.vup>100</>层>“获得时”类特质每次触发3次\n整备区的【投资人】干员也可用于激活盟约",
+  "effectDesc": "干员的“获得时”类特质每次触发2次\n<达到<@ba.vup>100</>层>“获得时”类特质每次触发3次\n整备区的【投资人】干员也可用于激活盟约\n<@ba.acrem>转职装备：无</>",
   "effectId": "bondeffect_invest",
   "effectName": "投资人",
   "effectType": "BOND",

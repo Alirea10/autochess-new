@@ -25,7 +25,7 @@
     "chess_rainbow_4_28_b",
     "chess_rainbow_4_28_a"
   ],
-  "desc": "【彩虹小队】干员的攻击力提升<@autochess.gray>（受层数影响）</>、防御力提升<@autochess.gray>（受层数影响）</>。\n<在场<@autochess.dgreen>5</>名不同【彩虹小队】干员>攻击为目标施加持续<@ba.vup>2</>秒的脆弱，脆弱效果<@autochess.gray>（受层数影响）</>。",
+  "desc": "【彩虹小队】干员的攻击力提升<@autochess.gray>（受层数影响）</>、防御力提升<@autochess.gray>（受层数影响）</>。\n<在场<@autochess.dgreen>5</>名不同【彩虹小队】干员>攻击为目标施加持续<@ba.vup>2</>秒的脆弱，脆弱效果<@autochess.gray>（受层数影响）</>。\n<@ba.acrem>转职装备：防暴盾</>",
   "descParamBaseList": [
     "base_atk",
     "base_def",

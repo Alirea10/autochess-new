@@ -3,7 +3,7 @@
   "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
-  "effectDesc": "战斗开始时，每名【萨米】干员使自身所属盟约的层数随机变化，下限为<@ba.vdown>-30</>层，上限为<@ba.vup>15</>层＋<@ba.vup>5</>层×在场不同【萨米】干员人数。",
+  "effectDesc": "战斗开始时，每名【萨米】干员使自身所属盟约的层数随机变化，下限为<@ba.vdown>-30</>层，上限为<@ba.vup>15</>层＋<@ba.vup>5</>层×在场不同【萨米】干员人数。\n<@ba.acrem>转职装备：雪祀之衣</>",
   "effectId": "bondeffect_sami",
   "effectName": "萨米",
   "effectType": "BOND",
