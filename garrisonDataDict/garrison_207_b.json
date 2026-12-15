@@ -10,6 +10,11 @@
       "key": "count",
       "value": 1,
       "valueStr": null
+    },
+    {
+      "key": "conditionkey",
+      "value": 0,
+      "valueStr": "character_target_inboard"
     }
   ],
   "charLevel": 0,
