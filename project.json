@@ -5238,9 +5238,9 @@
         "bondPhaseCountList": [],
         "descParamInfos": [
           {
-            "descParamBase": "base_ammo_percent",
+            "descParamBase": "base_attack",
             "descParamMax": 0,
-            "descParamPerStack": "ammo_percent_per_stack"
+            "descParamPerStack": "attack_per_layer"
           }
         ],
         "phaseType": "STACK_COUNT"
