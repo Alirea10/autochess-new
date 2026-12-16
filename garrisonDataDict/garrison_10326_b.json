@@ -1,0 +1,24 @@
+{
+  "battleRuneKey": "env_gbuff_new_with_verify",
+  "blackboard": [
+    {
+      "key": "key",
+      "value": 0,
+      "valueStr": "laterano.makoto.attach.b"
+    },
+    {
+      "key": "garrison_key",
+      "value": 0,
+      "valueStr": "garrison_10326_b"
+    }
+  ],
+  "charLevel": 0,
+  "description": "<战斗中>每次本体与替身切换时，【拉特兰】每有<@autochess.dgreen>5</>层，自身造成的伤害就提高<@ba.vup>20%</>（每场战斗累计至多提高<@ba.vup>200%</>）",
+  "effectType": "GAIN_BUFF",
+  "eventEffect": null,
+  "eventType": "IN_BATTLE",
+  "eventTypeDesc": "作战能力",
+  "eventTypeIcon": "icon_battle",
+  "eventTypeSmallIcon": "s_icon_battle",
+  "garrisonDesc": "<战斗中>每次本体与替身切换时，【拉特兰】每有<@autochess.dgreen>5</>层，自身造成的伤害就提高<@ba.vup>20%</>（每场战斗累计至多提高<@ba.vup>200%</>）"
+}

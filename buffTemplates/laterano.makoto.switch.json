@@ -1,0 +1,171 @@
+{
+  "templateKey": "laterano.makoto.switch",
+  "effectKey": "",
+  "onEventPriority": "DEFAULT",
+  "eventToActions": {
+    "ON_BUFF_START": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AssignCurrentModeToBlackboard, Assembly-CSharp",
+        "_blackbaordKey": "current_mode",
+        "_targetType": "BUFF_OWNER"
+      },
+      {
+        "_abilityName": "",
+        "_addParamKey": null,
+        "_dividedParamKey": null,
+        "_finalAbs": false,
+        "_finalCeil": false,
+        "_finalFloor": false,
+        "_finalRound": false,
+        "_inputKey": "current_mode",
+        "_maxValueKey": "one",
+        "_minusParamKey": null,
+        "_minValueKey": null,
+        "_multiplyParamKey": null,
+        "_outputKey": "previous_standin",
+        "_useAbilityBlackboard": false,
+        "_useRemainder": false,
+        "$type": "Torappu.Battle.Action.Nodes+CalculateBlackboardValueViaParams, Assembly-CSharp"
+      }
+    ],
+    "ON_UNIT_SWITCH_MODE": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AssignCurrentModeToBlackboard, Assembly-CSharp",
+        "_blackbaordKey": "current_mode",
+        "_targetType": "BUFF_OWNER"
+      },
+      {
+        "_abilityName": "",
+        "_addParamKey": null,
+        "_dividedParamKey": null,
+        "_finalAbs": false,
+        "_finalCeil": false,
+        "_finalFloor": false,
+        "_finalRound": false,
+        "_inputKey": "current_mode",
+        "_maxValueKey": "one",
+        "_minusParamKey": null,
+        "_minValueKey": null,
+        "_multiplyParamKey": null,
+        "_outputKey": "current_standin",
+        "_useAbilityBlackboard": false,
+        "_useRemainder": false,
+        "$type": "Torappu.Battle.Action.Nodes+CalculateBlackboardValueViaParams, Assembly-CSharp"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+FilterByBlackboardValue, Assembly-CSharp",
+        "_targetType": "BUFF_OWNER",
+        "_anotherBuff": false,
+        "_buffKey": null,
+        "_blackboardKey": "current_standin",
+        "_valueToCompare": 0,
+        "_anotherKeyToCompare": "previous_standin",
+        "_condType": "EQUALS",
+        "_blackboardKeyFromBb": null
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+IfNot, Assembly-CSharp"
+      },
+      {
+        "_abilityName": "",
+        "_addParamKey": null,
+        "_dividedParamKey": null,
+        "_finalAbs": false,
+        "_finalCeil": false,
+        "_finalFloor": false,
+        "_finalRound": false,
+        "_inputKey": "current_mode",
+        "_maxValueKey": "one",
+        "_minusParamKey": null,
+        "_minValueKey": null,
+        "_multiplyParamKey": null,
+        "_outputKey": "previous_standin",
+        "_useAbilityBlackboard": false,
+        "_useRemainder": false,
+        "$type": "Torappu.Battle.Action.Nodes+CalculateBlackboardValueViaParams, Assembly-CSharp"
+      },
+      {
+        "_assignAllPlayerIndex": false,
+        "_assignCurrentMaxBond": false,
+        "_bondBlackboardKey": "none",
+        "_bondId": "lateranoShip",
+        "_byPosition": false,
+        "_checkDiffWithOldStoreCnt": false,
+        "_keyToStoreCnt": "bond_stack_cnt",
+        "_target": "BUFF_OWNER",
+        "$type": "Torappu.Battle.Action.Nodes+AutoChessAssignBondStackCntToBB, Assembly-CSharp",
+        "_playerIndexBBKey": "autochess_player_index"
+      },
+      {
+        "_abilityName": "",
+        "_addParamKey": null,
+        "_dividedParamKey": "divide_num",
+        "_finalAbs": false,
+        "_finalCeil": false,
+        "_finalFloor": true,
+        "_finalRound": false,
+        "_inputKey": "bond_stack_cnt",
+        "_maxValueKey": null,
+        "_minusParamKey": null,
+        "_minValueKey": null,
+        "_multiplyParamKey": null,
+        "_outputKey": "switch_gain",
+        "_useAbilityBlackboard": false,
+        "_useRemainder": false,
+        "$type": "Torappu.Battle.Action.Nodes+CalculateBlackboardValueViaParams, Assembly-CSharp"
+      },
+      {
+        "_abilityName": "",
+        "_addParamKey": "bonus_stacks",
+        "_dividedParamKey": null,
+        "_finalAbs": false,
+        "_finalCeil": false,
+        "_finalFloor": false,
+        "_finalRound": false,
+        "_inputKey": "switch_gain",
+        "_maxValueKey": "max_bonus_stacks",
+        "_minusParamKey": null,
+        "_minValueKey": null,
+        "_multiplyParamKey": null,
+        "_outputKey": "bonus_stacks",
+        "_useAbilityBlackboard": false,
+        "_useRemainder": false,
+        "$type": "Torappu.Battle.Action.Nodes+CalculateBlackboardValueViaParams, Assembly-CSharp"
+      },
+      {
+        "_abilityName": "",
+        "_addParamKey": "one",
+        "_dividedParamKey": null,
+        "_finalAbs": false,
+        "_finalCeil": false,
+        "_finalFloor": false,
+        "_finalRound": false,
+        "_inputKey": "bonus_stacks",
+        "_maxValueKey": null,
+        "_minusParamKey": null,
+        "_minValueKey": null,
+        "_multiplyParamKey": "damage_scale_per_stack",
+        "_outputKey": "damage_scale",
+        "_useAbilityBlackboard": false,
+        "_useRemainder": false,
+        "$type": "Torappu.Battle.Action.Nodes+CalculateBlackboardValueViaParams, Assembly-CSharp"
+      }
+    ],
+    "ON_OUTPUT_DAMAGE": [
+      {
+        "_applyWayFilter": "NONE",
+        "_cachedDeltaValueToBBKey": "",
+        "_customKey": "damage_scale",
+        "_damageMask": "NONE",
+        "_filterApplyWay": false,
+        "_filterDamageType": false,
+        "_filterModifierKey": false,
+        "_isOneMinus": false,
+        "_isStackable": false,
+        "_isValidStackCnt": false,
+        "_modifierKey": "",
+        "$type": "Torappu.Battle.Action.Nodes+DamageScale, Assembly-CSharp"
+      }
+    ]
+  }
+}

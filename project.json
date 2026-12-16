@@ -4809,6 +4809,8 @@
       "chess_kazdel_3_27_b": "chess_kazdel_3_27_a",
       "chess_kazdel_6_32_a": "chess_kazdel_6_32_a",
       "chess_kazdel_6_32_b": "chess_kazdel_6_32_a",
+      "chess_laterano_5_42_a": "chess_laterano_5_42_a",
+      "chess_laterano_5_42_b": "chess_laterano_5_42_a",
       "chess_leithanien_3_31_v079_a": "chess_leithanien_3_31_v079_a",
       "chess_leithanien_3_31_v079_b": "chess_leithanien_3_31_v079_a",
       "chess_leithanien_3_32_a": "chess_leithanien_3_32_a",
@@ -6855,6 +6857,10 @@
           },
           {
             "chessId": "chess_judgement_5_41_a",
+            "value": 1
+          },
+          {
+            "chessId": "chess_laterano_5_42_a",
             "value": 1
           },
           {

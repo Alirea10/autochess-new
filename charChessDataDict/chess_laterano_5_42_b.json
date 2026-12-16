@@ -1,0 +1,19 @@
+{
+  "chessId": "chess_laterano_5_42_b",
+  "desc": "<战斗中>每次本体与替身切换时，【拉特兰】每有<@autochess.dgreen>5</>层，自身造成的伤害就提高<@ba.vup>20%</>（每场战斗累计至多提高<@ba.vup>200%</>）",
+  "equipSlotNum": 2,
+  "garrisonIds": [
+    "garrison_10326_b"
+  ],
+  "isGolden": true,
+  "showTag": null,
+  "status": {
+    "charLevel": 60,
+    "equipLevel": 1,
+    "evolvePhase": "PHASE_2",
+    "favorPoint": 0,
+    "skillLevel": 7
+  },
+  "upgradeChessId": null,
+  "upgradeNum": 0
+}
