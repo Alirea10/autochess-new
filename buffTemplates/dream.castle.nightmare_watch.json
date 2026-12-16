@@ -1,0 +1,141 @@
+{
+  "templateKey": "dream.castle.nightmare_watch",
+  "effectKey": "",
+  "onEventPriority": "DEFAULT",
+  "eventToActions": {
+    "ON_BUFF_ENABLE": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalCombo, Assembly-CSharp",
+        "_abnormalCombo": "SLEEPING",
+        "_targetType": "BUFF_OWNER",
+        "_isUnset": false,
+        "_strictCombo": true
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+TriggerBuff, Assembly-CSharp",
+        "_force": true,
+        "_triggerDerivedBuffs": false
+      }
+    ],
+    "ON_ABNORMAL_FLAG_DIRTY": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+IsBlackboardZero, Assembly-CSharp",
+        "_var": "dream_converting_sleep",
+        "_noVarShowWarning": true
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+TriggerBuff, Assembly-CSharp",
+        "_force": true,
+        "_triggerDerivedBuffs": false
+      }
+    ],
+    "ON_BUFF_TRIGGER": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AssignValueToBB, Assembly-CSharp",
+        "_assignString": false,
+        "_blackboardKey": "dream_converting_sleep",
+        "_copyFromKey": null,
+        "_value": 1,
+        "_blackboardSource": "CURRENT",
+        "_keySource": "CONSTANT",
+        "_keyTargetType": "TARGET"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+FinishDerivedBuff, Assembly-CSharp",
+        "_updateOverrideMap": true
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
+        "_conditionNode": {
+          "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalCombo, Assembly-CSharp",
+          "_abnormalCombo": "SLEEPING",
+          "_targetType": "BUFF_OWNER",
+          "_isUnset": false,
+          "_strictCombo": true
+        },
+        "_succeedNodes": [
+          {
+            "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalComboImmune, Assembly-CSharp",
+            "_abnormalCombo": "NIGHTMARE",
+            "_targetType": "BUFF_OWNER",
+            "_isUnset": true
+          },
+          {
+            "$type": "Torappu.Battle.Action.Nodes+CreateBuff, Assembly-CSharp",
+            "_buff": {
+              "attributes": {
+                "abnormalAntis": [],
+                "abnormalComboImmunes": [
+                  "SLEEPING"
+                ],
+                "abnormalCombos": [
+                  "NIGHTMARE"
+                ],
+                "abnormalFlags": [],
+                "abnormalImmunes": [],
+                "attributeModifiers": []
+              },
+              "audioSignal": null,
+              "blackboard": [],
+              "buffKey": "dream.castle.nightmare",
+              "clearAllStackCntWhenTimeUp": false,
+              "disableOverride": false,
+              "durationKey": null,
+              "enableInitDirectionFromSource": false,
+              "firstTriggerInterval": -1,
+              "independentCharacterSource": false,
+              "isDamageMissable": false,
+              "isDurableBuff": false,
+              "isFreezable": false,
+              "isLevitatable": false,
+              "isSilenceable": false,
+              "isStunnable": false,
+              "lifeTime": 0,
+              "lifeTimeType": "INFINITY",
+              "loadFromDB": false,
+              "maxStackCnt": 1,
+              "maxValidStackCnt": -1,
+              "onEventPriority": "DEFAULT",
+              "overrideEffectKey": null,
+              "overrideKey": null,
+              "overrideOnEventPriority": false,
+              "overrideType": "UNIQUE",
+              "priority": -1,
+              "priorityBBKeys": [],
+              "refreshRemainingTimeWhenStackMax": false,
+              "statusResistable": "NO",
+              "stripBlackboardParamsWithBuffKey": false,
+              "takeSnapshotWhenExtend": false,
+              "templateKey": "empty",
+              "triggerCnt": 0,
+              "triggerInterval": -1,
+              "triggerLifeType": "IMMEDIATELY",
+              "waitFirstTriggerInterval": true
+            },
+            "_buffOwner": "BUFF_OWNER",
+            "_finishDerivedBuffIfParentFinish": true,
+            "_hookEffectKeyFromSourceProjectile": false,
+            "_inherateSourceProjectileFromParentBuff": false,
+            "_isDerivedBuff": true,
+            "_specialBuffSource": "BUFF_OWNER",
+            "_useSpecialBuffSource": true
+          }
+        ],
+        "_failNodes": []
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AlwaysNext, Assembly-CSharp"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AssignValueToBB, Assembly-CSharp",
+        "_assignString": false,
+        "_blackboardKey": "dream_converting_sleep",
+        "_copyFromKey": null,
+        "_value": 0,
+        "_blackboardSource": "CURRENT",
+        "_keySource": "CONSTANT",
+        "_keyTargetType": "TARGET"
+      }
+    ]
+  }
+}

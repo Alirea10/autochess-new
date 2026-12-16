@@ -119,9 +119,25 @@
                         "attributeModifiers": []
                       },
                       "audioSignal": null,
-                      "blackboard": [],
+                      "blackboard": [
+                        {
+                          "key": "dream_mark_bonus",
+                          "value": 0.15,
+                          "valueStr": null
+                        },
+                        {
+                          "key": "dream_mark_sleep_multiplier",
+                          "value": 3,
+                          "valueStr": null
+                        },
+                        {
+                          "key": "dream_mark_neutral_scale",
+                          "value": 1,
+                          "valueStr": null
+                        }
+                      ],
                       "buffKey": "dream.castle.mark",
-                      "clearAllStackCntWhenTimeUp": false,
+                      "clearAllStackCntWhenTimeUp": true,
                       "disableOverride": false,
                       "durationKey": null,
                       "enableInitDirectionFromSource": false,
@@ -136,20 +152,20 @@
                       "lifeTime": 5,
                       "lifeTimeType": "LIMITED",
                       "loadFromDB": false,
-                      "maxStackCnt": 1,
+                      "maxStackCnt": 3,
                       "maxValidStackCnt": -1,
                       "onEventPriority": "DEFAULT",
                       "overrideEffectKey": null,
                       "overrideKey": null,
                       "overrideOnEventPriority": false,
-                      "overrideType": "UNIQUE",
+                      "overrideType": "STACK",
                       "priority": -1,
                       "priorityBBKeys": [],
                       "refreshRemainingTimeWhenStackMax": true,
                       "statusResistable": "AUTOMATIC",
                       "stripBlackboardParamsWithBuffKey": false,
                       "takeSnapshotWhenExtend": false,
-                      "templateKey": "empty",
+                      "templateKey": "dream.castle.mark",
                       "triggerCnt": 0,
                       "triggerInterval": -1,
                       "triggerLifeType": "IMMEDIATELY",

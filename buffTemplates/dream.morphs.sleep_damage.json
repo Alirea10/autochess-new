@@ -5,6 +5,28 @@
   "eventToActions": {
     "ON_SKILL_CAST_SUCCEED": [
       {
+        "$type": "Torappu.Battle.Action.Nodes+AssignValueToBB, Assembly-CSharp",
+        "_assignString": false,
+        "_blackboardKey": "dream_mark_member_count",
+        "_copyFromKey": null,
+        "_value": 3,
+        "_blackboardSource": "CURRENT",
+        "_keySource": "CONSTANT",
+        "_keyTargetType": "TARGET"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AutoChessAssignBondCharCntToBB, Assembly-CSharp",
+        "_target": "BUFF_OWNER",
+        "_getPlayerIndexFormBB": false,
+        "_playerIndexBBKey": "autochess_player_index",
+        "_bondId": "dreamShip",
+        "_keyToStoreCnt": "dream_present_members",
+        "_filterCount": true,
+        "_keyToCompare": "dream_mark_member_count",
+        "_condType": "GE",
+        "_useMaxBondCharCntInCurArea": false
+      },
+      {
         "$type": "Torappu.Battle.Action.Nodes+AddCharacterSharedBlackboard, Assembly-CSharp",
         "_target": "BUFF_OWNER",
         "_isStringBB": false,

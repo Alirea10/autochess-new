@@ -7,10 +7,36 @@
       {
         "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
         "_conditionNode": {
-          "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalCombo, Assembly-CSharp",
-          "_abnormalCombo": "SLEEPING",
-          "_targetType": "BUFF_OWNER",
-          "_isUnset": false
+          "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
+          "_conditionNode": {
+            "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalCombo, Assembly-CSharp",
+            "_abnormalCombo": "SLEEPING",
+            "_targetType": "BUFF_OWNER",
+            "_isUnset": false,
+            "_strictCombo": true
+          },
+          "_succeedNodes": [],
+          "_failNodes": [
+            {
+              "$type": "Torappu.Battle.Action.Nodes+CheckContainsBuff, Assembly-CSharp",
+              "_buffKeys": [
+                "dream.castle.nightmare"
+              ],
+              "_buffSourceType": "BUFF_SOURCE",
+              "_checkBuffSource": false,
+              "_checkSourceHost": false,
+              "_loadFromBlackboard": false,
+              "_targetType": "BUFF_OWNER",
+              "isAND": true
+            },
+            {
+              "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalCombo, Assembly-CSharp",
+              "_abnormalCombo": "NIGHTMARE",
+              "_targetType": "BUFF_OWNER",
+              "_isUnset": false,
+              "_strictCombo": true
+            }
+          ]
         },
         "_succeedNodes": [
           {
@@ -42,10 +68,36 @@
       {
         "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
         "_conditionNode": {
-          "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalCombo, Assembly-CSharp",
-          "_abnormalCombo": "SLEEPING",
-          "_targetType": "BUFF_OWNER",
-          "_isUnset": false
+          "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
+          "_conditionNode": {
+            "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalCombo, Assembly-CSharp",
+            "_abnormalCombo": "SLEEPING",
+            "_targetType": "BUFF_OWNER",
+            "_isUnset": false,
+            "_strictCombo": true
+          },
+          "_succeedNodes": [],
+          "_failNodes": [
+            {
+              "$type": "Torappu.Battle.Action.Nodes+CheckContainsBuff, Assembly-CSharp",
+              "_buffKeys": [
+                "dream.castle.nightmare"
+              ],
+              "_buffSourceType": "BUFF_SOURCE",
+              "_checkBuffSource": false,
+              "_checkSourceHost": false,
+              "_loadFromBlackboard": false,
+              "_targetType": "BUFF_OWNER",
+              "isAND": true
+            },
+            {
+              "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalCombo, Assembly-CSharp",
+              "_abnormalCombo": "NIGHTMARE",
+              "_targetType": "BUFF_OWNER",
+              "_isUnset": false,
+              "_strictCombo": true
+            }
+          ]
         },
         "_succeedNodes": [
           {
@@ -114,6 +166,21 @@
         "_targetType": "BUFF_OWNER",
         "_isUnset": false,
         "_strictCombo": true
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+IsBlackboardZero, Assembly-CSharp",
+        "_var": "dream_was_sleeping",
+        "_noVarShowWarning": true
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AssignValueToBB, Assembly-CSharp",
+        "_assignString": false,
+        "_blackboardKey": "dream_was_sleeping",
+        "_copyFromKey": null,
+        "_value": 1,
+        "_blackboardSource": "CURRENT",
+        "_keySource": "CONSTANT",
+        "_keyTargetType": "TARGET"
       },
       {
         "$type": "Torappu.Battle.Action.Nodes+CheckUnitAlive, Assembly-CSharp",

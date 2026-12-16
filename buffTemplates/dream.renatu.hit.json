@@ -48,10 +48,28 @@
         "_ownerType": "MODIFIER_TARGET"
       },
       {
-        "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalComboImmune, Assembly-CSharp",
-        "_abnormalCombo": "SLEEPING",
-        "_targetType": "MODIFIER_TARGET",
-        "_isUnset": true
+        "$type": "Torappu.Battle.Action.Nodes+IfElse, Assembly-CSharp",
+        "_conditionNode": {
+          "$type": "Torappu.Battle.Action.Nodes+CheckContainsBuff, Assembly-CSharp",
+          "_buffKeys": [
+            "dream.castle.nightmare"
+          ],
+          "_buffSourceType": "BUFF_SOURCE",
+          "_checkBuffSource": false,
+          "_checkSourceHost": false,
+          "_loadFromBlackboard": false,
+          "_targetType": "MODIFIER_TARGET",
+          "isAND": true
+        },
+        "_succeedNodes": [],
+        "_failNodes": [
+          {
+            "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalComboImmune, Assembly-CSharp",
+            "_abnormalCombo": "SLEEPING",
+            "_targetType": "MODIFIER_TARGET",
+            "_isUnset": true
+          }
+        ]
       },
       {
         "$type": "Torappu.Battle.Action.Nodes+Dice, Assembly-CSharp",

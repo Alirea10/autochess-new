@@ -5056,15 +5056,12 @@
         "phaseType": "PEOPLE_COUNT"
       },
       "bondeffect_dream": {
-        "bondPhaseCountList": [],
-        "descParamInfos": [
-          {
-            "descParamBase": "dream_base_bonus",
-            "descParamMax": 0.45,
-            "descParamPerStack": "dream_per_stack"
-          }
+        "bondPhaseCountList": [
+          3,
+          6
         ],
-        "phaseType": "STACK_COUNT"
+        "descParamInfos": [],
+        "phaseType": "PEOPLE_COUNT"
       },
       "bondeffect_egir": {
         "bondPhaseCountList": [

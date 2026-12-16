@@ -7,33 +7,8 @@
         "valueStr": "dream.castle"
       },
       {
-        "key": "dream_base_bonus",
-        "value": 0.15,
-        "valueStr": null
-      },
-      {
-        "key": "dream_per_stack",
-        "value": 0.001,
-        "valueStr": null
-      },
-      {
-        "key": "dream_neutral_scale",
-        "value": 1,
-        "valueStr": null
-      },
-      {
         "key": "dream_nightmare_member_count",
         "value": 6,
-        "valueStr": null
-      },
-      {
-        "key": "dream_damage_bonus_cap",
-        "value": 0.45,
-        "valueStr": null
-      },
-      {
-        "key": "dream_nightmare_damage_bonus",
-        "value": 0.1,
         "valueStr": null
       }
     ],

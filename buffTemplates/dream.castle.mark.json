@@ -1,0 +1,116 @@
+{
+  "templateKey": "dream.castle.mark",
+  "effectKey": "",
+  "onEventPriority": "DEFAULT",
+  "eventToActions": {
+    "ON_TAKE_DAMAGE": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+IsDamage, Assembly-CSharp"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AssignBuffCountIntoBlackboard, Assembly-CSharp",
+        "_targetType": "BUFF_OWNER",
+        "_buffKey": "dream.castle.mark",
+        "_stackCountKey": "dream_mark_count",
+        "_stackCountPeeling": 0,
+        "_getStackCountFromFirstBuff": true,
+        "_showOverrideWarning": false,
+        "_checkBuffSource": false,
+        "_sourceType": "BUFF_OWNER",
+        "_useValidStackCount": true
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+CalculateBlackboardValueViaParams, Assembly-CSharp",
+        "_inputKey": "dream_mark_count",
+        "_outputKey": "dream_mark_total_bonus",
+        "_multiplyParamKey": "dream_mark_bonus",
+        "_dividedParamKey": null,
+        "_useRemainder": false,
+        "_addParamKey": null,
+        "_minusParamKey": null,
+        "_minValueKey": null,
+        "_maxValueKey": null,
+        "_finalAbs": false,
+        "_finalCeil": false,
+        "_finalFloor": false,
+        "_finalRound": false,
+        "_useAbilityBlackboard": false,
+        "_abilityName": ""
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+IfConditions, Assembly-CSharp",
+        "_isAnd": false,
+        "_conditionsNode": [
+          {
+            "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalCombo, Assembly-CSharp",
+            "_abnormalCombo": "SLEEPING",
+            "_targetType": "BUFF_OWNER",
+            "_isUnset": false
+          },
+          {
+            "$type": "Torappu.Battle.Action.Nodes+CheckAbnormalCombo, Assembly-CSharp",
+            "_abnormalCombo": "NIGHTMARE",
+            "_targetType": "BUFF_OWNER",
+            "_isUnset": false
+          }
+        ],
+        "_succeedNodes": [
+          {
+            "$type": "Torappu.Battle.Action.Nodes+CalculateBlackboardValueViaParams, Assembly-CSharp",
+            "_inputKey": "dream_mark_total_bonus",
+            "_outputKey": "dream_mark_total_bonus",
+            "_multiplyParamKey": "dream_mark_sleep_multiplier",
+            "_dividedParamKey": null,
+            "_useRemainder": false,
+            "_addParamKey": null,
+            "_minusParamKey": null,
+            "_minValueKey": null,
+            "_maxValueKey": null,
+            "_finalAbs": false,
+            "_finalCeil": false,
+            "_finalFloor": false,
+            "_finalRound": false,
+            "_useAbilityBlackboard": false,
+            "_abilityName": ""
+          }
+        ],
+        "_failNodes": []
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AlwaysNext, Assembly-CSharp"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+CalculateBlackboardValueViaParams, Assembly-CSharp",
+        "_inputKey": "dream_mark_total_bonus",
+        "_outputKey": "dream_mark_scale",
+        "_multiplyParamKey": null,
+        "_dividedParamKey": null,
+        "_useRemainder": false,
+        "_addParamKey": "dream_mark_neutral_scale",
+        "_minusParamKey": null,
+        "_minValueKey": null,
+        "_maxValueKey": null,
+        "_finalAbs": false,
+        "_finalCeil": false,
+        "_finalFloor": false,
+        "_finalRound": false,
+        "_useAbilityBlackboard": false,
+        "_abilityName": ""
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+DamageScale, Assembly-CSharp",
+        "_filterDamageType": false,
+        "_damageMask": "NONE",
+        "_filterApplyWay": false,
+        "_applyWayFilter": "NONE",
+        "_filterModifierKey": false,
+        "_modifierKey": "",
+        "_isOneMinus": false,
+        "_isStackable": false,
+        "_isValidStackCnt": false,
+        "_cachedDeltaValueToBBKey": "",
+        "_customKey": "dream_mark_scale"
+      }
+    ]
+  }
+}
