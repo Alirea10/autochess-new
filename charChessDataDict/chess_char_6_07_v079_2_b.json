@@ -3,8 +3,7 @@
   "desc": "<进入休整期时>获得两件随机装备（不高于当前调度中心等级）",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_10158_b",
-    "garrison_10159_b"
+    "garrison_10158_b"
   ],
   "isGolden": true,
   "showTag": null,
