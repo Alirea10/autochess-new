@@ -3,7 +3,7 @@
   "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
-  "effectDesc": "<@ba.vdown>装备时销毁</>，在调度中心出现至多3名拥有该干员第一盟约的干员，免费获取其中1名（不高于当前调度中心等级）",
+  "effectDesc": "<@ba.vdown>装备时销毁</>，在调度中心出现至多3名拥有该干员第一盟约且等阶不高于当前调度中心的干员，免费获取其中1名。若无可选干员，直接获得1名与目标相同的干员",
   "effectId": "eff_acarm075",
   "effectName": "寻呼模块",
   "effectType": "EQUIP",

@@ -3,7 +3,7 @@
   "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
-  "effectDesc": "<@ba.vdown>装备时销毁</>，随机获得<@ba.vup>1</>名拥有该干员第一盟约的干员",
+  "effectDesc": "<@ba.vdown>装备时销毁</>，随机获得<@ba.vup>1</>名拥有该干员第一盟约且等阶不高于当前调度中心的干员。若无符合条件的干员，直接获得<@ba.vup>1</>名与目标相同的干员",
   "effectId": "eff_acarm114",
   "effectName": "简易通讯机",
   "effectType": "EQUIP",
