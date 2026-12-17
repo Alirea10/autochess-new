@@ -8,12 +8,12 @@
     }
   ],
   "charLevel": 0,
-  "description": "购买价格为<@ba.vup>1</>",
+  "description": "购买价格为<@ba.vup>1</>，需要<@autochess.dgreen>4</>名相同干员才能合成精锐。\n<精锐后>获得<@ba.vup>2</>个“变形同构体”",
   "effectType": "SERVER_CHESS_PRICE",
   "eventEffect": "map_v079_buff04",
   "eventType": "SERVER_PRICE",
   "eventTypeDesc": "整备能力",
   "eventTypeIcon": "icon_gold",
   "eventTypeSmallIcon": "s_icon_gold",
-  "garrisonDesc": "购买价格为<@ba.vup>1</>"
+  "garrisonDesc": "购买价格为<@ba.vup>1</>，需要<@autochess.dgreen>4</>名相同干员才能合成精锐。\n<精锐后>获得<@ba.vup>2</>个“变形同构体”"
 }
