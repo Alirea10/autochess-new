@@ -13,7 +13,7 @@
   "upgradeNum": 2,
   "trapDuration": -1,
   "effectId": "eff_acarm137",
-  "giveBondId": null,
+  "giveBondId": "rtisanShip",
   "canGiveBond": false,
   "canFuse": false,
   "fuseWith": null,

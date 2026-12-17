@@ -3,7 +3,7 @@
   "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
-  "effectDesc": "【先锋】干员周围四格的其他干员每场战斗的叠层上限<@ba.vup>+{0:0}</>（【先锋】每叠加<@autochess.dgreen>10</>层，上限<@ba.vup>+1</>，多个范围重叠不重复计算）。\n<达到<@autochess.dgreen>100</>层>生效范围扩大至周围八格。\n<@ba.acrem>转职装备：无</>",
+  "effectDesc": "【先锋】干员周围四格的其他干员每场战斗的叠层上限<@ba.vup>+{0:0}</>（【先锋】每叠加<@autochess.dgreen>10</>层，上限<@ba.vup>+1</>，多个范围重叠不重复计算）。\n<达到<@autochess.dgreen>100</>层>生效范围扩大至周围八格。\n<@ba.acrem>转职装备：卫戍推荐信</>",
   "effectId": "bondeffect_scout",
   "effectName": "先锋",
   "effectType": "BOND",

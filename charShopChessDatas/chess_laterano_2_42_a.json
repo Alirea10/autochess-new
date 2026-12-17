@@ -1,0 +1,17 @@
+{
+  "backupCharId": null,
+  "backupCharPotRank": 0,
+  "backupCharSkillIndex": 0,
+  "backupCharUniEquipId": null,
+  "backupTmplId": null,
+  "charId": "char_4218_aigis",
+  "chessId": "chess_laterano_2_42_a",
+  "chessLevel": 2,
+  "chessType": "NORMAL",
+  "defaultSkillIndex": 1,
+  "defaultUniEquipId": "uniequip_002_aigis",
+  "goldenChessId": "chess_laterano_2_42_b",
+  "isHidden": false,
+  "shopLevelSortId": 29,
+  "tmplId": null
+}

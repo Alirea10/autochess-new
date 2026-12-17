@@ -12,11 +12,13 @@
   "totalHp": 19,
   "updateTime": 1794672000,
   "victorCount": 3,
-  "bandType": "NEW",
+  "bandType": "BONDRELEVANT",
   "inactiveModeIdList": [
     "mode_training_2"
   ],
   "masterVictorCount": 3,
   "offseasonPriority": 0,
-  "relateBondList": null
+  "relateBondList": [
+    "samiShip"
+  ]
 }

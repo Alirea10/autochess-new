@@ -1,0 +1,86 @@
+{
+  "templateKey": "laterano.angel2.attach.a",
+  "effectKey": "",
+  "onEventPriority": "DEFAULT",
+  "eventToActions": {
+    "ON_BUFF_START": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+CreateBuff, Assembly-CSharp",
+        "_buff": {
+          "attributes": {
+            "abnormalAntis": [],
+            "abnormalComboImmunes": [],
+            "abnormalCombos": [],
+            "abnormalFlags": [],
+            "abnormalImmunes": [],
+            "attributeModifiers": []
+          },
+          "audioSignal": null,
+          "blackboard": [
+            {
+              "key": "stack_step",
+              "value": 3,
+              "valueStr": null
+            },
+            {
+              "key": "prob_per_step",
+              "value": 0.01,
+              "valueStr": null
+            },
+            {
+              "key": "prob_cap",
+              "value": 0.8,
+              "valueStr": null
+            },
+            {
+              "key": "ammo_percent",
+              "value": 0.4,
+              "valueStr": null
+            }
+          ],
+          "buffKey": "laterano.angel2.reload",
+          "clearAllStackCntWhenTimeUp": false,
+          "disableOverride": false,
+          "durationKey": null,
+          "enableInitDirectionFromSource": false,
+          "firstTriggerInterval": -1,
+          "independentCharacterSource": false,
+          "isDamageMissable": false,
+          "isDurableBuff": true,
+          "isFreezable": false,
+          "isLevitatable": false,
+          "isSilenceable": false,
+          "isStunnable": false,
+          "lifeTime": 0,
+          "lifeTimeType": "INFINITY",
+          "loadFromDB": false,
+          "maxStackCnt": 1,
+          "maxValidStackCnt": -1,
+          "onEventPriority": "DEFAULT",
+          "overrideEffectKey": null,
+          "overrideKey": null,
+          "overrideOnEventPriority": false,
+          "overrideType": "UNIQUE",
+          "priority": -1,
+          "priorityBBKeys": [],
+          "refreshRemainingTimeWhenStackMax": false,
+          "statusResistable": "AUTOMATIC",
+          "stripBlackboardParamsWithBuffKey": false,
+          "takeSnapshotWhenExtend": false,
+          "templateKey": "laterano.angel2.reload",
+          "triggerCnt": 0,
+          "triggerInterval": -1,
+          "triggerLifeType": "IMMEDIATELY",
+          "waitFirstTriggerInterval": true
+        },
+        "_buffOwner": "BUFF_OWNER",
+        "_finishDerivedBuffIfParentFinish": false,
+        "_hookEffectKeyFromSourceProjectile": false,
+        "_inherateSourceProjectileFromParentBuff": false,
+        "_isDerivedBuff": false,
+        "_specialBuffSource": "BUFF_OWNER",
+        "_useSpecialBuffSource": true
+      }
+    ]
+  }
+}

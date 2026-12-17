@@ -21,9 +21,11 @@
     "chess_rhodes_3_29_v079_a",
     "chess_rhodes_3_29_v079_b",
     "chess_char_5_32_v079_a",
-    "chess_char_5_32_v079_b"
+    "chess_char_5_32_v079_b",
+    "chess_laterano_2_42_a",
+    "chess_laterano_2_42_b"
   ],
-  "desc": "<战场与整备区合计有<@autochess.dgreen>2</>名不同【巧匠】干员>己方干员每携带<@autochess.dgreen>1</>件普通装备，获得攻击力加成<@autochess.gray>（受层数影响）</>；精锐装备提供<@ba.vup>双倍</>加成，多件装备的加成可叠加。\n<@ba.acrem>转职装备：无</>",
+  "desc": "<战场与整备区合计有<@autochess.dgreen>2</>名不同【巧匠】干员>己方干员每携带<@autochess.dgreen>1</>件普通装备，获得攻击力加成<@autochess.gray>（受层数影响）</>；精锐装备提供<@ba.vup>双倍</>加成，多件装备的加成可叠加。\n<@ba.acrem>转职装备：可靠怀表</>",
   "descParamBaseList": [
     "atk_normal_equip"
   ],

@@ -13,7 +13,7 @@
   "upgradeNum": 0,
   "trapDuration": -1,
   "effectId": "eff_acarm152",
-  "giveBondId": null,
+  "giveBondId": "judgementShip",
   "canGiveBond": false,
   "canFuse": true,
   "fuseWith": "chess_item_6_09_e_a",

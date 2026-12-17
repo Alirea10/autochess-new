@@ -1,0 +1,12 @@
+{
+  "effectId": "aceffect_band_ascln",
+  "effectType": "BAND_SKILL",
+  "effectCounterType": "NONE",
+  "continuedRound": -1,
+  "effectName": "幽影随行",
+  "effectDesc": "【幽影随行】\\n<@autochess.dgreen>被动效果</>：从第4回合起，每2回合进入休整期时获得1名【罗德岛】干员（等阶不高于当前调度中心，调度中心低于3级时仅抽取三阶干员）<@ba.acrem>（无可用干员时跳过）</>",
+  "effectDecoIconId": null,
+  "enemyPrice": 0,
+  "showTag": null,
+  "displayInHUD": false
+}

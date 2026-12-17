@@ -48,7 +48,6 @@
           "scoutShip": "normal",
           "skillfulShip": "normal",
           "soloShip": "ignore",
-          "starCrownShip": "immune",
           "steadShip": "normal",
           "suntShip": "ignore",
           "swiftShip": "normal",
@@ -72,13 +71,6 @@
             ],
             "drawCount": 5,
             "name": "核心盟约"
-          },
-          "custom1": {
-            "bondIds": [
-              "starCrownShip"
-            ],
-            "drawCount": 0,
-            "name": "other"
           },
           "minor": {
             "bondIds": [
@@ -4910,7 +4902,9 @@
       "chess_ursus_6_22_v079_a": "chess_ursus_6_22_v079_a",
       "chess_ursus_6_22_v079_b": "chess_ursus_6_22_v079_a",
       "chess_ursus_6_24_v079_a": "chess_ursus_6_24_v079_a",
-      "chess_ursus_6_24_v079_b": "chess_ursus_6_24_v079_a"
+      "chess_ursus_6_24_v079_b": "chess_ursus_6_24_v079_a",
+      "chess_laterano_2_42_a": "chess_laterano_2_42_a",
+      "chess_laterano_2_42_b": "chess_laterano_2_42_a"
     },
     "constData": {
       "bondVoiceLayers": [
@@ -5493,9 +5487,9 @@
         "bondPhaseCountList": [],
         "descParamInfos": [
           {
-            "descParamBase": "zero",
+            "descParamBase": "base_cap",
             "descParamMax": 0,
-            "descParamPerStack": "atk_per_layer"
+            "descParamPerStack": "cap_per_step"
           }
         ],
         "phaseType": "STACK_COUNT"
@@ -10433,6 +10427,108 @@
         "unlockEffectId": null,
         "unlockParam": [],
         "unlockType": "band_skill_load"
+      },
+      "aceffect_band_iris": {
+        "effectId": "aceffect_band_iris",
+        "skillDesc": "【沉眠于梦】\\n<@autochess.dgreen>点击使用</>：刷新调度中心，优先刷新出1名【梦城堡】干员<@ba.acrem>（每回合限2次）</>",
+        "skillType": "ACTIVE",
+        "skillCost": 1,
+        "skillAvailType": "ROUND_RESET",
+        "skillAvailCount": 2,
+        "unlockType": "band_skill_load",
+        "unlockParam": [],
+        "minorUnlock": false,
+        "unlockEffectId": null,
+        "targetType": "NO_TARGET",
+        "targetFilterType": null,
+        "targetTip": null,
+        "isUnusableAtSpecialRecruit": true,
+        "bandId": "band_iris"
+      },
+      "aceffect_band_odda": {
+        "effectId": "aceffect_band_odda",
+        "skillDesc": "【战争信使】\\n<@autochess.dgreen>被动效果</>：升级调度中心至2、4和6级后，获得1次<@ba.vup>特殊刷新</>：此次刷新出现的干员优先为【卡兹戴尔】干员",
+        "skillType": "PASSIVE",
+        "skillCost": 0,
+        "skillAvailType": "DEFAULT",
+        "skillAvailCount": 0,
+        "unlockType": "band_skill_load",
+        "unlockParam": [],
+        "minorUnlock": false,
+        "unlockEffectId": null,
+        "targetType": null,
+        "targetFilterType": null,
+        "targetTip": null,
+        "isUnusableAtSpecialRecruit": false,
+        "bandId": "band_odda"
+      },
+      "aceffect_band_rdoc": {
+        "effectId": "aceffect_band_rdoc",
+        "skillDesc": "【战术专家】\\n<@autochess.dgreen>拖拽使用</>：选择一名调度中心内的干员，使其替换为不高于该干员等阶的【彩虹小队】干员<@ba.acrem>（每回合限2次）</>",
+        "skillType": "ACTIVE",
+        "skillCost": 1,
+        "skillAvailType": "ROUND_RESET",
+        "skillAvailCount": 2,
+        "unlockType": "band_skill_load",
+        "unlockParam": [],
+        "minorUnlock": false,
+        "unlockEffectId": null,
+        "targetType": "SHOP_SLOT",
+        "targetFilterType": "CHAR",
+        "targetTip": "AUTO_CHESS_BANDSKILL_TIPS_OPEARTOR_SHOP",
+        "isUnusableAtSpecialRecruit": true,
+        "bandId": "band_rdoc"
+      },
+      "aceffect_band_doroth": {
+        "effectId": "aceffect_band_doroth",
+        "skillDesc": "【前沿研发】\\n<@autochess.dgreen>拖拽使用</>：选择一名调度中心内的干员，使其替换为不高于该干员等阶的【莱茵生命】干员<@ba.acrem>（每回合限2次）</>",
+        "skillType": "ACTIVE",
+        "skillCost": 1,
+        "skillAvailType": "ROUND_RESET",
+        "skillAvailCount": 2,
+        "unlockType": "band_skill_load",
+        "unlockParam": [],
+        "minorUnlock": false,
+        "unlockEffectId": null,
+        "targetType": "SHOP_SLOT",
+        "targetFilterType": "CHAR",
+        "targetTip": "AUTO_CHESS_BANDSKILL_TIPS_OPEARTOR_SHOP",
+        "isUnusableAtSpecialRecruit": true,
+        "bandId": "band_doroth"
+      },
+      "aceffect_band_threye": {
+        "effectId": "aceffect_band_threye",
+        "skillDesc": "【远行之眼】\\n<@autochess.dgreen>被动效果</>：升级调度中心至2、4和6级后，获得1次<@ba.vup>特殊刷新</>：此次刷新出现的干员优先为【萨米】干员",
+        "skillType": "PASSIVE",
+        "skillCost": 0,
+        "skillAvailType": "DEFAULT",
+        "skillAvailCount": 0,
+        "unlockType": "band_skill_load",
+        "unlockParam": [],
+        "minorUnlock": false,
+        "unlockEffectId": null,
+        "targetType": null,
+        "targetFilterType": null,
+        "targetTip": null,
+        "isUnusableAtSpecialRecruit": false,
+        "bandId": "band_threye"
+      },
+      "aceffect_band_ascln": {
+        "effectId": "aceffect_band_ascln",
+        "skillDesc": "【幽影随行】\\n<@autochess.dgreen>被动效果</>：从第4回合起，每2回合进入休整期时获得1名【罗德岛】干员（等阶不高于当前调度中心，调度中心低于3级时仅抽取三阶干员）<@ba.acrem>（无可用干员时跳过）</>",
+        "skillType": "PASSIVE",
+        "skillCost": 0,
+        "skillAvailType": "DEFAULT",
+        "skillAvailCount": 0,
+        "unlockType": "band_skill_load",
+        "unlockParam": [],
+        "minorUnlock": false,
+        "unlockEffectId": null,
+        "targetType": null,
+        "targetFilterType": null,
+        "targetTip": null,
+        "isUnusableAtSpecialRecruit": false,
+        "bandId": "band_ascln"
       }
     },
     "specialEnemyRandomTypeDict": {

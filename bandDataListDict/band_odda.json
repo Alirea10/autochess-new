@@ -1,0 +1,22 @@
+{
+  "bandId": "band_odda",
+  "sortId": 62,
+  "bandType": "BONDRELEVANT",
+  "inactiveModeIdList": [],
+  "bandDesc": "【战争信使】\\n<@autochess.dgreen>被动效果</>：升级调度中心至2、4和6级后，获得1次<@ba.vup>特殊刷新</>：此次刷新出现的干员优先为【卡兹戴尔】干员",
+  "totalHp": 23,
+  "effectId": "aceffect_band_odda",
+  "victorCount": 3,
+  "masterVictorCount": 6,
+  "bandRewardModulus": 1.0,
+  "offseasonPriority": 11,
+  "relateBondList": [
+    "kazdelShip"
+  ],
+  "bandIconId": "native-avatar:char_4131_odda",
+  "bandName": "奥达",
+  "modeTypeList": [
+    "SINGLE",
+    "MULTI"
+  ]
+}

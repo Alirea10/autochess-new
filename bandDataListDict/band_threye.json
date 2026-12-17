@@ -1,0 +1,22 @@
+{
+  "bandId": "band_threye",
+  "sortId": 65,
+  "bandType": "BONDRELEVANT",
+  "inactiveModeIdList": [],
+  "bandDesc": "【远行之眼】\\n<@autochess.dgreen>被动效果</>：升级调度中心至2、4和6级后，获得1次<@ba.vup>特殊刷新</>：此次刷新出现的干员优先为【萨米】干员",
+  "totalHp": 23,
+  "effectId": "aceffect_band_threye",
+  "victorCount": 3,
+  "masterVictorCount": 6,
+  "bandRewardModulus": 1.0,
+  "offseasonPriority": 11,
+  "relateBondList": [
+    "samiShip"
+  ],
+  "bandIconId": "native-avatar:char_4102_threye",
+  "bandName": "凛视",
+  "modeTypeList": [
+    "SINGLE",
+    "MULTI"
+  ]
+}

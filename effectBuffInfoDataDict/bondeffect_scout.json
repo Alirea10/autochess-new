@@ -30,6 +30,11 @@
         "key": "cap_step",
         "value": 10,
         "valueStr": null
+      },
+      {
+        "key": "base_cap",
+        "value": 3,
+        "valueStr": null
       }
     ],
     "countType": "NONE",

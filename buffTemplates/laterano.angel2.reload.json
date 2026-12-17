@@ -1,0 +1,144 @@
+{
+  "templateKey": "laterano.angel2.reload",
+  "effectKey": "",
+  "onEventPriority": "DEFAULT",
+  "eventToActions": {
+    "ON_AFTER_ATTACK": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+CheckCharSkillAffecting, Assembly-CSharp",
+        "_targetType": "BUFF_OWNER",
+        "_checkTargetHost": false,
+        "_checkSpShowedBuff": false
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AssignAmmoSkillRemainingCountToBB, Assembly-CSharp",
+        "_targetType": "BUFF_OWNER",
+        "_blackboardKey": "remaining_cnt"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+FilterByBlackboardValue, Assembly-CSharp",
+        "_targetType": "BUFF_OWNER",
+        "_anotherBuff": false,
+        "_buffKey": null,
+        "_blackboardKey": "remaining_cnt",
+        "_valueToCompare": 1,
+        "_anotherKeyToCompare": null,
+        "_condType": "EQUALS",
+        "_blackboardKeyFromBb": null
+      },
+      {
+        "_assignAllPlayerIndex": false,
+        "_assignCurrentMaxBond": false,
+        "_bondBlackboardKey": "none",
+        "_bondId": "lateranoShip",
+        "_byPosition": false,
+        "_checkDiffWithOldStoreCnt": false,
+        "_keyToStoreCnt": "bond_stack_cnt",
+        "_target": "BUFF_OWNER",
+        "$type": "Torappu.Battle.Action.Nodes+AutoChessAssignBondStackCntToBB, Assembly-CSharp",
+        "_playerIndexBBKey": "autochess_player_index"
+      },
+      {
+        "_abilityName": "",
+        "_addParamKey": null,
+        "_dividedParamKey": "stack_step",
+        "_finalAbs": false,
+        "_finalCeil": false,
+        "_finalFloor": true,
+        "_finalRound": false,
+        "_inputKey": "bond_stack_cnt",
+        "_maxValueKey": null,
+        "_minusParamKey": null,
+        "_minValueKey": null,
+        "_multiplyParamKey": null,
+        "_outputKey": "prob_steps",
+        "_useAbilityBlackboard": false,
+        "_useRemainder": false,
+        "$type": "Torappu.Battle.Action.Nodes+CalculateBlackboardValueViaParams, Assembly-CSharp"
+      },
+      {
+        "_abilityName": "",
+        "_addParamKey": null,
+        "_dividedParamKey": null,
+        "_finalAbs": false,
+        "_finalCeil": false,
+        "_finalFloor": false,
+        "_finalRound": false,
+        "_inputKey": "prob_steps",
+        "_maxValueKey": "prob_cap",
+        "_minusParamKey": null,
+        "_minValueKey": null,
+        "_multiplyParamKey": "prob_per_step",
+        "_outputKey": "prob",
+        "_useAbilityBlackboard": false,
+        "_useRemainder": false,
+        "$type": "Torappu.Battle.Action.Nodes+CalculateBlackboardValueViaParams, Assembly-CSharp"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+Dice, Assembly-CSharp",
+        "_probKey": "prob"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AssignAmmoSkillMaxCountToBB, Assembly-CSharp",
+        "_targetType": "BUFF_OWNER",
+        "_blackboardKey": "current_capacity",
+        "originalMaxCount": false
+      },
+      {
+        "_abilityName": "",
+        "_addParamKey": null,
+        "_dividedParamKey": null,
+        "_finalAbs": false,
+        "_finalCeil": false,
+        "_finalFloor": false,
+        "_finalRound": true,
+        "_inputKey": "current_capacity",
+        "_maxValueKey": null,
+        "_minusParamKey": null,
+        "_minValueKey": null,
+        "_multiplyParamKey": "ammo_percent",
+        "_outputKey": "reload_count",
+        "_useAbilityBlackboard": false,
+        "_useRemainder": false,
+        "$type": "Torappu.Battle.Action.Nodes+CalculateBlackboardValueViaParams, Assembly-CSharp"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AmmoSkillCountModifier, Assembly-CSharp",
+        "_targetType": "BUFF_OWNER",
+        "_modifyMaxCount": false,
+        "_restoreMaxCount": false,
+        "_addCountBBKey": "",
+        "_addCount": 0,
+        "_addCountUsePercent": true,
+        "_recoverEventCount": true,
+        "_recoverCountBBKey": "reload_count",
+        "_recoverCount": 0,
+        "_recoverCountUsePercent": false,
+        "_recoverSkipLimitCheck": false,
+        "_consumeEventCount": false,
+        "_consumeCountBBKey": null,
+        "_consumeCount": 0,
+        "_discardRemainingCount": false,
+        "_discardSoft": false,
+        "_triggerConsumeEvent": false,
+        "_useEvtRetAsReturnValue": false
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+CreateEffect, Assembly-CSharp",
+        "_targetType": "BUFF_OWNER",
+        "_sourceType": "BUFF_OWNER",
+        "_effectKey": "bond_laterano_reload_01",
+        "_useSourceFaceVactor": false,
+        "_useSourceToTargetDirection": false,
+        "_useConstDirection": false,
+        "_constDirection": "UP",
+        "_createEffectHoldBySource": false,
+        "_useAttackPlaybackSpeed": false,
+        "_manualSetPlaybackSpeed": false,
+        "_blackboardKey": "",
+        "_playbackSpeed": 1,
+        "_createEffectConstDirectionHoldBySource": false
+      }
+    ]
+  }
+}

@@ -1,10 +1,9 @@
 {
   "chessId": "chess_char_6_13_b",
-  "desc": "<获得时>使下个休整期额外获得<@ba.vup>4</>资金，并立即获得<@ba.vup>1</>次免费刷新",
+  "desc": "<战斗中>【拉特兰】每叠加<@autochess.dgreen>2</>层，回弹概率提高<@ba.vup>1%</>（最高<@ba.vup>80%</>）。每次攻击后弹药降至<@autochess.dgreen>1</>发时，按该概率回复本次技能弹匣容量的<@ba.vup>60%</>，同次技能内可重复触发",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_32_b",
-    "garrison_113_a"
+    "garrison_10328_b"
   ],
   "isGolden": true,
   "showTag": null,

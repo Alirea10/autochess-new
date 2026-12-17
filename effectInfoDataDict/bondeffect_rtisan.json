@@ -3,7 +3,7 @@
   "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
-  "effectDesc": "己方干员每携带<@autochess.dgreen>1</>件普通装备，攻击力<@ba.vup>+{0:0%}</><@autochess.gray>（受层数影响）</>；精锐装备提供<@ba.vup>双倍</>加成，多件装备的加成可叠加。\n<@ba.acrem>转职装备：无</>",
+  "effectDesc": "己方干员每携带<@autochess.dgreen>1</>件普通装备，攻击力<@ba.vup>+{0:0%}</><@autochess.gray>（受层数影响）</>；精锐装备提供<@ba.vup>双倍</>加成，多件装备的加成可叠加。\n<@ba.acrem>转职装备：可靠怀表</>",
   "effectId": "bondeffect_rtisan",
   "effectName": "巧匠",
   "effectType": "BOND",

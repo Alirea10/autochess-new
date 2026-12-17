@@ -3,7 +3,7 @@
   "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
-  "effectDesc": "【拉特兰】干员开启技能时，自身攻击力<@ba.vup>+{0:0.0%}</><@autochess.gray>（受层数影响）</>，持续<@ba.vup>8</>秒。重复触发刷新持续时间，效果不叠加。\n<在场<@autochess.dgreen>5</>名不同【拉特兰】干员>改为全体【拉特兰】干员获得该效果。\n<@ba.acrem>转职装备：拉特兰桥夹</>",
+  "effectDesc": "【拉特兰】干员开启技能时，自身攻击力<@ba.vup>+{0:0.0%}</><@autochess.gray>（受层数影响）</>，持续<@ba.vup>8</>秒。重复触发刷新持续时间，效果不叠加。\n<在场<@autochess.dgreen>6</>名不同【拉特兰】干员>改为全体【拉特兰】干员获得该效果。\n<@ba.acrem>转职装备：拉特兰桥夹</>",
   "effectId": "bondeffect_laterano",
   "effectName": "拉特兰",
   "effectType": "BOND",

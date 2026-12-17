@@ -13,7 +13,7 @@
   "upgradeNum": 0,
   "trapDuration": -1,
   "effectId": "eff_acgarm061",
-  "giveBondId": null,
+  "giveBondId": "rhineShip",
   "canGiveBond": false,
   "canFuse": false,
   "fuseWith": null,
