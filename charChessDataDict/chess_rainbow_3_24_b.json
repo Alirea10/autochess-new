@@ -1,9 +1,11 @@
 {
   "chessId": "chess_rainbow_3_24_b",
-  "desc": "<战斗中>开启技能时，若同一行有<@ba.vup>3</>名干员，使已激活的【彩虹小队】【不屈】层数<@ba.vup>+6</>",
+  "desc": "<战斗中>开启技能时，使已激活的【彩虹小队】层数<@ba.vup>+3</>，若同行至少有<@autochess.dgreen>3</>名干员，则改为使已激活的【彩虹小队】【不屈】层数各<@ba.vup>+6</>",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_163_b"
+    "garrison_163_b",
+    "garrison_261_b",
+    "garrison_262_b"
   ],
   "isGolden": true,
   "showTag": null,

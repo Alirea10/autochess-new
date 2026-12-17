@@ -3,7 +3,7 @@
   "displayInHUD": false,
   "effectCounterType": "NONE",
   "effectDecoIconId": null,
-  "effectDesc": "【彩虹小队】干员的攻击力<@ba.vup>+{0:0}</><@autochess.gray>（受层数影响）</>、防御力<@ba.vup>+{1:0%}</><@autochess.gray>（受层数影响）</>。\n<在场<@autochess.dgreen>5</>名不同【彩虹小队】干员>攻击时附带<@ba.vup>2</>秒<@ba.vup>{2:0.0%}</><@autochess.gray>（受层数影响）</>脆弱。\n<@ba.acrem>转职装备：防暴盾</>",
+  "effectDesc": "【彩虹小队】干员的攻击力<@ba.vup>+{0:0}</><@autochess.gray>（受层数影响）</>、防御力<@ba.vup>+{1:0.0%}</><@autochess.gray>（受层数影响）</>。\n<在场<@autochess.dgreen>5</>名不同【彩虹小队】干员>攻击时对目标施加持续<@ba.vup>3</>秒的物理和法术脆弱，效果取<@ba.vup>{2:0.0%}</>与<@ba.vup>80%</>中的较低值。\n<@ba.acrem>转职装备：防暴盾</>",
   "effectId": "bondeffect_rainbow",
   "effectName": "彩虹小队",
   "effectType": "BOND",

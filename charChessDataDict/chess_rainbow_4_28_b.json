@@ -1,9 +1,10 @@
 {
   "chessId": "chess_rainbow_4_28_b",
-  "desc": "自身被击倒或替身与本体进行切换时，使已激活的【彩虹小队】层数<@ba.vup>+2</>、【灵巧】层数<@ba.vup>+2</>",
+  "desc": "<战斗中>本体与替身每次切换时，使已激活的【彩虹小队】层数<@ba.vup>+6</>、【灵巧】层数<@ba.vup>+4</>（每场战斗各至多触发<@autochess.dgreen>6</>次）",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_161_b"
+    "garrison_161_b",
+    "garrison_263_b"
   ],
   "isGolden": true,
   "showTag": null,

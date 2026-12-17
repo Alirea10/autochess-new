@@ -1,9 +1,10 @@
 {
   "chessId": "chess_rainbow_5_24_b",
-  "desc": "【彩虹小队】【迅捷】每叠加<@autochess.dgreen>2</>层，本干员攻击力<@ba.vup>+2%</>",
+  "desc": "【彩虹小队】【迅捷】每叠加<@autochess.dgreen>2</>层，本干员攻击力<@ba.vup>+2%</>\n<休整期结束时>若自身在场，使已激活的【彩虹小队】层数<@ba.vup>+12</>",
   "equipSlotNum": 2,
   "garrisonIds": [
-    "garrison_164_b"
+    "garrison_164_b",
+    "garrison_264_b"
   ],
   "isGolden": true,
   "showTag": null,

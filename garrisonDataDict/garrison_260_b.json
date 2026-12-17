@@ -1,0 +1,24 @@
+{
+  "battleRuneKey": null,
+  "blackboard": [
+    {
+      "key": "bond",
+      "value": 0,
+      "valueStr": "rainbowShip"
+    },
+    {
+      "key": "count",
+      "value": 4,
+      "valueStr": null
+    }
+  ],
+  "charLevel": 0,
+  "description": "<获得时>【彩虹小队】层数额外<@ba.vup>+4</>（无需激活盟约）",
+  "effectType": "SERVER_ADD_BOND",
+  "eventEffect": null,
+  "eventType": "SERVER_GAIN",
+  "eventTypeDesc": "单次叠加",
+  "eventTypeIcon": "icon_bond",
+  "eventTypeSmallIcon": "s_icon_bond",
+  "garrisonDesc": "<获得时>【彩虹小队】层数额外<@ba.vup>+4</>（无需激活盟约）"
+}

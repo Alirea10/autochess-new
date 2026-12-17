@@ -8,7 +8,7 @@
       },
       {
         "key": "base_damage_scale",
-        "value": 0.25,
+        "value": 0.3,
         "valueStr": null
       },
       {
@@ -28,27 +28,32 @@
       },
       {
         "key": "atk_per_stack",
-        "value": 3,
+        "value": 6,
         "valueStr": null
       },
       {
         "key": "base_def",
-        "value": 0.1,
+        "value": 0.15,
         "valueStr": null
       },
       {
         "key": "def_per_stack",
-        "value": 0.003,
+        "value": 0.004,
         "valueStr": null
       },
       {
         "key": "weak[limit]",
-        "value": 2,
+        "value": 3,
         "valueStr": null
       },
       {
         "key": "weak_base_factor",
         "value": 1,
+        "valueStr": null
+      },
+      {
+        "key": "weak_bonus_cap",
+        "value": 0.8,
         "valueStr": null
       }
     ],

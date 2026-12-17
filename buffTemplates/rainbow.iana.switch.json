@@ -1,0 +1,78 @@
+{
+  "templateKey": "rainbow.iana.switch",
+  "effectKey": "",
+  "onEventPriority": "DEFAULT",
+  "eventToActions": {
+    "ON_BUFF_START": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AssignCurrentModeToBlackboard, Assembly-CSharp",
+        "_blackbaordKey": "iana_previous_mode",
+        "_targetType": "BUFF_OWNER"
+      }
+    ],
+    "ON_UNIT_SWITCH_MODE": [
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AssignCurrentModeToBlackboard, Assembly-CSharp",
+        "_blackbaordKey": "iana_current_mode",
+        "_targetType": "BUFF_OWNER"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+FilterByBlackboardValue, Assembly-CSharp",
+        "_targetType": "BUFF_OWNER",
+        "_anotherBuff": false,
+        "_buffKey": null,
+        "_blackboardKey": "iana_current_mode",
+        "_valueToCompare": 0,
+        "_anotherKeyToCompare": "iana_previous_mode",
+        "_condType": "EQUALS",
+        "_blackboardKeyFromBb": null
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+IfNot, Assembly-CSharp"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AssignValueToBB, Assembly-CSharp",
+        "_assignString": false,
+        "_blackboardKey": "iana_previous_mode",
+        "_copyFromKey": "iana_current_mode",
+        "_value": 0,
+        "_blackboardSource": "CURRENT",
+        "_keySource": "CONSTANT",
+        "_keyTargetType": "TARGET"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+FilterByBlackboardValue, Assembly-CSharp",
+        "_targetType": "BUFF_OWNER",
+        "_anotherBuff": false,
+        "_buffKey": null,
+        "_blackboardKey": "switch_count",
+        "_valueToCompare": 6,
+        "_anotherKeyToCompare": null,
+        "_condType": "LT",
+        "_blackboardKeyFromBb": null
+      },
+      {
+        "_abilityName": "",
+        "_addParamKey": "one",
+        "_dividedParamKey": null,
+        "_finalAbs": false,
+        "_finalCeil": false,
+        "_finalFloor": false,
+        "_finalRound": false,
+        "_inputKey": "switch_count",
+        "_maxValueKey": null,
+        "_minusParamKey": null,
+        "_minValueKey": null,
+        "_multiplyParamKey": null,
+        "_outputKey": "switch_count",
+        "_useAbilityBlackboard": false,
+        "_useRemainder": false,
+        "$type": "Torappu.Battle.Action.Nodes+CalculateBlackboardValueViaParams, Assembly-CSharp"
+      },
+      {
+        "$type": "Torappu.Battle.Action.Nodes+AutoChessTriggerGarrisonAbility, Assembly-CSharp",
+        "_target": "BUFF_OWNER"
+      }
+    ]
+  }
+}

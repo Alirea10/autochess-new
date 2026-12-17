@@ -60,7 +60,7 @@
             "_finalFloor": false,
             "_finalRound": false,
             "_inputKey": "weak_stack_cnt",
-            "_maxValueKey": null,
+            "_maxValueKey": "weak_bonus_cap",
             "_minusParamKey": null,
             "_minValueKey": null,
             "_multiplyParamKey": "damage_scale_per_stack",

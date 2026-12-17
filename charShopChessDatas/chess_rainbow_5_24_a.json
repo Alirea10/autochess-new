@@ -6,12 +6,12 @@
   "backupTmplId": null,
   "charId": "char_459_tachak",
   "chessId": "chess_rainbow_5_24_a",
-  "chessLevel": 5,
+  "chessLevel": 4,
   "chessType": "PRESET",
   "defaultSkillIndex": 1,
   "defaultUniEquipId": "uniequip_002_tachak",
   "goldenChessId": "chess_rainbow_5_24_b",
   "isHidden": false,
-  "shopLevelSortId": 24,
+  "shopLevelSortId": 30,
   "tmplId": null
 }
