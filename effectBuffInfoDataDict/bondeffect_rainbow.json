@@ -45,6 +45,11 @@
         "key": "weak[limit]",
         "value": 2,
         "valueStr": null
+      },
+      {
+        "key": "weak_base_factor",
+        "value": 1,
+        "valueStr": null
       }
     ],
     "countType": "NONE",
