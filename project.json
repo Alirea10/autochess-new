@@ -292,6 +292,11 @@
             "bossId": "boss_17",
             "isSpPrepare": false,
             "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_11"
+          },
+          {
+            "bossId": "boss_alirea_rosmontis",
+            "isSpPrepare": false,
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10"
           }
         ],
         "15": [
@@ -469,6 +474,11 @@
             "bossId": "boss_17",
             "isSpPrepare": false,
             "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_11"
+          },
+          {
+            "bossId": "boss_alirea_rosmontis",
+            "isSpPrepare": false,
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10"
           }
         ]
       },
@@ -614,6 +624,11 @@
             "bossId": "boss_17",
             "isSpPrepare": false,
             "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_11"
+          },
+          {
+            "bossId": "boss_alirea_rosmontis",
+            "isSpPrepare": false,
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10"
           }
         ],
         "15": [
@@ -791,6 +806,11 @@
             "bossId": "boss_17",
             "isSpPrepare": false,
             "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_11"
+          },
+          {
+            "bossId": "boss_alirea_rosmontis",
+            "isSpPrepare": false,
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10"
           }
         ],
         "15": [
@@ -1557,7 +1577,7 @@
           {
             "bossId": "boss_alirea_rosmontis",
             "isSpPrepare": false,
-            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_08_S"
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10_S"
           }
         ],
         "15": [
@@ -1744,7 +1764,7 @@
           {
             "bossId": "boss_alirea_rosmontis",
             "isSpPrepare": false,
-            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_08_S"
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10_S"
           }
         ],
         "15": [
@@ -1931,7 +1951,7 @@
           {
             "bossId": "boss_alirea_rosmontis",
             "isSpPrepare": false,
-            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_08_S"
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10_S"
           }
         ],
         "15": [
@@ -2118,7 +2138,7 @@
           {
             "bossId": "boss_alirea_rosmontis",
             "isSpPrepare": false,
-            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_08_S"
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10_S"
           }
         ],
         "15": [
@@ -2305,7 +2325,7 @@
           {
             "bossId": "boss_alirea_rosmontis",
             "isSpPrepare": false,
-            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_08_S"
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10_S"
           }
         ],
         "15": [
@@ -2492,7 +2512,7 @@
           {
             "bossId": "boss_alirea_rosmontis",
             "isSpPrepare": false,
-            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_08_S"
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10_S"
           }
         ],
         "15": [
@@ -2679,7 +2699,7 @@
           {
             "bossId": "boss_alirea_rosmontis",
             "isSpPrepare": false,
-            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_08_S"
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10_S"
           }
         ],
         "15": [
@@ -2866,7 +2886,7 @@
           {
             "bossId": "boss_alirea_rosmontis",
             "isSpPrepare": false,
-            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_08_S"
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10_S"
           }
         ],
         "15": [
@@ -3053,7 +3073,7 @@
           {
             "bossId": "boss_alirea_rosmontis",
             "isSpPrepare": false,
-            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_08_S"
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10_S"
           }
         ],
         "15": [
@@ -3240,7 +3260,7 @@
           {
             "bossId": "boss_alirea_rosmontis",
             "isSpPrepare": false,
-            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_08_S"
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10_S"
           }
         ],
         "15": [
@@ -3427,7 +3447,7 @@
           {
             "bossId": "boss_alirea_rosmontis",
             "isSpPrepare": false,
-            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_08_S"
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10_S"
           }
         ],
         "15": [
@@ -3614,7 +3634,7 @@
           {
             "bossId": "boss_alirea_rosmontis",
             "isSpPrepare": false,
-            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_08_S"
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10_S"
           }
         ],
         "15": [
@@ -3801,7 +3821,7 @@
           {
             "bossId": "boss_alirea_rosmontis",
             "isSpPrepare": false,
-            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_08_S"
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10_S"
           }
         ],
         "15": [
@@ -3988,7 +4008,7 @@
           {
             "bossId": "boss_alirea_rosmontis",
             "isSpPrepare": false,
-            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_08_S"
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10_S"
           }
         ],
         "15": [
@@ -4175,7 +4195,7 @@
           {
             "bossId": "boss_alirea_rosmontis",
             "isSpPrepare": false,
-            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_08_S"
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10_S"
           }
         ],
         "15": [
@@ -4362,7 +4382,7 @@
           {
             "bossId": "boss_alirea_rosmontis",
             "isSpPrepare": false,
-            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_08_S"
+            "levelId": "Activities/ACT3AUTOCHESS/level_act3autochess_h07_10_S"
           }
         ],
         "15": [
